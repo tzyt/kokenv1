@@ -1,0 +1,2215 @@
+[
+  {
+    "kelime": "güneş",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "kün / küneş",
+    "anlam": "Gezegenlere ısı ve ışık veren büyük gök cismi.",
+    "aciklama": "Eski Türkçe 'kün' (gün, güneş) kökünden türemiştir; Orhun Yazıtları döneminden beri kullanılmaktadır.",
+    "ornek_cumle": "Sabah güneş doğunca dağların zirvesi altın rengine büründü.",
+    "akraba_kelimeler": [
+      "gün",
+      "gündüz",
+      "güneşlik",
+      "günlük"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "deniz",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "tengiz",
+    "anlam": "Yeryüzünün büyük bölümünü kaplayan tuzlu su kütlesi.",
+    "aciklama": "Eski Türkçe 'tengiz' biçiminden günümüze ulaşmıştır; ilk yazılı örnekleri 8. yüzyıl yazıtlarındadır.",
+    "ornek_cumle": "Yaz akşamları deniz kıyısında yürümek insana dinginlik verir.",
+    "akraba_kelimeler": [
+      "denizci",
+      "denizcilik",
+      "denizaltı",
+      "denizaşırı"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yıldız",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "yultuz",
+    "anlam": "Kendi ışığını yayan gök cismi.",
+    "aciklama": "Eski Türkçe 'yultuz' sözcüğünden ses değişimiyle gelişmiştir; Kaşgarlı Mahmud'un sözlüğünde yer alır.",
+    "ornek_cumle": "Bulutsuz yayla gecelerinde gökyüzündeki her yıldız tek tek seçiliyordu.",
+    "akraba_kelimeler": [
+      "yıldızlı",
+      "yıldızsız",
+      "yıldızlaşmak"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "demir",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "temür",
+    "anlam": "Dayanıklı, mıknatıslanabilen gri renkli maden.",
+    "aciklama": "Eski Türkçe 'temür' biçiminden gelir; Orhun Yazıtları'nda 'Temür Kapıg' adıyla da geçer.",
+    "ornek_cumle": "Usta, kızgın demiri örsün üzerinde çekiçle şekillendirdi.",
+    "akraba_kelimeler": [
+      "demirci",
+      "demiryolu",
+      "demirlemek",
+      "demirkazık"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ekmek",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "etmek / epmek",
+    "anlam": "Tahıl unundan yoğrulup pişirilen temel gıda.",
+    "aciklama": "Karahanlı Türkçesinde 'etmek' ve 'epmek' biçimlerinde kaydedilmiştir; öz Türkçe bir kelimedir.",
+    "ornek_cumle": "Fırından yeni çıkmış sıcak ekmeğin kokusu bütün sokağı sardı.",
+    "akraba_kelimeler": [
+      "ekmekçi",
+      "ekmeklik",
+      "ekmeksiz"
+    ],
+    "zorluk": 1,
+    "kategori": "Yemek & İçecek",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yoğurt",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "yoğrut",
+    "anlam": "Sütün mayalanmasıyla elde edilen koyu kıvamlı besin.",
+    "aciklama": "Türkçe 'yoğurmak/koyulaşmak' kökünden türemiştir ve dünyadaki birçok dile Türkçeden geçmiştir.",
+    "ornek_cumle": "Köy sütünden mayalanan ev yoğurdu sofranın vazgeçilmezidir.",
+    "akraba_kelimeler": [
+      "yoğurmak",
+      "yoğurtçu",
+      "yoğun"
+    ],
+    "zorluk": 1,
+    "kategori": "Yemek & İçecek",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ayran",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "ayran",
+    "anlam": "Yoğurdun su ile çırpılmasıyla yapılan içecek.",
+    "aciklama": "Eski Türkçe 'ayırmak' (yağını ayırmak) fiiliyle bağlantılıdır; Dîvânu Lugâti't-Türk'te geçer.",
+    "ornek_cumle": "Sıcak yaz günlerinde buz gibi bir bardak ayran içmek ferahlatır.",
+    "akraba_kelimeler": [
+      "ayırmak",
+      "ayrım",
+      "ayrılık"
+    ],
+    "zorluk": 1,
+    "kategori": "Yemek & İçecek",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "elma",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "almıla",
+    "anlam": "Kırmızı, sarı veya yeşil kabuklu sert çekirdekli meyve.",
+    "aciklama": "Eski Türkçe 'almıla' sözcüğünden kısalmıştır; Orta Asya Türk lehçelerinde 'alma' biçimi yaşar.",
+    "ornek_cumle": "Bahçedeki yaşlı elma ağacı bu sonbahar da sepetler dolusu meyve verdi.",
+    "akraba_kelimeler": [
+      "elmacık",
+      "elmalık",
+      "elmasuyu"
+    ],
+    "zorluk": 2,
+    "kategori": "Yemek & İçecek",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kapı",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "kapıg",
+    "anlam": "Bir yere girip çıkmak için açılıp kapanan bölme.",
+    "aciklama": "Eski Türkçe 'kap-' (kapatmak) fiilinden '-ıg' ekiyle türemiş 'kapıg' sözcüğünden gelir.",
+    "ornek_cumle": "Misafirler gelmeden önce bahçenin ahşap kapısını araladık.",
+    "akraba_kelimeler": [
+      "kapamak",
+      "kapıcı",
+      "kapak",
+      "kapalı"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yatak",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "yatgak / yatak",
+    "anlam": "Üzerinde uyunan veya dinlenilen eşya.",
+    "aciklama": "Türkçe 'yat-' fiilinden türemiştir; 'yatılan yer' anlamıyla 11. yüzyıldan beri belgelenmiştir.",
+    "ornek_cumle": "Uzun yolculuğun ardından yumuşak yatağa uzanır uzanmaz uykuya daldı.",
+    "akraba_kelimeler": [
+      "yatmak",
+      "yatakhane",
+      "yatılı",
+      "yatır"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "gözlük",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1500,
+    "giris_donemi": "15-16. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "göz + -lük",
+    "anlam": "Görme bozukluğunu gidermek veya gözü korumak için kullanılan araç.",
+    "aciklama": "Öz Türkçe 'göz' adından '-lük' yapım ekiyle türetilmiştir; 16. yüzyıl metinlerinde rastlanır.",
+    "ornek_cumle": "Dedem gazetesini okumak için okuma gözlüğünü her zaman yanında taşır.",
+    "akraba_kelimeler": [
+      "göz",
+      "gözlem",
+      "gözcü",
+      "gözetmek"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "türkü",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1500,
+    "giris_donemi": "15-16. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "türk + -ü",
+    "anlam": "Halk ezgileriyle söylenen hece ölçülü şiir.",
+    "aciklama": "'Türk'e özgü, Türkçe ezgi' anlamından doğmuştur; Anadolu halk edebiyatıyla yerleşmiştir.",
+    "ornek_cumle": "Akşam ateşin başında bağlama eşliğinde eski bir Anadolu türküsü söylediler.",
+    "akraba_kelimeler": [
+      "türkücü",
+      "türküleşmek",
+      "Türkçe"
+    ],
+    "zorluk": 2,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ocak",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "oçak",
+    "anlam": "Ateş yakmaya veya yemek pişirmeye yarayan yer; yılın ilk ayı.",
+    "aciklama": "Eski Türkçe 'ot' (ateş) kökünden türemiş 'oçak' biçiminden gelir.",
+    "ornek_cumle": "Köy evindeki taş ocağın üzerinde koca bir kazan kaynıyordu.",
+    "akraba_kelimeler": [
+      "ocaklık",
+      "ocakçı",
+      "otağ"
+    ],
+    "zorluk": 2,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kayık",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "kayguk",
+    "anlam": "Kürek veya yelkenle yürütülen küçük tekne.",
+    "aciklama": "Eski Türkçe 'kay-' (kaymak) kökünden 'kayguk' sözcüğünden gelir; Avrupa dillerine de geçmiştir.",
+    "ornek_cumle": "Balıkçılar gün doğmadan ahşap kayıklarla açık sulara açıldı.",
+    "akraba_kelimeler": [
+      "kaymak",
+      "kayıkçı",
+      "kayıkhane"
+    ],
+    "zorluk": 2,
+    "kategori": "Denizcilik & Ulaşım",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "börek",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "bür- + -ek",
+    "anlam": "Açılmış hamurun içine harç konarak pişirilen yiyecek.",
+    "aciklama": "Türkçe 'bürmek' (kıvırmak, katlamak) kökünden türediği kabul edilir; Anadolu mutfağında yaygınlaşmıştır.",
+    "ornek_cumle": "Bayram sabahı tepside çıtır çıtır ıspanaklı börek pişirildi.",
+    "akraba_kelimeler": [
+      "bürmek",
+      "börekçi",
+      "bükmek"
+    ],
+    "zorluk": 2,
+    "kategori": "Yemek & İçecek",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "su",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "sub",
+    "anlam": "Canlıların yaşaması için gerekli, renksiz ve kokusuz sıvı.",
+    "aciklama": "Eski Türkçe 'sub' sözcüğünden sondaki ünsüzün düşmesiyle 'su' biçimini almıştır.",
+    "ornek_cumle": "Dağlardan süzülen soğuk kaynak suyu testiyi hemen buğulandırdı.",
+    "akraba_kelimeler": [
+      "sulak",
+      "sulamak",
+      "susuz",
+      "sualtı"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "dağ",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "tag",
+    "anlam": "Çevresine göre çok yüksek olan yeryüzü kabartısı.",
+    "aciklama": "Eski Türkçe 'tag' sözcüğünden ön sesin ötümlüleşmesi ve 'g' sesinin yumuşamasıyla 'dağ' olmuştur.",
+    "ornek_cumle": "Kış aylarında yüksek dağların dorukları bembeyaz karla kaplanır.",
+    "akraba_kelimeler": [
+      "dağlık",
+      "dağcı",
+      "dağcılık",
+      "dağlı"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "taş",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "taş",
+    "anlam": "Kayaçlardan kopmuş sert ve katı mineral kütlesi.",
+    "aciklama": "Eski Türkçe 'taş' sözcüğü Orhun Yazıtları'nda 'bengü taş' (ebedî anıt taş) tamlamasında da geçer.",
+    "ornek_cumle": "Çocuklar göl kıyısında yassı taş seçip suyun üzerinde sektirdi.",
+    "akraba_kelimeler": [
+      "taşlık",
+      "taşlamak",
+      "taşçı",
+      "taşlı"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ağaç",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "ıgaç / yığaç",
+    "anlam": "Gövdesi odunsu, dallı ve köklü uzun ömürlü bitki.",
+    "aciklama": "Eski Türkçe 'ıgaç' ve 'yığaç' biçimlerinden gelişerek günümüzde 'ağaç' halini almıştır.",
+    "ornek_cumle": "Bahçenin ortasındaki ulu çınar ağacı yaz sıcağında serin gölge sunuyor.",
+    "akraba_kelimeler": [
+      "ağaçlık",
+      "ağaçlandırmak",
+      "ağaçkakan"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "toprak",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "toprak",
+    "anlam": "Yerkabuğunun bitkilerin yetiştiği en üst katmanı.",
+    "aciklama": "Eski Türkçe 'toprak' kelimesi 'kurumuş, tozlaşmış yer' anlamıyla erken dönemden beri yaşar.",
+    "ornek_cumle": "İlkbahar yağmurundan sonra ıslanan toprak mis gibi kokmaya başladı.",
+    "akraba_kelimeler": [
+      "topraklı",
+      "topraksız",
+      "topraklamak"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "gök",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "kök",
+    "anlam": "Yeryüzünü çepeçevre saran sınırsız boşluk; mavi renk.",
+    "aciklama": "Eski Türkçe 'kök' hem gökyüzünü hem de mavi-yeşil rengi karşılayan en eski sözcüklerdendir.",
+    "ornek_cumle": "Fırtına dinince gök birden açıldı ve masmavi bir aydınlık belirdi.",
+    "akraba_kelimeler": [
+      "gökyüzü",
+      "gökkuşağı",
+      "gökbilim",
+      "gökdelen"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "bulut",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "bulıt",
+    "anlam": "Gökyüzünde asılı duran su damlacıkları veya buz kristalleri kümesi.",
+    "aciklama": "Eski Türkçe 'bulıt' sözcüğünden dudak benzeşmesiyle 'bulut' biçimine evrilmiştir.",
+    "ornek_cumle": "Ufukta biriken koyu renkli bulutlar yakında sağanak yağacağını gösteriyordu.",
+    "akraba_kelimeler": [
+      "bulutlu",
+      "bulutsuz",
+      "bulutlanmak"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yağmur",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "yagmur",
+    "anlam": "Bulutlardan sıvı damlalar biçiminde yeryüzüne düşen yağış.",
+    "aciklama": "Eski Türkçe 'yag-' (yağmak) fiilinden türeyen 'yagmur' sözcüğünden gelir.",
+    "ornek_cumle": "İnce ince çiseleyen yağmur kurak tarlalara can verdi.",
+    "akraba_kelimeler": [
+      "yağmak",
+      "yağış",
+      "yağmurluk",
+      "yağmurlu"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kar",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "kar",
+    "anlam": "Havadaki su buharının donarak beyaz kristaller halinde yağması.",
+    "aciklama": "Ortak Türkçenin en eski doğa sözcüklerinden biridir; Dîvânu Lugâti't-Türk'te aynı biçimde geçer.",
+    "ornek_cumle": "Gece boyunca yağan kar sabaha kadar bütün çatıları örttü.",
+    "akraba_kelimeler": [
+      "karlı",
+      "karsız",
+      "karlamak",
+      "kardelen"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yel",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "yel",
+    "anlam": "Havanın yatay yönde esmesiyle oluşan akım, esinti.",
+    "aciklama": "Eski Türkçe 'yel' sözcüğü Orhun Yazıtları'ndan beri rüzgâr anlamında kullanılan öz Türkçe addır.",
+    "ornek_cumle": "Akşamüstü denizden esen serin yel bunaltıcı sıcağı kırdı.",
+    "akraba_kelimeler": [
+      "yelken",
+      "yellemek",
+      "yelkovan",
+      "yelli"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ırmak",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "yırmak / ırmak",
+    "anlam": "Denize veya göle dökülen büyük akarsu.",
+    "aciklama": "Eski Türkçe 'yır-' (yarmak, ayırmak) fiiliyle ilişkili olup toprağı yarıp akan su anlamındadır.",
+    "ornek_cumle": "Kızılırmak, uzun kıvrımlar çizerek Karadeniz'e doğru akar.",
+    "akraba_kelimeler": [
+      "ırmakçık",
+      "ayırmak",
+      "yarmak"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "göl",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "köl",
+    "anlam": "Karalarla çevrili, durgun doğal su birikintisi.",
+    "aciklama": "Eski Türkçe 'köl' biçiminden ön sesin ötümlüleşmesiyle 'göl' haline gelmiştir.",
+    "ornek_cumle": "Sabah sisi dağılınca gölün yüzeyi ayna gibi parlamaya başladı.",
+    "akraba_kelimeler": [
+      "gölet",
+      "gölcük",
+      "göllenmek"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ada",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "atag / ada",
+    "anlam": "Dört yanı sularla çevrili kara parçası.",
+    "aciklama": "Eski Türkçe 'atag' sözcüğünden türemiş olup tüm Türk dillerinde benzer biçimlerde yaşar.",
+    "ornek_cumle": "Vapur yarım saatlik yolculuğun ardından yeşil adanın iskelesine yanaştı.",
+    "akraba_kelimeler": [
+      "adacık",
+      "yarımada",
+      "adalı"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kaya",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "kaya",
+    "anlam": "Yekpare büyük ve sert taş kütlesi.",
+    "aciklama": "Dîvânu Lugâti't-Türk'ten bu yana değişmeden günümüze ulaşan temel coğrafya sözcüğüdür.",
+    "ornek_cumle": "Kıyıdaki dik kayalara çarpan dalgalar beyaz köpükler saçıyordu.",
+    "akraba_kelimeler": [
+      "kayalık",
+      "kayacık",
+      "kayaç"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kum",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "kum",
+    "anlam": "Kayaçların ufalanmasıyla oluşan ince taneli mineral birikintisi.",
+    "aciklama": "Eski Türkçe 'kum' kelimesi ses değişikliğine uğramadan bugüne kadar korunmuştur.",
+    "ornek_cumle": "Çocuklar sahilde ıslak kumdan yüksek kuleler inşa etti.",
+    "akraba_kelimeler": [
+      "kumsal",
+      "kumlu",
+      "kumluk",
+      "kumsaati"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "çiçek",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "çeçek",
+    "anlam": "Bitkilerin renkli ve genellikle kokulu üreme organı.",
+    "aciklama": "Eski Türkçe 'çeçek' biçiminden ilk hecedeki ünlünün daralmasıyla 'çiçek' olmuştur.",
+    "ornek_cumle": "Baharla birlikte kırlar sarı ve mor çiçeklerle bezendi.",
+    "akraba_kelimeler": [
+      "çiçekçi",
+      "çiçeklik",
+      "çiçeklenmek",
+      "çiçekli"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yaprak",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "yapurgak",
+    "anlam": "Bitkilerin dallarında yetişen, fotosentez yapan yassı yeşil organ.",
+    "aciklama": "Eski Türkçe 'yapur-' kökünden 'yapurgak' biçiminde doğmuş, zamanla 'yaprak' olarak kısalmıştır.",
+    "ornek_cumle": "Sonbahar rüzgârı kuruyan yaprakları kaldırımlara savurdu.",
+    "akraba_kelimeler": [
+      "yapraklı",
+      "yapraksız",
+      "yapraklanmak"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "dal",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "tal",
+    "anlam": "Ağacın gövdesinden ayrılan yan kol.",
+    "aciklama": "Eski Türkçe 'tal' (söğüt, ince ağaç kolu) sözcüğünden t-d değişimiyle 'dal' biçimine geçmiştir.",
+    "ornek_cumle": "Serçeler kiraz ağacının en yüksek dalına yuva kurmuştu.",
+    "akraba_kelimeler": [
+      "dallanmak",
+      "dallı",
+      "dalsız"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kök",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "kök",
+    "anlam": "Bitkileri toprağa bağlayan bölüm; bir sözcüğün veya soyun başlangıcı.",
+    "aciklama": "Eski Türkçe 'kök' (temel, asıl, bitki kökü) sözcüğü anlam genişlemesiyle bilim diline de girmiştir.",
+    "ornek_cumle": "Yaşlı meşenin kalın kökleri toprağın derinliklerine kadar uzanıyordu.",
+    "akraba_kelimeler": [
+      "köken",
+      "köklü",
+      "köksüz",
+      "kökten"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ot",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "ot",
+    "anlam": "Odunsu gövdesi olmayan kısa ömürlü yeşil bitki.",
+    "aciklama": "Eski Türkçede hem 'bitki, yeşillik' hem de 'ilaç' anlamında kullanılan çok eski bir köktür.",
+    "ornek_cumle": "Sabah çiyiyle ıslanan taze otlar çayırda yemyeşil parlıyordu.",
+    "akraba_kelimeler": [
+      "otlak",
+      "otlamak",
+      "otsu",
+      "otçul"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "orman",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "orman",
+    "anlam": "Ağaçların sık ve geniş bir alanda oluşturduğu doğal topluluk.",
+    "aciklama": "Orta Türkçede görülen 'orman' sözcüğü Eski Türkçe 'or-' (kesmek) veya 'yış' geleneği içinden gelişmiştir.",
+    "ornek_cumle": "Yürüyüş rotamız çam ağaçlarıyla kaplı serin bir ormanın içinden geçiyordu.",
+    "akraba_kelimeler": [
+      "ormancı",
+      "ormancılık",
+      "ormanlık",
+      "ormansız"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "pınar",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "mıŋar / bıŋar",
+    "anlam": "Yer altından kendiliğinden kaynayarak yüzeye çıkan su kaynağı.",
+    "aciklama": "Eski Türkçe 'mıŋar / bıŋar' sözcüğünden dudak ünsüzü değişimiyle 'pınar' biçimini almıştır.",
+    "ornek_cumle": "Çobanlar öğle sıcağında buz gibi akan pınarın başında dinlendi.",
+    "akraba_kelimeler": [
+      "pınarcık",
+      "su",
+      "göz"
+    ],
+    "zorluk": 2,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "sis",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "sis",
+    "anlam": "Yeryüzüne yakın katmanda yoğunlaşarak görüşü azaltan su buharı.",
+    "aciklama": "Anadolu ve Orta Türkçe döneminden beri kullanılan yalın bir doğa sözcüğüdür.",
+    "ornek_cumle": "Boğaz'ı kaplayan yoğun sis yüzünden vapur seferleri bir süre durdu.",
+    "akraba_kelimeler": [
+      "sisli",
+      "sissiz",
+      "sislenmek"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "dolu",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "tolı",
+    "anlam": "Fırtına bulutlarından donmuş buz taneleri biçiminde düşen yağış.",
+    "aciklama": "Eski Türkçe 'tolı' (buz tanesi yağışı) sözcüğünden ön ses ötümlüleşmesiyle 'dolu' olmuştur.",
+    "ornek_cumle": "Aniden bastıran dolu yüzünden araçlar yol kenarındaki ağaçların altına sığındı.",
+    "akraba_kelimeler": [
+      "dolulu",
+      "dolmak",
+      "dolgun"
+    ],
+    "zorluk": 2,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "çiğ",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "çig",
+    "anlam": "Gece serinliğinde bitkilerin üzerinde biriken ince su damlacıkları; pişmemiş.",
+    "aciklama": "Eski Türkçe 'çig' (nem, ıslaklık, ham) sözcüğünden günümüze ulaşmıştır.",
+    "ornek_cumle": "Şafak vakti çimlerin üzerindeki çiğ taneleri inci gibi parıldıyordu.",
+    "akraba_kelimeler": [
+      "çiğlik",
+      "çiğdem",
+      "çiğnemek"
+    ],
+    "zorluk": 2,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "toz",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "toz",
+    "anlam": "Havadaki veya yüzeylerdeki çok ince toprak ve madde zerrecikleri.",
+    "aciklama": "Dîvânu Lugâti't-Türk'te 'toz' olarak geçen sözcük Eski Türkçe 'toz-' (havalanmak) fiiliyle ilgilidir.",
+    "ornek_cumle": "Toprak yoldan hızla geçen kamyon arkasında yoğun bir toz bulutu bıraktı.",
+    "akraba_kelimeler": [
+      "tozlu",
+      "tozsuz",
+      "tozutmak",
+      "tozlaşma"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kurt",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "kurt",
+    "anlam": "Köpekgillerden yırtıcı yaban hayvanı; böcek larvası.",
+    "aciklama": "Eski Türkçede asıl anlamı 'küçük sürüngen/böcek' iken Oğuzcada 'börü'nün yerini alarak kurt anlamını kazanmıştır.",
+    "ornek_cumle": "Kış gecelerinde uzak tepelerden bir kurt uluması duyuluyordu.",
+    "akraba_kelimeler": [
+      "kurtçuk",
+      "kurtlanmak",
+      "bozkurt"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ayı",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "adıg",
+    "anlam": "İri gövdeli, kalın kürklü ve kış uykusuna yatan memeli hayvan.",
+    "aciklama": "Eski Türkçe 'adıg' sözcüğünden ses değişimiyle (d > y) 'ayı' biçimine dönüşmüştür.",
+    "ornek_cumle": "Boz ayı sonbaharda kış uykusuna hazırlanmak için bolca meyve yer.",
+    "akraba_kelimeler": [
+      "ayıcık",
+      "ayıbalığı",
+      "ayılık"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "at",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "at",
+    "anlam": "Binek ve yük hayvanı olarak evcilleştirilmiş tek tırnaklı memeli.",
+    "aciklama": "Orhun Yazıtları'ndan beri Türk kültürünün temel hayvan adlarından biri olup hiç değişmemiştir.",
+    "ornek_cumle": "Yılkı atları geniş bozkırda rüzgârla yarışır gibi koşuyordu.",
+    "akraba_kelimeler": [
+      "atlı",
+      "atçılık",
+      "atlamak",
+      "atlıkarınca"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "it",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "ıt",
+    "anlam": "Köpek, evcil veya yabanıl köpekgil.",
+    "aciklama": "Orhun Yazıtları ve Dîvânu Lugâti't-Türk'te geçen en eski Türkçe hayvan adıdır.",
+    "ornek_cumle": "Çoban iti sürünün etrafında dönerek koyunları bir arada tuttu.",
+    "akraba_kelimeler": [
+      "itlik",
+      "itburnu",
+      "itdirseği"
+    ],
+    "zorluk": 2,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kuş",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "kuş",
+    "anlam": "Kanatlı, tüylü ve yumurtlayarak üreyen omurgalı hayvan.",
+    "aciklama": "Eski Türkçe 'kuş' kelimesi tarih boyunca ses ve anlamını koruyarak günümüze gelmiştir.",
+    "ornek_cumle": "İlkbaharda göçmen kuşlar yine köyün çatılarına yuva yaptı.",
+    "akraba_kelimeler": [
+      "kuşçu",
+      "kuşluk",
+      "kuşbaşı",
+      "kuşkonmaz"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "balık",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "balık",
+    "anlam": "Suda yaşayan, solungaçlı ve yüzgeçli omurgalı hayvan.",
+    "aciklama": "Eski Türkçe 'balık' sözcüğü su canlısı anlamıyla Dîvânu Lugâti't-Türk'te de kayıtlıdır.",
+    "ornek_cumle": "Berrak derenin içinde küçük balıkların sürü halinde yüzdüğünü gördük.",
+    "akraba_kelimeler": [
+      "balıkçı",
+      "balıkçılık",
+      "balıkesir",
+      "balıksırtı"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "arı",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "arı",
+    "anlam": "Çiçeklerden öz toplayıp bal yapan kanatlı böcek.",
+    "aciklama": "Eski Türkçe 'arı' sözcüğü temizlik anlamındaki 'arıg' ile de sesçe yakın olup DLT'de geçer.",
+    "ornek_cumle": "Kovanın etrafında vızıldayan arılar bahçedeki çiçeklere konuyordu.",
+    "akraba_kelimeler": [
+      "arıcı",
+      "arıcılık",
+      "arılık",
+      "arıkovanı"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kelebek",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "kepelek / kelebek",
+    "anlam": "Renkli ve pullu kanatları olan uçucu böcek.",
+    "aciklama": "Anadolu ve Orta Türkçe ağızlarında 'kepelek' biçiminden göçüşmeyle 'kelebek' halini almıştır.",
+    "ornek_cumle": "Benekli bir kelebek gelinciğin yaprağına konup kanatlarını açtı.",
+    "akraba_kelimeler": [
+      "kelebekçi",
+      "kepelek",
+      "kelebeksi"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yılan",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "yılan",
+    "anlam": "Ayaksız, uzun ve pullu vücutlu sürüngen.",
+    "aciklama": "Eski Türkçe 'yılan' (hayvan ve takvim yılı adı) sözcüğü hiç değişmeden günümüze ulaşmıştır.",
+    "ornek_cumle": "Taşların arasından sıyrılan ince yılan hızla çalılıkta gözden kayboldu.",
+    "akraba_kelimeler": [
+      "yılanbalığı",
+      "yılancık",
+      "yılankavi"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "geyik",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "keyik",
+    "anlam": "Dallı boynuzları olan zarif ve hızlı koşan orman memelisi.",
+    "aciklama": "Eski Türkçede 'keyik' başlangıçta tüm yaban av hayvanlarını karşılarken sonradan bu türe özgüleşmiştir.",
+    "ornek_cumle": "Sessiz ormanda karşılaştığımız geyik bir an bize bakıp ağaçların arasına daldı.",
+    "akraba_kelimeler": [
+      "geyikgiller",
+      "geyikotu",
+      "geyikli"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "koyun",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "koñ / koy",
+    "anlam": "Yününden, sütünden ve etinden yararlanılan uysal çiftlik hayvanı.",
+    "aciklama": "Orhun Yazıtları'nda 'koñ' olarak geçen sözcük Oğuzcada 'koyun' biçimini almıştır.",
+    "ornek_cumle": "Yeşil yamaçta otlayan koyun sürüsü akşam ezanıyla ağıla döndü.",
+    "akraba_kelimeler": [
+      "koyunculuk",
+      "koyunotu",
+      "koyungözü"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kuzu",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "kozı",
+    "anlam": "Koyunun henüz büyümemiş yavrusu.",
+    "aciklama": "Eski Türkçe 'kozı' sözcüğünden ünlü değişimiyle 'kuzu' biçimi ortaya çıkmıştır.",
+    "ornek_cumle": "Baharda doğan beyaz kuzu annesinin yanından hiç ayrılmıyordu.",
+    "akraba_kelimeler": [
+      "kuzulamak",
+      "kuzucuk",
+      "kuzukulağı"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "inek",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "ingek",
+    "anlam": "Sütünden ve etinden yararlanılan dişi sığır.",
+    "aciklama": "Eski Türkçe 'ingek' sözcüğünden geniz 'n'sinin sadeleşmesiyle 'inek' biçimine evrilmiştir.",
+    "ornek_cumle": "Sabah sağımından elde edilen taze süt bakraçlara dolduruldu.",
+    "akraba_kelimeler": [
+      "inekçi",
+      "inekçilik",
+      "sütineği"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "deve",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "tebe / tewey",
+    "anlam": "Sırtında hörgücü bulunan, susuzluğa dayanıklı yük hayvanı.",
+    "aciklama": "Eski Türkçe 'tebe' (DLT'de 'tewey') sözcüğünden ön ses ötümlüleşmesiyle 'deve' olmuştur.",
+    "ornek_cumle": "Eski kervan yollarında deve katarları günlerce çölü aşardı.",
+    "akraba_kelimeler": [
+      "deveci",
+      "devekuşu",
+      "devedikeni"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "tavşan",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "tawışgan",
+    "anlam": "Uzun kulaklı, güçlü arka bacaklı ve hızlı koşan kemirgen memeli.",
+    "aciklama": "Eski Türkçe 'tawışgan' sözcüğünden ses düşmesiyle 'tavşan' biçimine kısalmıştır.",
+    "ornek_cumle": "Tarla kenarındaki yabani tavşan ayak sesini duyunca sıçrayarak kaçtı.",
+    "akraba_kelimeler": [
+      "tavşancıl",
+      "tavşankulağı",
+      "tavşanotu"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kartal",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "kartal",
+    "anlam": "Geniş kanatlı, keskin gözlü büyük yırtıcı kuş.",
+    "aciklama": "Orta ve Eski Türkçeden beri bilinen öz Türkçe yırtıcı kuş adıdır.",
+    "ornek_cumle": "Kaya çıkıntısında bekleyen kartal kanatlarını açıp vadiye süzüldü.",
+    "akraba_kelimeler": [
+      "kartalca",
+      "kartalgiller",
+      "karakartal"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ördek",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "ördek",
+    "anlam": "Perde ayaklı, yassı gagalı su kuşu.",
+    "aciklama": "Dîvânu Lugâti't-Türk'te aynı imla ve anlamla kaydedilmiş eski bir Türkçe sözcüktür.",
+    "ornek_cumle": "Gölün sazlık kıyısında yavrularıyla yüzen ördekleri izledik.",
+    "akraba_kelimeler": [
+      "ördekbaşı",
+      "ördekçil",
+      "ördekotu"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "tilki",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "tilkü",
+    "anlam": "Sivri burunlu, kabarık kuyruklu kurnazlığıyla bilinen yaban hayvanı.",
+    "aciklama": "Eski Türkçe 'tilkü' biçiminden düzleşerek 'tilki' haline gelmiştir.",
+    "ornek_cumle": "Kızıl tilki alacakaranlıkta sessizce orman patikasından geçti.",
+    "akraba_kelimeler": [
+      "tilkilik",
+      "tilkiüzümü",
+      "tilkikuyruğu"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "karınca",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "karınça",
+    "anlam": "Koloniler halinde yaşayan çalışkan küçük böcek.",
+    "aciklama": "Eski Türkçe 'karınçak / karınça' sözcüğünden türemiş öz Türkçe böcek adıdır.",
+    "ornek_cumle": "Karıncalar kış gelmeden yuvalarına tek sıra halinde kırıntı taşıyordu.",
+    "akraba_kelimeler": [
+      "karıncalanmak",
+      "karıncayiyen",
+      "karıncalık"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "baş",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "baş",
+    "anlam": "Vücudun en üst bölümü, kafa; bir şeyin başlangıcı veya önderi.",
+    "aciklama": "Orhun Yazıtları'nda hem organ adı hem de 'önder, başlangıç' anlamıyla geçen temel sözcüktür.",
+    "ornek_cumle": "Uzun süre ekrana bakınca akşam doğru hafif bir baş ağrısı hissetti.",
+    "akraba_kelimeler": [
+      "başkan",
+      "başlamak",
+      "başarı",
+      "başlık"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "göz",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "köz",
+    "anlam": "Işığı algılayarak görmeyi sağlayan duyu organı.",
+    "aciklama": "Eski Türkçe 'köz' sözcüğünden k > g değişimiyle 'göz' olmuştur; çok sayıda türevi vardır.",
+    "ornek_cumle": "Doktor muayene sırasında hastanın göz bebeklerini ışıkla kontrol etti.",
+    "akraba_kelimeler": [
+      "gözlük",
+      "gözlem",
+      "gözcü",
+      "gözyaşı"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kulak",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "kulkak",
+    "anlam": "Sesleri algılayan işitme ve denge organı.",
+    "aciklama": "Eski Türkçe 'kulkak' sözcüğünden ünsüz düşmesiyle 'kulak' biçimine gelmiştir.",
+    "ornek_cumle": "Soğuk rüzgârda şapka takmayınca kulağım iyice üşüdü.",
+    "akraba_kelimeler": [
+      "kulaklık",
+      "kulakçık",
+      "kulaklamak"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "burun",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "burun",
+    "anlam": "Koku almaya ve solunum yapmaya yarayan yüz organı; kara çıkıntısı.",
+    "aciklama": "Eski Türkçeden bu yana hem organ hem de coğrafi çıkıntı anlamında kullanılan öz Türkçe addır.",
+    "ornek_cumle": "Temiz dağ havasını derin bir nefesle burnundan içine çekti.",
+    "akraba_kelimeler": [
+      "burunluk",
+      "burunlamak",
+      "burunsuz"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ağız",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "agız",
+    "anlam": "Yüzün alt bölümünde beslenme ve konuşmaya yarayan açıklık.",
+    "aciklama": "Eski Türkçe 'agız' sözcüğünden yumuşama sonucu 'ağız' olmuştur; lehçe anlamında da kullanılır.",
+    "ornek_cumle": "Diş hekimi düzenli ağız bakımının önemini bir kez daha vurguladı.",
+    "akraba_kelimeler": [
+      "ağızlık",
+      "ağızlamak",
+      "ağızdan"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "diş",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "tiş",
+    "anlam": "Çene kemiklerine yerleşmiş, besinleri ısırmaya ve çiğnemeye yarayan sert yapı.",
+    "aciklama": "Eski Türkçe 'tiş' kelimesinden ön sesin ötümlüleşmesiyle 'diş' biçimini almıştır.",
+    "ornek_cumle": "Her akşam yatmadan önce dişlerini özenle fırçalamayı ihmal etmez.",
+    "akraba_kelimeler": [
+      "dişçi",
+      "dişlik",
+      "dişli",
+      "dişbudak"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "dil",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "til",
+    "anlam": "Ağız içinde tat alma ve konuşmaya yarayan kaslı organ; lisan.",
+    "aciklama": "Eski Türkçe 'til' hem anatomik organı hem de iletişim sistemini (dili) karşılar.",
+    "ornek_cumle": "Yabancı bir dili öğrenmek yeni bir kültürün kapılarını aralar.",
+    "akraba_kelimeler": [
+      "dilbilim",
+      "dilbilgisi",
+      "dilim",
+      "dilsiz"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "el",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "elig",
+    "anlam": "Kolun bilekten sonraki tutma ve dokunma organı.",
+    "aciklama": "Eski Türkçe 'elig' sözcüğünden sondaki hecenin düşmesiyle 'el' halini almıştır.",
+    "ornek_cumle": "Çalışmaya başlamadan önce ellerini sabunla güzelce yıkadı.",
+    "akraba_kelimeler": [
+      "eldiven",
+      "ellemek",
+      "elçi",
+      "elişi"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kol",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "kol",
+    "anlam": "Omuzdan bileğe kadar uzanan üst organ bölümü; yan dal.",
+    "aciklama": "Eski Türkçe 'kol' hem insan vücudunu hem de ırmak veya ordu bölümlerini adlandırmıştır.",
+    "ornek_cumle": "Ağır çantayı taşırken sağ kolu biraz ağrıdığı için mola verdi.",
+    "akraba_kelimeler": [
+      "kolluk",
+      "kollamak",
+      "koltuk",
+      "kolsuz"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ayak",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "adak",
+    "anlam": "Bacağın bilekten aşağıda kalan ve yürümeyi sağlayan bölümü.",
+    "aciklama": "Eski Türkçe 'adak' sözcüğündeki 'd' sesinin 'y'ye dönüşmesiyle 'ayak' biçimi doğmuştur.",
+    "ornek_cumle": "Bütün gün müzeleri gezince ayakları yorgunluktan sızladı.",
+    "akraba_kelimeler": [
+      "ayakkabı",
+      "ayaklık",
+      "ayaklanmak",
+      "ayaksız"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "parmak",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "barmak",
+    "anlam": "El ve ayakların uçlarında bulunan eklemli uzantıların her biri.",
+    "aciklama": "Orta Türkçede 'barmak' olarak geçen sözcük Oğuzcada 'p' ile 'parmak' biçimini almıştır.",
+    "ornek_cumle": "Piyanist ince parmaklarıyla tuşların üzerinde ustaca gezindi.",
+    "akraba_kelimeler": [
+      "parmaklık",
+      "parmaklamak",
+      "başparmak"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yürek",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "yürek",
+    "anlam": "Kanı vücuda pompalayan organ; cesaret ve duygu merkezi.",
+    "aciklama": "Orhun Yazıtları'ndan beri kullanılan bu sözcük aynı zamanda içtenlik ve yiğitlik anlamı taşır.",
+    "ornek_cumle": "Zorluklar karşısında hiç yılmayan yürekli insanlara hayranlık duyarım.",
+    "akraba_kelimeler": [
+      "yürekli",
+      "yüreksiz",
+      "yüreklenmek"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kan",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "kan",
+    "anlam": "Damarların içinde dolaşan hayati kırmızı sıvı.",
+    "aciklama": "Eski Türkçeden bu yana hiçbir ses değişikliği geçirmeden yaşayan temel sözcüklerdendir.",
+    "ornek_cumle": "Sağlık ocağında genel kontrol için bir tüp kan verdi.",
+    "akraba_kelimeler": [
+      "kanamak",
+      "kanlı",
+      "kansız",
+      "kanat"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kemik",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "kemük",
+    "anlam": "Omurgalıların iskeletini oluşturan sert doku.",
+    "aciklama": "Eski ve Orta Türkçe 'kemük' sözcüğünden ünlü uyumuyla 'kemik' biçimine evrilmiştir.",
+    "ornek_cumle": "Kalsiyum açısından zengin besinler kemik sağlığını güçlendirir.",
+    "akraba_kelimeler": [
+      "kemikli",
+      "kemiksiz",
+      "kemikleşmek"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "saç",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "saç",
+    "anlam": "Baş derisini örten kıl topluluğu.",
+    "aciklama": "Orhun Yazıtları'nda ve Dîvânu Lugâti't-Türk'te aynı biçimle yer alan öz Türkçe bir addır.",
+    "ornek_cumle": "Rüzgâr estikçe uzun saçları yüzüne doğru savruluyordu.",
+    "akraba_kelimeler": [
+      "saçlı",
+      "saçsız",
+      "saçak",
+      "saçık"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "sakal",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "sakal",
+    "anlam": "Erkeklerin çene ve yanaklarında çıkan kıllar.",
+    "aciklama": "Dîvânu Lugâti't-Türk'te 'sakal' olarak belgelenmiş, değişmeden günümüze gelmiştir.",
+    "ornek_cumle": "Yaşlı balıkçı ağarmış sakalını sıvazlayarak deniz anılarını anlattı.",
+    "akraba_kelimeler": [
+      "sakallı",
+      "sakalsız",
+      "aksakal"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "tırnak",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "tırŋak",
+    "anlam": "El ve ayak parmaklarının uçlarını koruyan sert boynuzsu tabaka.",
+    "aciklama": "Eski Türkçe 'tırŋak' sözcüğünden geniz ünsüzünün sadeleşmesiyle 'tırnak' oluşmuştur.",
+    "ornek_cumle": "Bahçede çalışırken tırnaklarının arasına ince toprak dolmuştu.",
+    "akraba_kelimeler": [
+      "tırnaklı",
+      "tırnaksız",
+      "tırnaklamak"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "boyun",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "boyun",
+    "anlam": "Başı gövdeye bağlayan dar bölüm.",
+    "aciklama": "Eski Türkçe 'boyun' sözcüğü aynı kökten 'boy' (uzunluk, kabile) ile de ilişkilidir.",
+    "ornek_cumle": "Kışın atkı takmak boynumuzu soğuktan korumaya yardımcı olur.",
+    "akraba_kelimeler": [
+      "boyunluk",
+      "boyunduruk",
+      "boylu"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "omuz",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "omuz",
+    "anlam": "Kolun gövdeyle birleştiği üst eklem bölgesi.",
+    "aciklama": "Dîvânu Lugâti't-Türk'ten beri bilinen ve Türkçenin tüm dönemlerinde yaşayan vücut adıdır.",
+    "ornek_cumle": "Eski dostunu görünce sevinçle omzuna dokunup hal hatır sordu.",
+    "akraba_kelimeler": [
+      "omuzlamak",
+      "omuzluk",
+      "omuzdaş"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "sırt",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "sırt",
+    "anlam": "Vücudun boyundan bele kadar uzanan arka bölümü; dağ uzantısı.",
+    "aciklama": "Eski Türkçe 'sırt' hem insan vücudunun arkasını hem de yüksek arazi kabartısını anlatır.",
+    "ornek_cumle": "Kampa giderken uyku tulumunu sırt çantasına bağladı.",
+    "akraba_kelimeler": [
+      "sırtlamak",
+      "sırtlık",
+      "balıksırtı"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "bel",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "bel",
+    "anlam": "Gövdenin göğüs ile kalça arasındaki dar bölgesi; dağ geçidi.",
+    "aciklama": "Eski Türkçe 'bel' sözcüğü coğrafyada iki tepe arasındaki geçit anlamında da kullanılır.",
+    "ornek_cumle": "Ağır koliyi yanlış kaldırdığı için beli birkaç gün ağrıdı.",
+    "akraba_kelimeler": [
+      "bellemek",
+      "belkemiği",
+      "bellik"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "diz",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "tiz",
+    "anlam": "Uyluk ile bacak arasındaki eklem bölümü.",
+    "aciklama": "Eski Türkçe 'tiz' sözcüğünden ön sesin ötümlüleşmesiyle 'diz' biçimini almıştır.",
+    "ornek_cumle": "Koşuya başlamadan önce diz eklemlerini ısıtmak sakatlığı önler.",
+    "akraba_kelimeler": [
+      "dizlik",
+      "dizgin",
+      "dizlemek"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "uyku",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "udıku",
+    "anlam": "Zihnin ve bedenin dinlendiği doğal bilinç gevşemesi durumu.",
+    "aciklama": "Eski Türkçe 'udı-' (uyumak) fiilinden türeyen 'udıku' sözcüğünün ses düşmesiyle kısalmış halidir.",
+    "ornek_cumle": "Düzenli gece uykusu gün boyu zinde kalmanın en temel koşuludur.",
+    "akraba_kelimeler": [
+      "uyumak",
+      "uykusuz",
+      "uykulu",
+      "uykucu"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "düş",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "tüş",
+    "anlam": "Uyku sırasında zihinde beliren görüntüler ve olaylar dizisi, rüya.",
+    "aciklama": "Eski Türkçe 'tüş' sözcüğünden ön ses değişimiyle 'düş' olmuştur; 'düşünce' ile aynı köktendir.",
+    "ornek_cumle": "Çocukken gördüğü o renkli düşü yıllar sonra bile unutmamıştı.",
+    "akraba_kelimeler": [
+      "düşlemek",
+      "düşsel",
+      "düşünmek",
+      "düşünce"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "söz",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "söz",
+    "anlam": "Düşünceyi anlatan sesli veya yazılı anlatım birimi, kelam.",
+    "aciklama": "Orhun Yazıtları'nda 'sözüm' biçiminde geçen en köklü iletişim sözcüklerindendir.",
+    "ornek_cumle": "Verdiği sözü her koşulda tutması çevresindekilerin güvenini kazandı.",
+    "akraba_kelimeler": [
+      "sözlük",
+      "sözcü",
+      "sözleşme",
+      "söylemek"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ad",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "at",
+    "anlam": "Bir kimseyi, nesneyi veya kavramı tanıtmaya yarayan sözcük, isim.",
+    "aciklama": "Eski Türkçe 'at' (unvan, isim) sözcüğünden sondaki ünsüzün ötümlüleşmesiyle 'ad' olmuştur.",
+    "ornek_cumle": "Köyün meydanındaki asırlık ağaca halk tarafından 'Ulu Çınar' adı verilmiş.",
+    "akraba_kelimeler": [
+      "adlandırmak",
+      "adaş",
+      "adsız",
+      "adlı"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yaş",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "yaş",
+    "anlam": "Doğumdan beri geçen yıl sayısı; ıslak, nemli; gözyaşı.",
+    "aciklama": "Eski Türkçe 'yaş' hem 'ömür yılı' hem de 'taze, ıslak' anlamlarını birlikte taşır.",
+    "ornek_cumle": "Küçük yaşına rağmen bağlamayı büyük bir ustalıkla çalıyordu.",
+    "akraba_kelimeler": [
+      "yaşamak",
+      "yaşam",
+      "yaşlı",
+      "yaşıt"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "gün",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "kün",
+    "anlam": "Yirmi dört saatlik zaman birimi; güneş ışığı.",
+    "aciklama": "Eski Türkçe 'kün' sözcüğünden ön ses ötümlüleşmesiyle 'gün' biçimine gelmiştir.",
+    "ornek_cumle": "Yeni yılın ilk gününde bütün aile kahvaltı sofrasında bir araya geldi.",
+    "akraba_kelimeler": [
+      "güneş",
+      "gündüz",
+      "günlük",
+      "güncel"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ay",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "ay",
+    "anlam": "Dünya'nın uydusu olan gök cismi; yılın on ikide biri.",
+    "aciklama": "Orhun Yazıtları'ndan beri gök cismi ve takvim birimi olarak aynı biçimde kullanılmaktadır.",
+    "ornek_cumle": "Dolunay zamanı ay ışığı denizin üzerinde uzun bir gümüş yol çizer.",
+    "akraba_kelimeler": [
+      "aylık",
+      "aydın",
+      "aydınlık",
+      "ayçiçeği"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yıl",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "yıl",
+    "anlam": "Dünya'nın Güneş çevresindeki bir tam dönüş süresi, on iki ay.",
+    "aciklama": "Eski Türkçe 'yıl' sözcüğü Orhun Yazıtları'nda tarih düşürme ifadelerinde sıkça geçer.",
+    "ornek_cumle": "Bu yıl hasat beklenenden daha bereketli geçti.",
+    "akraba_kelimeler": [
+      "yıllık",
+      "yıldönümü",
+      "yıllanmak"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "gece",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "keçe",
+    "anlam": "Güneşin batmasından doğmasına kadar süren karanlık zaman dilimi.",
+    "aciklama": "Eski Türkçe 'keç' (geç) kökünden türeyen 'keçe' sözcüğünden ses değişimiyle 'gece' olmuştur.",
+    "ornek_cumle": "Gece yarısı bastıran sessizlikte sadece saat tik takları duyuluyordu.",
+    "akraba_kelimeler": [
+      "gecelemek",
+      "gecekondu",
+      "geceyarısı",
+      "geç"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "öğle",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "ödleg",
+    "anlam": "Günün tam ortası, güneşin en yüksekte olduğu vakit.",
+    "aciklama": "Eski Türkçe 'öd' (zaman) kökünden türemiş 'ödleg' sözcüğünün ses değişimiyle bugünkü biçimidir.",
+    "ornek_cumle": "Öğle arasında meslektaşlarıyla bahçedeki gölgelikte çay içti.",
+    "akraba_kelimeler": [
+      "öğlen",
+      "öğleyin",
+      "öğleden"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "dün",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "tün",
+    "anlam": "Bugünden bir önceki gün.",
+    "aciklama": "Eski Türkçede 'gece' anlamına gelen 'tün' sözcüğü zamanla 'bir önceki gün' anlamını kazanmıştır.",
+    "ornek_cumle": "Dün akşam izlediğimiz tiyatro oyunu izleyicilerden tam not aldı.",
+    "akraba_kelimeler": [
+      "dünkü",
+      "dünden",
+      "tünek"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yarın",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "yarın",
+    "anlam": "Bugünden hemen sonraki gün; gelecek zaman.",
+    "aciklama": "Eski Türkçe 'yar-' (aydınlanmak, yarılmak) fiiliyle bağlantılı olup Dîvânu Lugâti't-Türk'te geçer.",
+    "ornek_cumle": "Yarın sabah erkenden trenle Ankara'ya hareket edeceğiz.",
+    "akraba_kelimeler": [
+      "yarınki",
+      "yarınsız",
+      "yarınlar"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kış",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "kış",
+    "anlam": "Yılın en soğuk mevsimi.",
+    "aciklama": "Orhun Yazıtları'nda 'kışla-' fiiliyle birlikte görülen en eski mevsim adlarından biridir.",
+    "ornek_cumle": "Uzun süren kış mevsiminin ardından ilk cemreler toprağa düştü.",
+    "akraba_kelimeler": [
+      "kışlak",
+      "kışlamak",
+      "kışlık",
+      "kışın"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "süt",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "süt",
+    "anlam": "Memeli hayvanların yavrularını beslediği besleyici beyaz sıvı.",
+    "aciklama": "Eski Türkçe 'süt' kelimesi ses ve anlamını koruyarak tüm Türk lehçelerinde yaşamaktadır.",
+    "ornek_cumle": "Kahvaltıda bir bardak ılık süt içmek güne enerjik başlamayı sağlar.",
+    "akraba_kelimeler": [
+      "sütçü",
+      "sütlü",
+      "sütlaç",
+      "sütsüz"
+    ],
+    "zorluk": 1,
+    "kategori": "Yemek & İçecek",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "bal",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "bal",
+    "anlam": "Arıların çiçek özlerinden ürettiği tatlı ve kıvamlı besin.",
+    "aciklama": "Dîvânu Lugâti't-Türk'te kayıtlı olan bu sözcük Türk mutfağının en eski tatlandırıcısını adlandırır.",
+    "ornek_cumle": "Yayladan getirilen süzme çiçek balını sıcak ekmeğin üzerine sürdük.",
+    "akraba_kelimeler": [
+      "balcı",
+      "balcılık",
+      "ballı",
+      "balkabağı"
+    ],
+    "zorluk": 1,
+    "kategori": "Yemek & İçecek",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yağ",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "yag",
+    "anlam": "Suda erimeyen, besinlerde ve sanayide kullanılan kaygan madde.",
+    "aciklama": "Eski Türkçe 'yag' sözcüğünden yumuşak 'ğ' ile günümüz Türkçesine geçmiştir.",
+    "ornek_cumle": "Yemeğe bir kaşık zeytinyağı ekleyince lezzeti bambaşka oldu.",
+    "akraba_kelimeler": [
+      "yağlı",
+      "yağsız",
+      "yağlamak",
+      "tereyağı"
+    ],
+    "zorluk": 1,
+    "kategori": "Yemek & İçecek",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "tuz",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "tuz",
+    "anlam": "Yemeklere tat vermek ve besinleri saklamak için kullanılan kristal mineral.",
+    "aciklama": "Eski Türkçeden bu yana değişmeden korunan temel mutfak ve ticaret sözcüklerindendir.",
+    "ornek_cumle": "Çorbaya bir tutam kaya tuzu atınca tadı tam yerine oturdu.",
+    "akraba_kelimeler": [
+      "tuzlu",
+      "tuzsuz",
+      "tuzluk",
+      "tuzlamak"
+    ],
+    "zorluk": 1,
+    "kategori": "Yemek & İçecek",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "un",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "un",
+    "anlam": "Tahıl tanelerinin değirmende öğütülmesiyle elde edilen ince toz.",
+    "aciklama": "Dîvânu Lugâti't-Türk'te 'un' olarak geçen sözcük ekmek ve hamur işlerinin temelidir.",
+    "ornek_cumle": "Börek açmak için tezgâhın üzerine ince bir kat un serpti.",
+    "akraba_kelimeler": [
+      "unlu",
+      "unsuz",
+      "unlamak"
+    ],
+    "zorluk": 1,
+    "kategori": "Yemek & İçecek",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "et",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "et",
+    "anlam": "İnsan ve hayvan vücudundaki kas dokusu; besin olarak tüketilen bölüm.",
+    "aciklama": "Eski Türkçe 'et' sözcüğü Orhun Yazıtları'ndan beri ses değişikliği olmadan kullanılmaktadır.",
+    "ornek_cumle": "Kısık ateşte ağır ağır pişen et lokum gibi yumuşacık oldu.",
+    "akraba_kelimeler": [
+      "etli",
+      "etsiz",
+      "etçil",
+      "etobur"
+    ],
+    "zorluk": 1,
+    "kategori": "Yemek & İçecek",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "aş",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "aş",
+    "anlam": "Pişirilmiş yemek, sıcak gıda.",
+    "aciklama": "Orhun Yazıtları'nda 'aşsız' biçiminde de geçen, 'yiyecek, ziyafet' anlamındaki öz Türkçe köktür.",
+    "ornek_cumle": "Anadolu'da komşular birbirine sıcak aş göndermeyi güzel bir gelenek bilir.",
+    "akraba_kelimeler": [
+      "aşçı",
+      "aşhane",
+      "aşlık",
+      "aşermek"
+    ],
+    "zorluk": 2,
+    "kategori": "Yemek & İçecek",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yemek",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "ye-mek",
+    "anlam": "Karın doyurmak için tüketilen yiyecek; beslenmek eylemi.",
+    "aciklama": "Eski Türkçe 'ye-' (yemek) fiiline mastar eki '-mek' getirilerek kalıplaşmış addır.",
+    "ornek_cumle": "Akşam yemeğinde bütün aile uzun masanın etrafında toplandı.",
+    "akraba_kelimeler": [
+      "yemeklik",
+      "yemekhane",
+      "yiyecek",
+      "yem"
+    ],
+    "zorluk": 1,
+    "kategori": "Yemek & İçecek",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kaşık",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "kaşuk",
+    "anlam": "Çukur ucuyla sıvı veya taneli yiyecekleri almaya yarayan mutfak aracı.",
+    "aciklama": "Eski Türkçe 'kaşuk' sözcüğünden türemiş olup geleneksel tahta kaşık zanaatıyla özdeşleşmiştir.",
+    "ornek_cumle": "Sıcak tarhana çorbasını tahta kaşıkla içmek ayrı bir tat verir.",
+    "akraba_kelimeler": [
+      "kaşıkçı",
+      "kaşıklık",
+      "kaşıklamak"
+    ],
+    "zorluk": 1,
+    "kategori": "Yemek & İçecek",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "bıçak",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "bıçgak",
+    "anlam": "Bir sap ile keskin metal ağızdan oluşan kesme aracı.",
+    "aciklama": "Eski Türkçe 'bıç-' (kesmek, biçmek) fiilinden türeyen 'bıçgak' sözcüğünden kısalmıştır.",
+    "ornek_cumle": "Şef, sebzeleri doğramak için keskin mutfak bıçağını eline aldı.",
+    "akraba_kelimeler": [
+      "bıçakçı",
+      "bıçaklamak",
+      "biçmek",
+      "bıçkı"
+    ],
+    "zorluk": 1,
+    "kategori": "Yemek & İçecek",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "çanak",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "çanak",
+    "anlam": "Topraktan veya metalden yapılan yayvan ve çukur kap.",
+    "aciklama": "Dîvânu Lugâti't-Türk'te kayıtlı olan sözcük Anadolu çömlekçiliğinde günümüze dek yaşamıştır.",
+    "ornek_cumle": "Çömlek ustası dönen tezgahta topraktan derin bir çanak şekillendirdi.",
+    "akraba_kelimeler": [
+      "çanakçı",
+      "çanaklık",
+      "çanakçömlek"
+    ],
+    "zorluk": 2,
+    "kategori": "Yemek & İçecek",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kazan",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "kazgan",
+    "anlam": "Çok miktarda yemek veya su kaynatmaya yarayan büyük metal kap.",
+    "aciklama": "Eski Türkçe 'kazgan' sözcüğünden ünsüz düşmesiyle 'kazan' biçimini almıştır.",
+    "ornek_cumle": "Düğün yemeği için köy meydanında dev bakır kazanlar kuruldu.",
+    "akraba_kelimeler": [
+      "kazancı",
+      "kazandibi",
+      "kazanmak"
+    ],
+    "zorluk": 1,
+    "kategori": "Yemek & İçecek",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kova",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "koga / kowa",
+    "anlam": "Su veya başka maddeler taşımaya yarayan kulplu kap.",
+    "aciklama": "Eski Türkçe 'koga' (deri veya tahta su kabı) sözcüğünden ses değişimiyle 'kova' olmuştur.",
+    "ornek_cumle": "Kuyudan çektiği buz gibi suyla dolu kovayı bahçe duvarının dibine koydu.",
+    "akraba_kelimeler": [
+      "kovacık",
+      "kovalık"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ip",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "yip",
+    "anlam": "Liflerin bükülmesiyle yapılan ince ve sağlam bağ.",
+    "aciklama": "Eski Türkçe 'yip' sözcüğünden baştaki 'y' sesinin düşmesiyle 'ip' biçimine gelmiştir.",
+    "ornek_cumle": "Çamaşırları asmak için iki ağaç arasına sağlam bir ip gerdik.",
+    "akraba_kelimeler": [
+      "iplik",
+      "ipsiz",
+      "iplemek"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ok",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "ok",
+    "anlam": "Yayla fırlatılan sivri uçlu atış aracı; yön işareti.",
+    "aciklama": "Orhun Yazıtları'nda hem silah hem de 'boy, topluluk' anlamıyla geçen kadim bir sözcüktür.",
+    "ornek_cumle": "Kemankeş, hedefi tam ortasından vurmak için okunu özenle yerleştirdi.",
+    "akraba_kelimeler": [
+      "okçu",
+      "okçuluk",
+      "okluk",
+      "oklava"
+    ],
+    "zorluk": 1,
+    "kategori": "Spor & Eğlence",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yay",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "ya",
+    "anlam": "Ok atmaya yarayan esnek kavisli araç; esnek metal parça.",
+    "aciklama": "Eski Türkçe 'ya' sözcüğüne sonradan 'y' sesi eklenmesiyle 'yay' biçimini almıştır.",
+    "ornek_cumle": "Geleneksel Türk yayı kurulduğunda yüksek bir gerilim gücü üretir.",
+    "akraba_kelimeler": [
+      "yaylı",
+      "yayvan",
+      "yayla",
+      "yaymak"
+    ],
+    "zorluk": 1,
+    "kategori": "Spor & Eğlence",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kılıç",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "kılıç",
+    "anlam": "Uzun, keskin ve kavisli veya düz metal savaş aracı.",
+    "aciklama": "Orhun Yazıtları'nda 'kılıçla-' fiiliyle birlikte görülen eski Türkçe silah adıdır.",
+    "ornek_cumle": "Müzede sergilenen işlemeli kılıçlar dönemin demircilik sanatını yansıtıyor.",
+    "akraba_kelimeler": [
+      "kılıççı",
+      "kılıçbalığı",
+      "kılıçlamak"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kalkan",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "kalkan",
+    "anlam": "Savaşta ok ve kılıç darbelerinden korunmak için kullanılan siper.",
+    "aciklama": "Dîvânu Lugâti't-Türk'te kayıtlı olan sözcük koruyucu anlamıyla günümüzde de mecaz olarak yaşar.",
+    "ornek_cumle": "Askerler saldırı sırasında yan yana durarak kalkanlarıyla bir duvar ördü.",
+    "akraba_kelimeler": [
+      "kalkancı",
+      "kalkanbalığı",
+      "kalkmak"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ev",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "eb",
+    "anlam": "İnsanların içinde yaşadığı konut; aile ocağı.",
+    "aciklama": "Eski Türkçe 'eb' (çadır, yurt, mesken) sözcüğünden b > v değişimiyle 'ev' olmuştur.",
+    "ornek_cumle": "Penceresi bahçeye bakan küçük ama sıcak bir evde yaşıyorlardı.",
+    "akraba_kelimeler": [
+      "evli",
+      "evcil",
+      "evlilik",
+      "evsiz"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "oda",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "otag",
+    "anlam": "Bir evin veya yapının duvarlarla bölünmüş her bir bölümü.",
+    "aciklama": "Eski Türkçe 'otağ' (büyük çadır, konak) sözcüğünden zamanla kısalıp 'oda' biçimini almıştır.",
+    "ornek_cumle": "Çalışma odasının duvarları tavana kadar kitap raflarıyla kaplıydı.",
+    "akraba_kelimeler": [
+      "odacık",
+      "odalı",
+      "otağ"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "çatı",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "çat-ı",
+    "anlam": "Yapıların üstünü örten ve yağıştan koruyan eğimli bölüm.",
+    "aciklama": "Türkçe 'çatmak' (birleştirmek, örtmek) fiilinden '-ı' yapım ekiyle türetilmiştir.",
+    "ornek_cumle": "Fırtınadan sonra çatının kırılan kiremitleri ustalarca onarıldı.",
+    "akraba_kelimeler": [
+      "çatmak",
+      "çatılı",
+      "çatısız",
+      "çatışmak"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "eşik",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "eşik",
+    "anlam": "Kapı altındaki basamak; bir durumun başlangıç sınırı.",
+    "aciklama": "Dîvânu Lugâti't-Türk'ten beri bilinen sözcük bugün bilimde 'eşik değeri' teriminde de yaşar.",
+    "ornek_cumle": "Misafiri kapının eşiğinde güler yüzle karşılayıp içeri buyur ettiler.",
+    "akraba_kelimeler": [
+      "eşikli",
+      "eşiksiz",
+      "eşikaltı"
+    ],
+    "zorluk": 2,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "beşik",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "beşik",
+    "anlam": "Bebeklerin yatırıldığı sallanabilir küçük yatak.",
+    "aciklama": "Eski Türkçe 'beşik' (bebek yatağı) kelimesi hiç bozulmadan günümüze ulaşmıştır.",
+    "ornek_cumle": "Anne, bebeğini uyutmak için tahta beşiği yavaşça salladı.",
+    "akraba_kelimeler": [
+      "beşikçi",
+      "beşiklik",
+      "beşikkaya"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yol",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "yol",
+    "anlam": "Üzerinde yürünen veya taşıtların gittiği şerit; yöntem.",
+    "aciklama": "Orhun Yazıtları'nda hem ulaşım güzergâhı hem de 'kez, defa' anlamıyla geçer.",
+    "ornek_cumle": "Köye giden taş döşeli yol baharda gelinciklerle çevrelenir.",
+    "akraba_kelimeler": [
+      "yolcu",
+      "yolculuk",
+      "yolluk",
+      "yollamak"
+    ],
+    "zorluk": 1,
+    "kategori": "Denizcilik & Ulaşım",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "gemi",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "kemi",
+    "anlam": "Su üzerinde yolcu veya yük taşıyan büyük deniz aracı.",
+    "aciklama": "Eski Türkçe 'kemi' sözcüğünden k > g değişimiyle 'gemi' halini almıştır.",
+    "ornek_cumle": "Yük gemisi sabah saatlerinde limandan ayrılarak açık denize çıktı.",
+    "akraba_kelimeler": [
+      "gemici",
+      "gemicilik",
+      "gemiye"
+    ],
+    "zorluk": 1,
+    "kategori": "Denizcilik & Ulaşım",
+    "kaynak": "TDK / Wiktionary"
+  }
+]

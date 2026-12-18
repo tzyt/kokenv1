@@ -1,0 +1,2203 @@
+[
+  {
+    "kelime": "kitap",
+    "koken_dil": "Arapça",
+    "giris_yili": 1069,
+    "giris_donemi": "11. yüzyıl (Kutadgu Bilig)",
+    "orijinal": "kitāb (كتاب)",
+    "anlam": "Basılı veya el yazması sayfaların ciltlenmiş bütünü.",
+    "aciklama": "Arapça 'k-t-b' (yazmak) kökünden türeyen 'kitāb' sözcüğünden gelir; İslamiyet sonrası erken Türkçe metinlere girmiştir.",
+    "ornek_cumle": "Masadaki yeni kitabı bir solukta okuyup bitirdim.",
+    "akraba_kelimeler": [
+      "kâtip",
+      "mektup",
+      "kütüphane",
+      "kitabet"
+    ],
+    "zorluk": 1,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kalem",
+    "koken_dil": "Arapça",
+    "giris_yili": 1069,
+    "giris_donemi": "11. yüzyıl (Kutadgu Bilig)",
+    "orijinal": "qalam (قلم)",
+    "anlam": "Yazı yazmaya veya çizim yapmaya yarayan araç.",
+    "aciklama": "Arapça 'qalam' sözcüğünden Türkçeye geçmiştir; Arapçaya da kamış anlamındaki antik Yunanca 'kalamos'tan girmiştir.",
+    "ornek_cumle": "Deftere not almak için mavi mürekkepli bir kalem çıkardı.",
+    "akraba_kelimeler": [
+      "kalemtıraş",
+      "kalemlik",
+      "kalemkâr"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kahve",
+    "koken_dil": "Arapça",
+    "giris_yili": 1555,
+    "giris_donemi": "16. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "qahwa (قهوة)",
+    "anlam": "Kavrulup öğütülmüş çekirdeklerden hazırlanan koyu içecek.",
+    "aciklama": "Arapça 'qahwa' kelimesinden 16. yüzyılda İstanbul'a ulaşmış, buradan da Avrupa dillerine yayılmıştır.",
+    "ornek_cumle": "Sabahları uyanır uyanmaz sade bir Türk kahvesi içerim.",
+    "akraba_kelimeler": [
+      "kahvehane",
+      "kahveci",
+      "kahverengi"
+    ],
+    "zorluk": 1,
+    "kategori": "Yemek & İçecek",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "saat",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "sāʿa (ساعة)",
+    "anlam": "Zamanı ölçen aygıt veya altmış dakikalık süre.",
+    "aciklama": "Arapça 'an, zaman birimi' anlamındaki 'sāʿa' sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Toplantı tam saat onda başlayacağı için erkenden yola çıktık.",
+    "akraba_kelimeler": [
+      "saatçi",
+      "saatlik",
+      "saatli"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "dünya",
+    "koken_dil": "Arapça",
+    "giris_yili": 1069,
+    "giris_donemi": "11. yüzyıl (Kutadgu Bilig)",
+    "orijinal": "dunyā (دنيا)",
+    "anlam": "Üzerinde yaşadığımız yer küre; evren, yeryüzü.",
+    "aciklama": "Arapça 'en yakın (olan yaşam)' anlamındaki 'dunyā' sıfatından isimleşerek Karahanlı Türkçesinden beri kullanılmıştır.",
+    "ornek_cumle": "Uzaydan bakıldığında dünya masmavi bir küre gibi görünür.",
+    "akraba_kelimeler": [
+      "dünyevi",
+      "edna",
+      "dünyalık"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "sabah",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "ṣabāḥ (صباح)",
+    "anlam": "Günün güneş doğumuyla başlayan ilk saatleri.",
+    "aciklama": "Arapça 'aydınlanmak, tan ağarmak' kökünden gelen 'ṣabāḥ' sözcüğünden alınmıştır.",
+    "ornek_cumle": "Serin bir yaz sabahında sahil boyunca yürüdük.",
+    "akraba_kelimeler": [
+      "sabahlık",
+      "sabahçı",
+      "sabahlamak"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "hayal",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "ḫayāl (خيال)",
+    "anlam": "Zihinde tasarlanan görüntü, düş, imge.",
+    "aciklama": "Arapça 'zihinde canlanan suret' anlamındaki 'ḫayāl' kelimesinden Türkçeye geçmiştir.",
+    "ornek_cumle": "Çocukluğundan beri kendi kitabevini açmanın hayalini kuruyordu.",
+    "akraba_kelimeler": [
+      "hayali",
+      "tahayyül",
+      "muhayyile"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "hava",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "hawāʾ (هواء)",
+    "anlam": "Yerküreyi saran gaz karışımı; atmosfer durumu.",
+    "aciklama": "Arapça 'boşluk, esinti, atmosfer' anlamındaki 'hawāʾ' sözcüğünden Türkçeye girmiştir.",
+    "ornek_cumle": "Öğleden sonra hava birden soğudu ve yağmur başladı.",
+    "akraba_kelimeler": [
+      "havai",
+      "havadar",
+      "havalanmak"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "haber",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "ḫabar (خبر)",
+    "anlam": "Bir olay veya durum üzerine edinilen bilgi, duyuru.",
+    "aciklama": "Arapça 'bilmek, bildirmek' anlamındaki 'ḫ-b-r' kökünden türeyen 'ḫabar'dan gelir.",
+    "ornek_cumle": "Akşam bülteninde beklenen müjdeli haber nihayet duyuruldu.",
+    "akraba_kelimeler": [
+      "ihbar",
+      "muhabir",
+      "haberdar",
+      "istihbarat"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "misafir",
+    "koken_dil": "Arapça",
+    "giris_yili": 1350,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "musāfir (مسافر)",
+    "anlam": "Kısa süreliğine bir yere gelen konuk.",
+    "aciklama": "Arapça 's-f-r' (yolculuk etmek) kökünden 'yolcu' anlamına gelen 'musāfir' sözcüğünden geçmiştir.",
+    "ornek_cumle": "Akşam yemeğine gelecek misafirler için özenle sofra hazırladık.",
+    "akraba_kelimeler": [
+      "misafirperver",
+      "sefer",
+      "sefaret"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "zaman",
+    "koken_dil": "Arapça",
+    "giris_yili": 1069,
+    "giris_donemi": "11. yüzyıl (Kutadgu Bilig)",
+    "orijinal": "zamān (زمان)",
+    "anlam": "Olayların art arda akıp gittiği kesintisiz süreç.",
+    "aciklama": "Arapça 'zamān' kelimesi 11. yüzyıldan beri Türkçede temel zaman kavramı olarak yerleşmiştir.",
+    "ornek_cumle": "Zaman ilerledikçe o eski hatıralar daha da değer kazanıyor.",
+    "akraba_kelimeler": [
+      "zamane",
+      "zamansız",
+      "zamanlama"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "vakit",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "waqt (وقت)",
+    "anlam": "Belirli bir zaman dilimi, çağ, an.",
+    "aciklama": "Arapça 'waqt' sözcüğünden ünlü türemesiyle 'vakit' biçimini almıştır.",
+    "ornek_cumle": "Akşam ezanı vakti yaklaşınca sokaklar yavaş yavaş tenhalaştı.",
+    "akraba_kelimeler": [
+      "vaktinde",
+      "muvakkat",
+      "vakitli"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "dakika",
+    "koken_dil": "Arapça",
+    "giris_yili": 1500,
+    "giris_donemi": "15-16. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "daqīqa (دقيقة)",
+    "anlam": "Saatin altmışta birine eşit zaman birimi; çok kısa süre.",
+    "aciklama": "Arapça 'd-q-q' (incelemek, ufalamak) kökünden 'ince bölüm' anlamındaki 'daqīqa'dan alınmıştır.",
+    "ornek_cumle": "Otobüsün gelmesine sadece beş dakika kaldı.",
+    "akraba_kelimeler": [
+      "dakik",
+      "tetkik",
+      "dikkat"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "saniye",
+    "koken_dil": "Arapça",
+    "giris_yili": 1550,
+    "giris_donemi": "16. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "ṯāniya (ثانية)",
+    "anlam": "Dakikanın altmışta birine eşit temel zaman birimi.",
+    "aciklama": "Arapça 'ṯ-n-y' (ikinci olmak) kökünden 'ikinci alt bölme' anlamındaki 'ṯāniya'dan Türkçeye geçmiştir.",
+    "ornek_cumle": "Yüz metre koşusunu rakiplerinden yarım saniye önde tamamladı.",
+    "akraba_kelimeler": [
+      "saniyelik",
+      "istisna",
+      "tesniye"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "asır",
+    "koken_dil": "Arapça",
+    "giris_yili": 1450,
+    "giris_donemi": "15. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "ʿaṣr (عصر)",
+    "anlam": "Yüz yıllık zaman dilimi, yüzyıl; çağ, devir.",
+    "aciklama": "Arapça 'zaman, dönem, ikindi vakti' anlamındaki 'ʿaṣr' sözcüğünden ünlü türemesiyle Türkçeye geçmiştir.",
+    "ornek_cumle": "Bu tarihi konak bir asrı aşkın süredir ayakta duruyor.",
+    "akraba_kelimeler": [
+      "asri",
+      "muasır",
+      "asırlık"
+    ],
+    "zorluk": 2,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "devir",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "dawr (دور)",
+    "anlam": "Dönme, dolanma; kendine özgü özellikleri olan tarih dönemi, çağ.",
+    "aciklama": "Arapça 'd-w-r' (dönmek) kökünden gelen 'dawr' sözcüğünden ünlü türemesiyle 'devir' olmuştur.",
+    "ornek_cumle": "Sanayi devrimi insanlık tarihinde yeni bir devir açtı.",
+    "akraba_kelimeler": [
+      "devran",
+      "devriye",
+      "daire",
+      "tedvir"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "şafak",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "şafaq (شفق)",
+    "anlam": "Güneş doğmadan önce ufukta beliren kızıllık ve aydınlık.",
+    "aciklama": "Arapça 'şafaq' (tan veya gün batımı kızıllığı) sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Balıkçılar şafak sökerken tekneleriyle denize açıldı.",
+    "akraba_kelimeler": [
+      "şafaklı",
+      "şafaksız",
+      "müşfik"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "an",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "ān (آن)",
+    "anlam": "Zamanın bölünemeyecek kadar kısa parçası, lahza.",
+    "aciklama": "Arapça 'vakit, şimdiki zaman' anlamındaki 'ān' sözcüğünden Türkçeye yerleşmiştir.",
+    "ornek_cumle": "O güzel haberi duyduğum an dünyalar benim oldu.",
+    "akraba_kelimeler": [
+      "anlık",
+      "ani",
+      "aniden"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "cevap",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "cawāb (جواب)",
+    "anlam": "Bir soruya veya isteğe verilen karşılık, yanıt.",
+    "aciklama": "Arapça 'cawāb' kelimesinden son ses sertleşmesiyle Türkçeye geçmiştir.",
+    "ornek_cumle": "Gönderdiğim e-postaya aynı gün içinde nazik bir cevap geldi.",
+    "akraba_kelimeler": [
+      "cevaplamak",
+      "cevaplı",
+      "cevapsız"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "sual",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "suʾāl (سؤال)",
+    "anlam": "Bir şey öğrenmek amacıyla sorulan soru.",
+    "aciklama": "Arapça 's-ʾ-l' (sormak, istemek) kökünden türeyen 'suʾāl' sözcüğünden alınmıştır.",
+    "ornek_cumle": "Öğrencinin yönelttiği zor sual bütün sınıfı düşündürdü.",
+    "akraba_kelimeler": [
+      "mesul",
+      "mesuliyet",
+      "sualsiz"
+    ],
+    "zorluk": 2,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "akıl",
+    "koken_dil": "Arapça",
+    "giris_yili": 1069,
+    "giris_donemi": "11. yüzyıl (Kutadgu Bilig)",
+    "orijinal": "ʿaql (عقل)",
+    "anlam": "Düşünme, anlama ve kavrama gücü, us.",
+    "aciklama": "Arapça 'bağlamak, kavramak' kökünden gelen 'ʿaql' sözcüğünden ünlü türemesiyle Türkçeye yerleşmiştir.",
+    "ornek_cumle": "Bu karmaşık sorunu ancak sağduyu ve akıl ile çözebiliriz.",
+    "akraba_kelimeler": [
+      "akıllı",
+      "makul",
+      "akli",
+      "taakkul"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "fikir",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "fikr (فكر)",
+    "anlam": "Düşünce, görüş, kanı.",
+    "aciklama": "Arapça 'f-k-r' (düşünmek) kökünden gelen 'fikr' sözcüğünden ünlü türemesiyle 'fikir' olmuştur.",
+    "ornek_cumle": "Proje hakkında senin de fikrini duymak isterim.",
+    "akraba_kelimeler": [
+      "tefekkür",
+      "mütefekkir",
+      "hemfikir",
+      "fikren"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kalp",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "qalb (قلب)",
+    "anlam": "Kanı pompalayan organ; gönül, yürek.",
+    "aciklama": "Arapça 'qalb' (merkez, öz, yürek) sözcüğünden son ses sertleşmesiyle Türkçeye geçmiştir.",
+    "ornek_cumle": "Düzenli yürüyüş yapmak kalp sağlığını korumaya yardımcı olur.",
+    "akraba_kelimeler": [
+      "kalbi",
+      "inkılap",
+      "taklip"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ruh",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "rūḥ (روح)",
+    "anlam": "Canlılığı sağlayan maddi olmayan varlık, tin; içsel enerji.",
+    "aciklama": "Arapça 'soluk, esinti, can' anlamındaki 'rūḥ' sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Müzik dinlemek insanın ruhunu dinlendirir.",
+    "akraba_kelimeler": [
+      "ruhi",
+      "ruhani",
+      "ruhen",
+      "ruhsal"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "his",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "ḥiss (حسّ)",
+    "anlam": "Duygu, sezgi, algı.",
+    "aciklama": "Arapça 'duymak, algılamak' kökünden gelen 'ḥiss' kelimesinden geçmiştir; ek alırken ünsüz ikizleşmesi gösterir.",
+    "ornek_cumle": "İçimde bu işin yolunda gideceğine dair güçlü bir his var.",
+    "akraba_kelimeler": [
+      "hissetmek",
+      "hisli",
+      "hissiyat",
+      "ihsas"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "şefkat",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "şafaqa (شفقة)",
+    "anlam": "Sevecenlikle karışık koruma ve acıma duygusu.",
+    "aciklama": "Arapça 'ş-f-q' (esirgemek, kaygı duymak) kökünden türeyen 'şafaqa' kelimesinden gelir.",
+    "ornek_cumle": "Anne kuş yavrularına büyük bir şefkatle kanat gerdi.",
+    "akraba_kelimeler": [
+      "şefkatli",
+      "şefkatsiz",
+      "müşfik"
+    ],
+    "zorluk": 2,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "merhamet",
+    "koken_dil": "Arapça",
+    "giris_yili": 1350,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "marḥama (مرحمة)",
+    "anlam": "Bir kimsenin veya canlının acısına üzülüp yardım etme duygusu, acıma.",
+    "aciklama": "Arapça 'r-ḥ-m' (acımak, korumak) kökünden türeyen 'marḥama' mastarından alınmıştır.",
+    "ornek_cumle": "Zor durumdaki sokak hayvanlarına merhamet göstermek hepimizin görevidir.",
+    "akraba_kelimeler": [
+      "merhametli",
+      "rahmet",
+      "merhum",
+      "rahim"
+    ],
+    "zorluk": 2,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "sabır",
+    "koken_dil": "Arapça",
+    "giris_yili": 1069,
+    "giris_donemi": "11. yüzyıl (Kutadgu Bilig)",
+    "orijinal": "ṣabr (صبر)",
+    "anlam": "Zorluklara ve bekleyişe sızlanmadan dayanma gücü.",
+    "aciklama": "Arapça 'ṣ-b-r' (dayanmak, tutmak) kökünden gelen 'ṣabr' sözcüğünden ünlü türemesiyle Türkçeye geçmiştir.",
+    "ornek_cumle": "Böyle ince bir el sanatını öğrenmek için büyük bir sabır gerekir.",
+    "akraba_kelimeler": [
+      "sabırlı",
+      "sabretmek",
+      "sabırsız",
+      "sabur"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "şükür",
+    "koken_dil": "Arapça",
+    "giris_yili": 1069,
+    "giris_donemi": "11. yüzyıl (Kutadgu Bilig)",
+    "orijinal": "şukr (شكر)",
+    "anlam": "Verilen nimet veya iyiliğe karşı duyulan minnet.",
+    "aciklama": "Arapça 'ş-k-r' (minnet duymak) kökünden gelen 'şukr' sözcüğünden türemiştir.",
+    "ornek_cumle": "Her sabah sağlıkla uyanabilmenin şükrünü bilmek gerekir.",
+    "akraba_kelimeler": [
+      "teşekkür",
+      "şükran",
+      "şükretmek",
+      "müteşekkir"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "niyet",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "niyya (نيّة)",
+    "anlam": "Bir işi yapmayı önceden zihinde tasarlama, amaç, kasıt.",
+    "aciklama": "Arapça 'n-w-y' (yönelmek, amaçlamak) kökünden türeyen 'niyya' sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Kimseyi kırmak değil, yalnızca gerçeği anlatmak niyetindeydim.",
+    "akraba_kelimeler": [
+      "niyetli",
+      "niyetlenmek",
+      "hüsnüniyet"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "karar",
+    "koken_dil": "Arapça",
+    "giris_yili": 1350,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "qarār (قرار)",
+    "anlam": "Düşünüp taşındıktan sonra varılan kesin yargı; durağanlık.",
+    "aciklama": "Arapça 'q-r-r' (yerleşmek, durmak) kökünden türeyen 'qarār' sözcüğünden alınmıştır.",
+    "ornek_cumle": "Uzun değerlendirmelerin ardından taşınma kararını kesinleştirdik.",
+    "akraba_kelimeler": [
+      "kararlı",
+      "kararsız",
+      "istikrar",
+      "mukarrer"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "irade",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "irāda (إرادة)",
+    "anlam": "Bir şeyi yapıp yapmama konusunda karar verebilme gücü, istenç.",
+    "aciklama": "Arapça 'r-w-d' (istemek) kökünden türeyen 'irāda' mastarından Türkçeye geçmiştir.",
+    "ornek_cumle": "Sigarayı bırakmak için güçlü bir irade ortaya koydu.",
+    "akraba_kelimeler": [
+      "iradeli",
+      "iradesiz",
+      "iradi",
+      "mürit"
+    ],
+    "zorluk": 2,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "gayret",
+    "koken_dil": "Arapça",
+    "giris_yili": 1350,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "ġayra (غيرة)",
+    "anlam": "Bir işi başarmak için gösterilen yoğun çaba, özen.",
+    "aciklama": "Arapça 'ġayra' (coşku, şevk, özen) sözcüğünden Türkçede 'çaba' anlamıyla yerleşmiştir.",
+    "ornek_cumle": "Son günlerde sınava hazırlanmak için büyük bir gayret gösteriyor.",
+    "akraba_kelimeler": [
+      "gayretli",
+      "gayretsiz",
+      "gayretkeş"
+    ],
+    "zorluk": 2,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ömür",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "ʿumr (عمر)",
+    "anlam": "Doğumdan ölüme kadar geçen yaşama süresi.",
+    "aciklama": "Arapça 'yaşamak, bayındır olmak' kökünden gelen 'ʿumr' sözcüğünden ünlü değişimiyle Türkçeye girmiştir.",
+    "ornek_cumle": "Dedemle babaannem aynı köyde huzurlu bir ömür sürdüler.",
+    "akraba_kelimeler": [
+      "ömürlü",
+      "ömürsüz",
+      "mamur",
+      "imar"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "hayat",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "ḥayāt (حياة)",
+    "anlam": "Canlı olma durumu, yaşam.",
+    "aciklama": "Arapça 'ḥ-y-y' (yaşamak) kökünden türeyen 'ḥayāt' sözcüğünden alınmıştır.",
+    "ornek_cumle": "Baharın gelmesiyle birlikte doğada yepyeni bir hayat başladı.",
+    "akraba_kelimeler": [
+      "hayati",
+      "hayatiyet",
+      "ihya",
+      "muhya"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "vefat",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "wafāt (وفاة)",
+    "anlam": "İnsanın yaşamını yitirmesi, ölümü.",
+    "aciklama": "Arapça 'w-f-y' (ömrü tamamlamak) kökünden türeyen 'wafāt' sözcüğünden nezaket ifadesi olarak yerleşmiştir.",
+    "ornek_cumle": "Değerli yazarın vefatı edebiyat dünyasında derin bir üzüntü yarattı.",
+    "akraba_kelimeler": [
+      "vefat etmek",
+      "müteveffa",
+      "vefa"
+    ],
+    "zorluk": 2,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "mezar",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "mazār (مزار)",
+    "anlam": "Ölünün gömüldüğü yer, sin, kabir.",
+    "aciklama": "Arapça 'z-w-r' (ziyaret etmek) kökünden 'ziyaret edilen yer' anlamındaki 'mazār' ism-i mekanından gelir.",
+    "ornek_cumle": "Bayram sabahı büyüklerimizin mezarlarını ziyaret ettik.",
+    "akraba_kelimeler": [
+      "mezarlık",
+      "mezarcı",
+      "ziyaret"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kader",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "qadar (قدر)",
+    "anlam": "Önceden belirlenmiş yazgı, alınyazısı.",
+    "aciklama": "Arapça 'q-d-r' (ölçmek, takdir etmek) kökünden gelen 'qadar' sözcüğünden alınmıştır.",
+    "ornek_cumle": "İnsan kendi çabasıyla kaderine yeni bir yön verebilir.",
+    "akraba_kelimeler": [
+      "kaderci",
+      "takdir",
+      "mukadder",
+      "kudret"
+    ],
+    "zorluk": 2,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "nasip",
+    "koken_dil": "Arapça",
+    "giris_yili": 1350,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "naṣīb (نصيب)",
+    "anlam": "Bir kimsenin payına düşen şey, kısmet.",
+    "aciklama": "Arapça 'n-ṣ-b' (ayırmak, pay etmek) kökünden türeyen 'naṣīb' sözcüğünden gelir.",
+    "ornek_cumle": "Yıllar sonra o şehri yeniden görmek nihayet nasip oldu.",
+    "akraba_kelimeler": [
+      "nasipli",
+      "nasipsiz",
+      "nasiplenmek"
+    ],
+    "zorluk": 2,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kısmet",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "qisma (قسمة)",
+    "anlam": "Kişinin payına düşen talih veya olay; bölme.",
+    "aciklama": "Arapça 'q-s-m' (bölmek, paylaştırmak) kökünden gelen 'qisma' sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Yarın hava güzel olursa pikniğe gideriz, kısmet.",
+    "akraba_kelimeler": [
+      "kısmetli",
+      "taksim",
+      "kısım",
+      "aksam"
+    ],
+    "zorluk": 2,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "talih",
+    "koken_dil": "Arapça",
+    "giris_yili": 1450,
+    "giris_donemi": "15. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "ṭāliʿ (طالع)",
+    "anlam": "İnsana iyi veya kötü olaylar getiren şans, baht.",
+    "aciklama": "Arapça 'ṭ-l-ʿ' (doğmak, yükselmek) kökünden gelen 'ṭāliʿ' (doğan yıldız) sözcüğünden doğmuştur.",
+    "ornek_cumle": "Yıllar sonra talihi döndü ve beklediği iş teklifini aldı.",
+    "akraba_kelimeler": [
+      "talihli",
+      "talihsiz",
+      "mütalaa",
+      "tulû"
+    ],
+    "zorluk": 2,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "bereket",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "baraka (بركة)",
+    "anlam": "Bolluk, verimlilik, gürlük.",
+    "aciklama": "Arapça 'b-r-k' (artmak, hayırlı olmak) kökünden gelen 'baraka' sözcüğünden alınmıştır.",
+    "ornek_cumle": "Sonbahar yağmurları toprağa yeniden bereket getirdi.",
+    "akraba_kelimeler": [
+      "bereketli",
+      "mübarek",
+      "tebrik"
+    ],
+    "zorluk": 2,
+    "kategori": "Yemek & İçecek",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "nimet",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "niʿma (نعمة)",
+    "anlam": "Yaşam için gerekli olan her türlü iyilik ve rızık.",
+    "aciklama": "Arapça 'n-ʿ-m' (refah içinde olmak, yumuşak olmak) kökünden türeyen 'niʿma' sözcüğünden gelir.",
+    "ornek_cumle": "Sofradaki her nimetin kıymetini bilerek yemek yemeliyiz.",
+    "akraba_kelimeler": [
+      "nimetli",
+      "velinimet",
+      "in'am",
+      "naim"
+    ],
+    "zorluk": 2,
+    "kategori": "Yemek & İçecek",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "lezzet",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "laḏḏa (لذّة)",
+    "anlam": "Tat alma duyusunun algıladığı hoşluk, tat.",
+    "aciklama": "Arapça 'l-ḏ-ḏ' (tatlı ve hoş olmak) kökünden gelen 'laḏḏa' sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Taze baharatlar yemeğe bambaşka bir lezzet kattı.",
+    "akraba_kelimeler": [
+      "lezzetli",
+      "leziz",
+      "mütelezziz"
+    ],
+    "zorluk": 1,
+    "kategori": "Yemek & İçecek",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "keyif",
+    "koken_dil": "Arapça",
+    "giris_yili": 1500,
+    "giris_donemi": "15-16. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "kayf (كيف)",
+    "anlam": "İç rahatlığı, neşe, zevk; esenlik durumu.",
+    "aciklama": "Arapça 'nasıl, durum, hal' anlamındaki 'kayf' sözcüğünden Türkçede 'hoşnutluk' anlamıyla özelleşmiştir.",
+    "ornek_cumle": "Pazar sabahı balkonda çay içmenin keyfine doyum olmaz.",
+    "akraba_kelimeler": [
+      "keyifli",
+      "keyifsiz",
+      "keyfiyet",
+      "keyfi"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "neşe",
+    "koken_dil": "Arapça",
+    "giris_yili": 1550,
+    "giris_donemi": "16. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "naşʾa (نشأة)",
+    "anlam": "İçten gelen sevinç, şenlik duygusu.",
+    "aciklama": "Arapça 'n-ş-ʾ' (doğmak, canlanmak) kökünden gelen 'naşʾa' (neş'e) sözcüğünden Türkçeye yerleşmiştir.",
+    "ornek_cumle": "Çocukların gülüşü bütün eve neşe saçıyordu.",
+    "akraba_kelimeler": [
+      "neşeli",
+      "neşesiz",
+      "inşa",
+      "münşi"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "hüzün",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "ḥuzn (حزن)",
+    "anlam": "Gönül kırıklığı veya özlemden doğan ince üzüntü.",
+    "aciklama": "Arapça 'ḥ-z-n' (üzülmek) kökünden türeyen 'ḥuzn' sözcüğünden ünlü türemesiyle 'hüzün' biçimini almıştır.",
+    "ornek_cumle": "Sonbaharda dökülen yapraklar insana hafif bir hüzün verir.",
+    "akraba_kelimeler": [
+      "hüzünlü",
+      "mahzun",
+      "hazin"
+    ],
+    "zorluk": 2,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "tarih",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "tārīḫ (تاريخ)",
+    "anlam": "Geçmiş olayları inceleyen bilim; belirli bir gün, ay ve yıl.",
+    "aciklama": "Arapça 'ay belirlemek, vakit kaydetmek' anlamındaki 'tārīḫ' sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Bu tarihi köprü yüzyıllardır iki yakayı birbirine bağlıyor.",
+    "akraba_kelimeler": [
+      "tarihi",
+      "tarihçi",
+      "müverrih",
+      "tevarih"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "merak",
+    "koken_dil": "Arapça",
+    "giris_yili": 1500,
+    "giris_donemi": "15-16. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "marāq (مراق)",
+    "anlam": "Bir şeyi öğrenme isteği; aşırı düşkünlük veya kaygı.",
+    "aciklama": "Arapça 'marāq' (ince kaygı, zihin meşguliyeti) sözcüğünden Türkçede 'bilme arzusu' anlamına evrilmiştir.",
+    "ornek_cumle": "Paketin içinde ne olduğunu büyük bir merakla bekledik.",
+    "akraba_kelimeler": [
+      "meraklı",
+      "meraksız",
+      "meraklanmak"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "şüphe",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "şubha (شبهة)",
+    "anlam": "Bir olgu veya bilginin doğruluğundan emin olamama, kuşku.",
+    "aciklama": "Arapça 'ş-b-h' (benzemek, belirsizleşmek) kökünden türeyen 'şubha' sözcüğünden gelir.",
+    "ornek_cumle": "Tanığın çelişkili sözleri yargıçta ciddi bir şüphe uyandırdı.",
+    "akraba_kelimeler": [
+      "şüpheli",
+      "şüphesiz",
+      "müşabih",
+      "teşbih"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "nakış",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "naqş (نقش)",
+    "anlam": "Kumaş üzerine renkli ipliklerle işlenen süsleme, işleme.",
+    "aciklama": "Arapça 'n-q-ş' (bezemek, oymak) kökünden gelen 'naqş' sözcüğünden ünlü türemesiyle Türkçeye geçmiştir.",
+    "ornek_cumle": "Sandıktan çıkan örtünün üzerindeki ince nakışlar herkesi hayran bıraktı.",
+    "akraba_kelimeler": [
+      "nakkaş",
+      "nakşetmek",
+      "nakışlı",
+      "menkuş"
+    ],
+    "zorluk": 2,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "cesaret",
+    "koken_dil": "Arapça",
+    "giris_yili": 1450,
+    "giris_donemi": "15. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "casāra (جسارة)",
+    "anlam": "Zorluk ve tehlike karşısında korkmadan atılabilme gücü, yüreklilik.",
+    "aciklama": "Arapça 'c-s-r' (girişmek, göze almak) kökünden türeyen 'casāra' kelimesinden alınmıştır.",
+    "ornek_cumle": "Sahneye çıkıp konuşmak için biraz cesaret toplaman yeterli.",
+    "akraba_kelimeler": [
+      "cesur",
+      "cesaretli",
+      "cesaretsiz",
+      "cesaretlenmek"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "gurur",
+    "koken_dil": "Arapça",
+    "giris_yili": 1450,
+    "giris_donemi": "15. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "ġurūr (غرور)",
+    "anlam": "Kendini beğenme, büyüklenme; onur duyma.",
+    "aciklama": "Arapça 'ġ-r-r' (aldatmak, kapılmak) kökünden türeyen 'ġurūr' sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Öğrencisinin başarısını gören öğretmen büyük bir gurur duydu.",
+    "akraba_kelimeler": [
+      "gururlu",
+      "mağrur",
+      "gururlanmak"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "edep",
+    "koken_dil": "Arapça",
+    "giris_yili": 1069,
+    "giris_donemi": "11. yüzyıl (Kutadgu Bilig)",
+    "orijinal": "adab (أدب)",
+    "anlam": "Toplum kurallarına uygun ölçülü ve saygılı davranış, terbiye.",
+    "aciklama": "Arapça 'adab' (incelik, görgü, eğitim) kelimesinden Türkçeye çok erken dönemde geçmiştir.",
+    "ornek_cumle": "Büyüklerin yanında edep ve nezaketle konuşmaya özen gösterirdi.",
+    "akraba_kelimeler": [
+      "edepli",
+      "edebiyat",
+      "edip",
+      "müeddep"
+    ],
+    "zorluk": 2,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "terbiye",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "tarbiya (تربية)",
+    "anlam": "Eğitip yetiştirme, görgü kazandırma; yemeğe katılan sos.",
+    "aciklama": "Arapça 'r-b-w' (büyütmek, yetiştirmek) kökünden türeyen 'tarbiya' mastarından alınmıştır.",
+    "ornek_cumle": "Çocuklara küçük yaşta çevre bilinci ve görgü terbiyesi verilmelidir.",
+    "akraba_kelimeler": [
+      "terbiyeli",
+      "terbiyesiz",
+      "mürebbi",
+      "mürebbiye"
+    ],
+    "zorluk": 2,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ahlak",
+    "koken_dil": "Arapça",
+    "giris_yili": 1350,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "aḫlāq (أخلاق)",
+    "anlam": "İnsanın iyi veya kötü olarak nitelendirilen huyları ve değer kuralları.",
+    "aciklama": "Arapça 'ḫulq' (huy, yaratılış) sözcüğünün çoğulu olan 'aḫlāq'tan Türkçede tekil gibi kullanılmaya başlanmıştır.",
+    "ornek_cumle": "Meslek ahlakına bağlı kalmak her çalışanın önceliği olmalıdır.",
+    "akraba_kelimeler": [
+      "ahlaki",
+      "ahlaklı",
+      "hulk",
+      "mahluk"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "vicdan",
+    "koken_dil": "Arapça",
+    "giris_yili": 1450,
+    "giris_donemi": "15. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "wicdān (وجدان)",
+    "anlam": "Kişiyi kendi davranışlarını yargılamaya yönelten içsel ahlak duygusu.",
+    "aciklama": "Arapça 'w-c-d' (bulmak, hissetmek) kökünden türeyen 'wicdān' kelimesinden alınmıştır.",
+    "ornek_cumle": "Vicdanı rahat olan insan gece başını yastığa huzurla koyar.",
+    "akraba_kelimeler": [
+      "vicdani",
+      "vicdanlı",
+      "vicdansız",
+      "vücut"
+    ],
+    "zorluk": 2,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "şeref",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "şaraf (شرف)",
+    "anlam": "Başkalarının gösterdiği saygıya dayanan onur, yücelik.",
+    "aciklama": "Arapça 'ş-r-f' (yüksek ve yüce olmak) kökünden türeyen 'şaraf' sözcüğünden gelir.",
+    "ornek_cumle": "Milli takımda forma giymek her sporcu için büyük bir şereftir.",
+    "akraba_kelimeler": [
+      "şerefli",
+      "şerefsiz",
+      "teşrif",
+      "eşref"
+    ],
+    "zorluk": 2,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "masal",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "maṯal (مثل)",
+    "anlam": "Olağanüstü olayları ve kahramanları anlatan geleneksel sözlü anlatı.",
+    "aciklama": "Arapça 'örnek, ibretli söz, benzetme' anlamındaki 'maṯal' sözcüğünden ses değişimiyle 'masal' olmuştur.",
+    "ornek_cumle": "Uyku öncesinde çocuklara Anadolu'dan derlenmiş bir masal okuduk.",
+    "akraba_kelimeler": [
+      "masalcı",
+      "mesel",
+      "emsal",
+      "temsil"
+    ],
+    "zorluk": 1,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "hikaye",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "ḥikāya (حكاية)",
+    "anlam": "Gerçek veya tasarlanmış olayları anlatan kısa edebi yazı, öykü.",
+    "aciklama": "Arapça 'ḥ-k-y' (anlatmak, aktarmak) kökünden türeyen 'ḥikāya' sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Kitapta günlük yaşamdan kesitler sunan on iki kısa hikaye yer alıyor.",
+    "akraba_kelimeler": [
+      "hikayeci",
+      "hikayet",
+      "tahkiye"
+    ],
+    "zorluk": 1,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "taraf",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "ṭaraf (طرف)",
+    "anlam": "Yan, yön, bölge; bir anlaşmazlıktaki kesimlerden her biri.",
+    "aciklama": "Arapça 'uç, kenar, yan' anlamındaki 'ṭaraf' sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Caddenin karşı tarafında küçük ama şirin bir sahaf açılmış.",
+    "akraba_kelimeler": [
+      "tarafsız",
+      "taraftar",
+      "etraf",
+      "bertaraf"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "mana",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "maʿnā (معنى)",
+    "anlam": "Bir sözün, işaretin veya davranışın anlattığı şey, anlam.",
+    "aciklama": "Arapça 'ʿ-n-y' (kastetmek, yönelmek) kökünden türeyen 'maʿnā' sözcüğünden alınmıştır.",
+    "ornek_cumle": "Şiirin her dizesinde derin bir mana gizlenmişti.",
+    "akraba_kelimeler": [
+      "manalı",
+      "manasız",
+      "manevi",
+      "maneviyat"
+    ],
+    "zorluk": 2,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "merkez",
+    "koken_dil": "Arapça",
+    "giris_yili": 1500,
+    "giris_donemi": "15-16. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "markaz (مركز)",
+    "anlam": "Bir dairenin veya bölgenin tam orta noktası; ana yönetim yeri.",
+    "aciklama": "Arapça 'r-k-z' (dikmek, sabitlemek) kökünden 'dikilen yer' anlamındaki 'markaz'dan gelir.",
+    "ornek_cumle": "Şehir merkezindeki müzeler hafta sonu ücretsiz ziyaret edilebiliyor.",
+    "akraba_kelimeler": [
+      "merkezi",
+      "merkeziyet",
+      "temerküz"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "semt",
+    "koken_dil": "Arapça",
+    "giris_yili": 1500,
+    "giris_donemi": "15-16. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "samt (سمت)",
+    "anlam": "Bir şehrin veya ilçenin belirli bir bölgesi; yön.",
+    "aciklama": "Arapça 'yol, yön, taraf' anlamındaki 'samt' kelimesinden Osmanlı döneminde yerleşim bölgesi anlamıyla gelişmiştir.",
+    "ornek_cumle": "Çocukluğumun geçtiği o eski semtin sokakları hala çok tanıdık.",
+    "akraba_kelimeler": [
+      "semtli",
+      "semtsiz"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "mahalle",
+    "koken_dil": "Arapça",
+    "giris_yili": 1450,
+    "giris_donemi": "15. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "maḥalla (محلّة)",
+    "anlam": "Bir şehrin veya kasabanın bölündüğü en küçük yerleşim birimi.",
+    "aciklama": "Arapça 'ḥ-l-l' (konmak, yerleşmek) kökünden 'konaklanan yer' anlamındaki 'maḥalla'dan gelir.",
+    "ornek_cumle": "Mahalle bakkalımız herkesi ismiyle tanır ve halini hatırını sorar.",
+    "akraba_kelimeler": [
+      "mahalli",
+      "mahalleli",
+      "mahal",
+      "hal"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "sokak",
+    "koken_dil": "Arapça",
+    "giris_yili": 1450,
+    "giris_donemi": "15. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "zuqāq (زقاق)",
+    "anlam": "Şehir veya kasabalarda iki yanı evlerle sıralı dar yol.",
+    "aciklama": "Arapça 'dar yol, geçit' anlamındaki 'zuqāq' kelimesinden z-s değişimiyle 'sokak' biçiminde Türkçeye girmiştir.",
+    "ornek_cumle": "Arnavut kaldırımlı dar sokaktan yürüyerek meydana ulaştık.",
+    "akraba_kelimeler": [
+      "sokaklı",
+      "sokakbaşı"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "cadde",
+    "koken_dil": "Arapça",
+    "giris_yili": 1850,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "cādda (جادّة)",
+    "anlam": "Şehir içi ulaşımda önemli, geniş ve işlek yol.",
+    "aciklama": "Arapça 'ana yol, işlek yol' anlamındaki 'cādda' sözcüğünden Tanzimat dönemi şehirleşmesiyle yaygınlaşmıştır.",
+    "ornek_cumle": "Akşam saatlerinde ana caddede trafik oldukça yoğun oluyor.",
+    "akraba_kelimeler": [
+      "caddeli",
+      "cedit",
+      "tecdit"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "bina",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "bināʾ (بناء)",
+    "anlam": "İçinde yaşanılan veya çalışılan her türlü yapı.",
+    "aciklama": "Arapça 'b-n-y' (kurmak, inşa etmek) kökünden gelen 'bināʾ' sözcüğünden alınmıştır.",
+    "ornek_cumle": "Tarihi taş bina aslına uygun biçimde restore edilerek müze yapıldı.",
+    "akraba_kelimeler": [
+      "binaen",
+      "mebni",
+      "bünye"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "mutfak",
+    "koken_dil": "Arapça",
+    "giris_yili": 1450,
+    "giris_donemi": "15. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "maṭbaḫ (مطبخ)",
+    "anlam": "Yemek pişirilen ve hazırlanan bölüm.",
+    "aciklama": "Arapça 'ṭ-b-ḫ' (pişirmek) kökünden 'pişirme yeri' anlamındaki 'maṭbaḫ' kelimesinden ünsüz değişimiyle türemiştir.",
+    "ornek_cumle": "Mutfaktan gelen taze tarçın kokusu bütün evi sarmıştı.",
+    "akraba_kelimeler": [
+      "mutfaklı",
+      "matbah",
+      "matbuh"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "hamam",
+    "koken_dil": "Arapça",
+    "giris_yili": 1350,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "ḥammām (حمّام)",
+    "anlam": "Isıtılmış suyla yıkanılan geleneksel yapı.",
+    "aciklama": "Arapça 'ḥ-m-m' (ısıtmak) kökünden gelen 'ḥammām' sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Anadolu'daki tarihi hamamlar kubbeli mimarileriyle dikkat çeker.",
+    "akraba_kelimeler": [
+      "hamamcı",
+      "hamamotu",
+      "hararet"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "havuz",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "ḥawḍ (حوض)",
+    "anlam": "Su biriktirmek veya yüzmek için yapılan derin tekne.",
+    "aciklama": "Arapça 'ḥ-w-ḍ' (su toplamak) kökünden gelen 'ḥawḍ' sözcüğünden đ-z değişimiyle 'havuz' olmuştur.",
+    "ornek_cumle": "Sarayın avlusundaki mermer havuzun sesi mekana ferahlık katıyordu.",
+    "akraba_kelimeler": [
+      "havuzlu",
+      "havuzcuk"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kandil",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "qandīl (قنديل)",
+    "anlam": "İçinde sıvı yağ ve fitil bulunan geleneksel aydınlatma aracı; kutsal gece.",
+    "aciklama": "Arapça 'qandīl' sözcüğünden Türkçeye geçmiştir; Osmanlı döneminde aydınlatma ve dini geceler için kullanılmıştır.",
+    "ornek_cumle": "Eski odanın köşesindeki pirinç kandil hala ilk günkü gibi parlıyor.",
+    "akraba_kelimeler": [
+      "kandilli",
+      "kandilci",
+      "kandilleşmek"
+    ],
+    "zorluk": 2,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "sandık",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "ṣundūq (صندوق)",
+    "anlam": "Eşya veya değerli nesne saklamaya yarayan kapaklı büyük kutu.",
+    "aciklama": "Arapça 'ṣundūq' sözcüğünden ünlü uyumuyla 'sandık' biçiminde Türkçeye yerleşmiştir.",
+    "ornek_cumle": "Anneannem çeyizinden kalan işlemeli örtüleri ceviz sandıkta saklardı.",
+    "akraba_kelimeler": [
+      "sandıklı",
+      "sandıkçı",
+      "sanduka"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "makas",
+    "koken_dil": "Arapça",
+    "giris_yili": 1450,
+    "giris_donemi": "15. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "miqaṣṣ (مقصّ)",
+    "anlam": "Kağıt, kumaş veya ince nesneleri kesmeye yarayan iki ağızlı araç.",
+    "aciklama": "Arapça 'q-ṣ-ṣ' (kesmek, kırpmak) kökünden türeyen 'miqaṣṣ' (kesme aleti) kelimesinden gelir.",
+    "ornek_cumle": "Terzi masadaki büyük makası alıp kumaşı tek hamlede kesti.",
+    "akraba_kelimeler": [
+      "makasçı",
+      "makaslamak",
+      "kısas",
+      "kıssa"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "tabak",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "ṭabaq (طبق)",
+    "anlam": "İçine yiyecek konulan yayvan veya çukur kap.",
+    "aciklama": "Arapça 'yayvan kap, katman' anlamındaki 'ṭabaq' sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Çorbayı sıcak kalması için porselen çukur tabaklarda servis ettik.",
+    "akraba_kelimeler": [
+      "tabaka",
+      "tabaklı",
+      "mutabık",
+      "tatbik"
+    ],
+    "zorluk": 1,
+    "kategori": "Yemek & İçecek",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kadeh",
+    "koken_dil": "Arapça",
+    "giris_yili": 1350,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "qadaḥ (قدح)",
+    "anlam": "Ayaklı içecek bardağı.",
+    "aciklama": "Arapça 'qadaḥ' (içki veya su kabı) kelimesinden Türkçeye geçmiştir.",
+    "ornek_cumle": "Davet masası ince belli kristal kadehlerle süslenmişti.",
+    "akraba_kelimeler": [
+      "kadehçi",
+      "kadehdaş"
+    ],
+    "zorluk": 2,
+    "kategori": "Yemek & İçecek",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "cezve",
+    "koken_dil": "Arapça",
+    "giris_yili": 1555,
+    "giris_donemi": "16. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "caḏwa (جذوة)",
+    "anlam": "İçinde Türk kahvesi pişirilen uzun saplı küçük kap.",
+    "aciklama": "Arapça 'kor, köz parçası' anlamındaki 'caḏwa' sözcüğünden közde kahve pişirme geleneğiyle doğmuştur.",
+    "ornek_cumle": "Bakır cezvede ağır ateşte pişen kahvenin köpüğü bol olur.",
+    "akraba_kelimeler": [
+      "cezvelik",
+      "cezveci"
+    ],
+    "zorluk": 1,
+    "kategori": "Yemek & İçecek",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "sabun",
+    "koken_dil": "Arapça",
+    "giris_yili": 1350,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "ṣābūn (صابون)",
+    "anlam": "Temizlenmek için kullanılan köpüklü yağ ve alkali karışımı madde.",
+    "aciklama": "Arapça 'ṣābūn' sözcüğünden Türkçeye geçmiştir; zeytinyağlı sabun yapımı Anadolu'da köklü bir gelenektir.",
+    "ornek_cumle": "Doğal zeytinyağlı sabun cildi kurutmadan temizler.",
+    "akraba_kelimeler": [
+      "sabunluk",
+      "sabuncu",
+      "sabunlamak"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "elbise",
+    "koken_dil": "Arapça",
+    "giris_yili": 1450,
+    "giris_donemi": "15. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "albisa (ألبسة)",
+    "anlam": "Giysi, üstlük; özellikle kadınların giydiği tek parça giysi.",
+    "aciklama": "Arapça 'libās' (giysi) kelimesinin çoğulu olan 'albisa'dan Türkçeye tekil anlamıyla geçmiştir.",
+    "ornek_cumle": "Mezuniyet töreni için sade ve zarif bir elbise seçti.",
+    "akraba_kelimeler": [
+      "elbiselik",
+      "libas",
+      "melbusat"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kıyafet",
+    "koken_dil": "Arapça",
+    "giris_yili": 1500,
+    "giris_donemi": "15-16. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "qiyāfa (قيافة)",
+    "anlam": "Giyim kuşam, dış görünüş.",
+    "aciklama": "Arapça 'iz sürme, dış görünüşten tanıma' anlamındaki 'qiyāfa' sözcüğünden 'giysi' anlamına evrilmiştir.",
+    "ornek_cumle": "Dağ yürüyüşüne çıkarken mevsime uygun kıyafetler giymek şarttır.",
+    "akraba_kelimeler": [
+      "kıyafetli",
+      "kıyafetsiz",
+      "kıyafetname"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "mendil",
+    "koken_dil": "Arapça",
+    "giris_yili": 1450,
+    "giris_donemi": "15. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "mandīl (منديل)",
+    "anlam": "El, yüz veya burun silmeye yarayan küçük kumaş ya da kağıt parçası.",
+    "aciklama": "Arapça 'mandīl' (el bezi, örtü) sözcüğünden Türkçeye girmiştir; halk kültüründe de sık geçer.",
+    "ornek_cumle": "Ceketinin cebinden ütülü beyaz bir mendil çıkardı.",
+    "akraba_kelimeler": [
+      "mendilci",
+      "mendillik"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "muska",
+    "koken_dil": "Arapça",
+    "giris_yili": 1500,
+    "giris_donemi": "15-16. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "nusḫa (نسخة)",
+    "anlam": "Kötülüklerden koruduğuna inanılan üçgen biçimli yazılı kağıt.",
+    "aciklama": "Arapça 'yazılı kopya, nüsha' anlamındaki 'nusḫa' kelimesinden n-m değişimiyle 'muska' olmuştur.",
+    "ornek_cumle": "Eskiden yolculuğa çıkanların cebine nazar değmesin diye muska konurdu.",
+    "akraba_kelimeler": [
+      "muskacı",
+      "nüsha",
+      "istinsah"
+    ],
+    "zorluk": 2,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "nazar",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "naẓar (نظر)",
+    "anlam": "Bakış, göz atma; kıskançlık veya hayranlık bakışının verdiği uğursuzluk.",
+    "aciklama": "Arapça 'n-ẓ-r' (bakmak, gözetmek) kökünden gelen 'naẓar' sözcüğünden alınmıştır.",
+    "ornek_cumle": "Yeni alınan evin kapısına nazar boncuğu asmak yaygın bir gelenektir.",
+    "akraba_kelimeler": [
+      "nazarlık",
+      "nazari",
+      "manzara",
+      "münazara"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "fal",
+    "koken_dil": "Arapça",
+    "giris_yili": 1350,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "faʾl (فأل)",
+    "anlam": "Geleceği veya bilinmeyeni öğrenmek amacıyla yapılan yorum.",
+    "aciklama": "Arapça 'uğur sayılan işaret, belirti' anlamındaki 'faʾl' kelimesinden Türkçeye geçmiştir.",
+    "ornek_cumle": "Kahveler içildikten sonra sohbetin eğlencesine fal bakıldı.",
+    "akraba_kelimeler": [
+      "falcı",
+      "falcılık",
+      "tefeül"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "sihir",
+    "koken_dil": "Arapça",
+    "giris_yili": 1350,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "siḥr (سحر)",
+    "anlam": "Doğaüstü yollarla yapıldığı sanılan büyü, göz boyacılığı.",
+    "aciklama": "Arapça 's-ḥ-r' (büyülemek, aldatmak) kökünden gelen 'siḥr' sözcüğünden ünlü türemesiyle 'sihir' olmuştur.",
+    "ornek_cumle": "İllüzyonistin sahnede yaptığı sihir gösterisi çocukları çok şaşırttı.",
+    "akraba_kelimeler": [
+      "sihirbaz",
+      "sihirli",
+      "meshur"
+    ],
+    "zorluk": 2,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "dua",
+    "koken_dil": "Arapça",
+    "giris_yili": 1069,
+    "giris_donemi": "11. yüzyıl (Kutadgu Bilig)",
+    "orijinal": "duʿāʾ (دعاء)",
+    "anlam": "Tanrı'ya yakarma, iyi dilekte bulunma.",
+    "aciklama": "Arapça 'd-ʿ-w' (çağırmak, seslenmek) kökünden gelen 'duʿāʾ' sözcüğünden alınmıştır.",
+    "ornek_cumle": "Yaşlı teyze yolcuların sağ salim dönmesi için dua etti.",
+    "akraba_kelimeler": [
+      "duacı",
+      "beddua",
+      "davet",
+      "müddea"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "cuma",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "cumʿa (جمعة)",
+    "anlam": "Haftanın beşinci günü; toplu ibadet günü.",
+    "aciklama": "Arapça 'c-m-ʿ' (toplamak, bir araya getirmek) kökünden gelen 'cumʿa' (toplanma günü) sözcüğünden gelir.",
+    "ornek_cumle": "Her cuma öğleden sonra ailece büyükbabamı ziyaret ederiz.",
+    "akraba_kelimeler": [
+      "cumartesi",
+      "cami",
+      "cemaat",
+      "cemiyet"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ramazan",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "ramaḍān (رمضان)",
+    "anlam": "İslam takviminin dokuzuncu ve oruç tutulan ayı.",
+    "aciklama": "Arapça 'kızgın, yakıcı sıcaklık' anlamındaki 'ramaḍ' kökünden gelen ay adından Türkçeye geçmiştir.",
+    "ornek_cumle": "Ramazan akşamlarında mahalle fırınından sıcak pide kokusu yayılır.",
+    "akraba_kelimeler": [
+      "ramazaniye",
+      "ramazanlık"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "resim",
+    "koken_dil": "Arapça",
+    "giris_yili": 1450,
+    "giris_donemi": "15. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "rasm (رسم)",
+    "anlam": "Çizgi ve renklerle yüzey üzerine yapılan görsel sanat eseri; fotoğraf.",
+    "aciklama": "Arapça 'r-s-m' (çizmek, iz bırakmak) kökünden gelen 'rasm' sözcüğünden ünlü türemesiyle 'resim' olmuştur.",
+    "ornek_cumle": "Sergideki yağlı boya tabiat resimleri ziyaretçilerin ilgisini çekti.",
+    "akraba_kelimeler": [
+      "ressam",
+      "resmi",
+      "merasim",
+      "tersim"
+    ],
+    "zorluk": 1,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "selam",
+    "koken_dil": "Arapça",
+    "giris_yili": 1069,
+    "giris_donemi": "11. yüzyıl (Kutadgu Bilig)",
+    "orijinal": "salām (سلام)",
+    "anlam": "Karşılaşma veya ayrılmada esenlik dileme sözü ve davranışı.",
+    "aciklama": "Arapça 's-l-m' (esenlikte ve barışta olmak) kökünden türeyen 'salām' sözcüğünden alınmıştır.",
+    "ornek_cumle": "Odaya girer girmez güler yüzle herkese selam verdi.",
+    "akraba_kelimeler": [
+      "selamlamak",
+      "selamet",
+      "teslim",
+      "salim"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "merhaba",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "marḥaban (مرحباً)",
+    "anlam": "Karşılaşıldığında kullanılan en yaygın selamlaşma sözü.",
+    "aciklama": "Arapça 'r-ḥ-b' (geniş olmak) kökünden 'genişlik ve rahatlık bulasın' anlamındaki 'marḥaban' ünleminden gelir.",
+    "ornek_cumle": "Yeni taşınan komşumuza kapıda sıcak bir merhaba dedik.",
+    "akraba_kelimeler": [
+      "merhabalaşmak",
+      "merhabasız"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "veda",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "wadāʿ (وداع)",
+    "anlam": "Ayrılırken birbirine esenlik dileme, uğurlama.",
+    "aciklama": "Arapça 'w-d-ʿ' (bırakmak, emanet etmek) kökünden gelen 'wadāʿ' sözcüğünden alınmıştır.",
+    "ornek_cumle": "İstasyondaki veda sahnesi herkesi duygulandırdı.",
+    "akraba_kelimeler": [
+      "vedalaşmak",
+      "tevdi",
+      "mevduat"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "teşekkür",
+    "koken_dil": "Arapça",
+    "giris_yili": 1500,
+    "giris_donemi": "15-16. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "taşakkur (تشكّر)",
+    "anlam": "Yapılan bir iyilik veya yardım karşısında duyulan minneti bildirme.",
+    "aciklama": "Arapça 'ş-k-r' (şükretmek) kökünün tefa'ul babından 'taşakkur' mastarıdır.",
+    "ornek_cumle": "Zor günümde yanımda olduğunuz için size çok teşekkür ederim.",
+    "akraba_kelimeler": [
+      "teşekkürler",
+      "şükür",
+      "şükran",
+      "müteşekkir"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "rica",
+    "koken_dil": "Arapça",
+    "giris_yili": 1450,
+    "giris_donemi": "15. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "racāʾ (رجاء)",
+    "anlam": "Birinden bir şeyin yapılmasını saygıyla isteme, dilek.",
+    "aciklama": "Arapça 'r-c-w' (ummak, dilemek) kökünden gelen 'racāʾ' sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Rica etsem pencereyi biraz aralayabilir misiniz?",
+    "akraba_kelimeler": [
+      "ricacı",
+      "ricakar"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "şair",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "şāʿir (شاعر)",
+    "anlam": "Şiir yazan sanatçı, ozan.",
+    "aciklama": "Arapça 'ş-ʿ-r' (hissetmek, ince anlamı kavramak) kökünden türeyen 'şāʿir' (sezen, bilen) ism-i failidir.",
+    "ornek_cumle": "Genç şair ilk kitabını doğup büyüdüğü kasabaya adamış.",
+    "akraba_kelimeler": [
+      "şairane",
+      "şiir",
+      "şuur",
+      "meşair"
+    ],
+    "zorluk": 1,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "özür",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "ʿuḏr (عذر)",
+    "anlam": "Yapılan bir hatayı bağışlatmak için ileri sürülen sebep veya af dileği.",
+    "aciklama": "Arapça 'ʿ-ḏ-r' (bağışlamak, mazeret göstermek) kökünden gelen 'ʿuḏr' sözcüğünden ön ses uyumuyla türemiştir.",
+    "ornek_cumle": "Geciktiğim için toplantıdaki herkesten içtenlikle özür diledim.",
+    "akraba_kelimeler": [
+      "özürlü",
+      "mazeret",
+      "mazur",
+      "itizar"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ikram",
+    "koken_dil": "Arapça",
+    "giris_yili": 1450,
+    "giris_donemi": "15. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "ikrām (إكرام)",
+    "anlam": "Konuğa yiyecek, içecek sunma; ağırlama, fiyat indirimi.",
+    "aciklama": "Arapça 'k-r-m' (cömert olmak, yüceltmek) kökünden 'ağırlamak' anlamındaki 'ikrām' mastarından gelir.",
+    "ornek_cumle": "Anadolu'da misafire ilk olarak su ve kahve ikram edilir.",
+    "akraba_kelimeler": [
+      "ikramiye",
+      "kerem",
+      "kerim",
+      "mükerrem"
+    ],
+    "zorluk": 1,
+    "kategori": "Yemek & İçecek",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "sohbet",
+    "koken_dil": "Arapça",
+    "giris_yili": 1350,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "ṣuḥba (صحبة)",
+    "anlam": "Dostça, samimi karşılıklı konuşma, söyleşi.",
+    "aciklama": "Arapça 'ṣ-ḥ-b' (arkadaşlık etmek) kökünden 'arkadaşlık, birlikte bulunma' anlamındaki 'ṣuḥba'dan gelir.",
+    "ornek_cumle": "Çay eşliğinde yapılan akşam sohbetleri günün bütün yorgunluğunu alır.",
+    "akraba_kelimeler": [
+      "sohbetçi",
+      "sahip",
+      "sahabe",
+      "musahabe"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "muhabbet",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "maḥabba (محبّة)",
+    "anlam": "İçten sevgi, dostça bağ; keyifli sohbet.",
+    "aciklama": "Arapça 'ḥ-b-b' (sevmek) kökünden gelen 'maḥabba' mastarından Türkçeye geçmiştir.",
+    "ornek_cumle": "Yıllar geçse de aralarındaki dostluk ve muhabbet hiç azalmadı.",
+    "akraba_kelimeler": [
+      "muhip",
+      "habip",
+      "ahbap",
+      "mahbub"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "mektup",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "maktūb (مكتوب)",
+    "anlam": "Haberleşmek için yazılıp zarfa konarak gönderilen kağıt.",
+    "aciklama": "Arapça 'k-t-b' (yazmak) kökünden 'yazılmış şey' anlamındaki 'maktūb' ism-i mefulünden alınmıştır.",
+    "ornek_cumle": "Askerdeki ağabeyinden gelen uzun mektubu büyük bir heyecanla okudu.",
+    "akraba_kelimeler": [
+      "kitap",
+      "kâtip",
+      "kitabet",
+      "mektuplaşmak"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "zarf",
+    "koken_dil": "Arapça",
+    "giris_yili": 1500,
+    "giris_donemi": "15-16. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "ẓarf (ظرف)",
+    "anlam": "İçine mektup veya belge konulan katlı kağıt kap; dil bilgisinde belirteç.",
+    "aciklama": "Arapça 'kap, kılıf' anlamındaki 'ẓarf' sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Davetiye kartını kırmızı mühürlü şık bir zarfın içine yerleştirdi.",
+    "akraba_kelimeler": [
+      "zarflamak",
+      "zarafet",
+      "zarif",
+      "mazruf"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "cetvel",
+    "koken_dil": "Arapça",
+    "giris_yili": 1500,
+    "giris_donemi": "15-16. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "cadwal (جدول)",
+    "anlam": "Düz çizgi çizmeye veya uzunluk ölçmeye yarayan araç; çizelge.",
+    "aciklama": "Arapça 'ince su arkı, çizgi, tablo' anlamındaki 'cadwal' sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Mimar teknik çizimi düzeltmek için tahta cetvelini çıkardı.",
+    "akraba_kelimeler": [
+      "cetvelli",
+      "mücedvel"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "harf",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "ḥarf (حرف)",
+    "anlam": "Dildeki bir sesi karşılayan ve alfabeyi oluşturan yazı işareti.",
+    "aciklama": "Arapça 'kenar, uç, sözcüğün parçası' anlamındaki 'ḥarf' kelimesinden alınmıştır.",
+    "ornek_cumle": "Türk alfabesi sekiz ünlü ve yirmi bir ünsüz olmak üzere yirmi dokuz harften oluşur.",
+    "akraba_kelimeler": [
+      "harfiyen",
+      "tahrif",
+      "inhiraf",
+      "muharref"
+    ],
+    "zorluk": 1,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kelime",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "kalima (كلمة)",
+    "anlam": "Tek başına anlamı veya görevi olan ses birliği, sözcük.",
+    "aciklama": "Arapça 'k-l-m' (konuşmak) kökünden gelen 'kalima' sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Okuduğum romanda daha önce hiç duymadığım eski kelimelerle karşılaştım.",
+    "akraba_kelimeler": [
+      "kelam",
+      "mükaleme",
+      "kelimecik"
+    ],
+    "zorluk": 1,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "cümle",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "cumla (جملة)",
+    "anlam": "Bir yargıyı tam olarak anlatan söz dizisi, tümce; bütün, hep.",
+    "aciklama": "Arapça 'c-m-l' (toplamak, birleştirmek) kökünden 'toplam, bütün' anlamındaki 'cumla' sözcüğünden gelir.",
+    "ornek_cumle": "Kompozisyona kısa ama etkileyici bir giriş cümlesiyle başladı.",
+    "akraba_kelimeler": [
+      "cümleten",
+      "icmal",
+      "mücmel",
+      "cemal"
+    ],
+    "zorluk": 1,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "şiir",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "şiʿr (شعر)",
+    "anlam": "Duygu ve düşünceleri ölçülü, uyaklı veya imgeli dizelerle anlatan sanat.",
+    "aciklama": "Arapça 'ş-ʿ-r' (sezmek, bilmek) kökünden gelen 'şiʿr' sözcüğünden ünlü türemesiyle Türkçeye geçmiştir.",
+    "ornek_cumle": "Akşam dinletisinde şair en sevilen şiirlerini seslendirdi.",
+    "akraba_kelimeler": [
+      "şair",
+      "şiirsel",
+      "şuur",
+      "meşair"
+    ],
+    "zorluk": 1,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "lügat",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "luġa (لغة)",
+    "anlam": "Bir dilin kelimelerini açıklayan eser, sözlük; söz, dil.",
+    "aciklama": "Arapça 'dil, söz, lehçe' anlamındaki 'luġa' kelimesinin Osmanlı Türkçesindeki biçimidir.",
+    "ornek_cumle": "Eski metinleri çözerken kapsamlı bir Osmanlıca lügat elinin altında olmalı.",
+    "akraba_kelimeler": [
+      "lügatçe",
+      "lağv",
+      "lügavi"
+    ],
+    "zorluk": 3,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "beyit",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "bayt (بيت)",
+    "anlam": "Aruz ölçüsünde anlamca bütünlük oluşturan iki dizelik nazım birimi.",
+    "aciklama": "Arapça 'ev, çadır' anlamındaki 'bayt' sözcüğünden şiirdeki iki direkli çadır benzetmesiyle doğmuştur.",
+    "ornek_cumle": "Divan edebiyatında her beyit genellikle kendi içinde bağımsız bir anlam taşır.",
+    "akraba_kelimeler": [
+      "beyti",
+      "mebit",
+      "beytiye"
+    ],
+    "zorluk": 2,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "gazel",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "ġazal (غزل)",
+    "anlam": "Genellikle aşk ve doğa konularını işleyen divan edebiyatı nazım şekli.",
+    "aciklama": "Arapça 'sevgi üzerine söyleşmek, övgü dizmek' kökünden gelen 'ġazal' kelimesinden alınmıştır.",
+    "ornek_cumle": "Fuzuli'nin yazdığı gazeller Türk edebiyatının en zarif örneklerindendir.",
+    "akraba_kelimeler": [
+      "gazeliyat",
+      "gazelhan"
+    ],
+    "zorluk": 2,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "makam",
+    "koken_dil": "Arapça",
+    "giris_yili": 1450,
+    "giris_donemi": "15. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "maqām (مقام)",
+    "anlam": "Klasik Türk müziğinde ezgi kalıbı; görev yeri, kat.",
+    "aciklama": "Arapça 'q-w-m' (durmak, ayağa kalkmak) kökünden 'durulan yer' anlamındaki 'maqām'dan gelir.",
+    "ornek_cumle": "Usta neyzen hüzzam makamında dinleyicileri mest eden bir taksim yaptı.",
+    "akraba_kelimeler": [
+      "kaymakam",
+      "ikamet",
+      "kıyam",
+      "mukim"
+    ],
+    "zorluk": 2,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ud",
+    "koken_dil": "Arapça",
+    "giris_yili": 1450,
+    "giris_donemi": "15. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "ʿūd (عود)",
+    "anlam": "Kısa saplı, büyük gövdeli, mızrapla çalınan telli çalgı.",
+    "aciklama": "Arapça 'ağaç, odun' anlamındaki 'al-ʿūd' sözcüğünden gelir; Avrupa dillerindeki 'lute' da bu kelimeden türemiştir.",
+    "ornek_cumle": "Büyükannemin evinde duvarda asılı eski bir ud dururdu.",
+    "akraba_kelimeler": [
+      "udi",
+      "avdet",
+      "iade"
+    ],
+    "zorluk": 2,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "davul",
+    "koken_dil": "Arapça",
+    "giris_yili": 1300,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "ṭabl (طبل)",
+    "anlam": "İki yüzüne deri gerilmiş, tokmak ve değnekle çalınan vurmalı çalgı.",
+    "aciklama": "Arapça 'ṭabl' sözcüğünden ses değişimleriyle (ṭ > d, b > v, ünlü türemesi) Türkçeye yerleşmiştir.",
+    "ornek_cumle": "Düğün meydanında davul ve zurna sesleri yankılanıyordu.",
+    "akraba_kelimeler": [
+      "davulcu",
+      "davlumbaz",
+      "tablhane"
+    ],
+    "zorluk": 1,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "hat",
+    "koken_dil": "Arapça",
+    "giris_yili": 1450,
+    "giris_donemi": "15. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "ḫaṭṭ (خطّ)",
+    "anlam": "Çizgi, yol, rota; İslam yazı sanatı (hüsnühat).",
+    "aciklama": "Arapça 'çizmek, yazmak' kökünden gelen 'ḫaṭṭ' kelimesinden Türkçeye geçmiştir.",
+    "ornek_cumle": "Caminin duvarlarını süsleyen hat levhaları ince bir estetik anlayışı yansıtır.",
+    "akraba_kelimeler": [
+      "hattat",
+      "hattıhareket",
+      "muhattat"
+    ],
+    "zorluk": 2,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "harita",
+    "koken_dil": "Arapça",
+    "giris_yili": 1500,
+    "giris_donemi": "15-16. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "ḫarīṭa (خريطة)",
+    "anlam": "Yeryüzünün veya bir bölgesinin ölçekli çizimi.",
+    "aciklama": "Arapça 'ḫarīṭa' (kese, parşömen rulosu, çizim) sözcüğünden Osmanlı denizcilik geleneğiyle Türkçeye girmiştir.",
+    "ornek_cumle": "Piri Reis'in çizdiği dünya haritası döneminin en ileri eserlerindendir.",
+    "akraba_kelimeler": [
+      "haritacı",
+      "haritacılık"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kafiye",
+    "koken_dil": "Arapça",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "qāfiya (قافية)",
+    "anlam": "Şiirde dize sonlarındaki ses benzerliği, uyak.",
+    "aciklama": "Arapça 'q-f-w' (ardından gelmek) kökünden 'dizenin sonuna gelen' anlamındaki 'qāfiya'dan alınmıştır.",
+    "ornek_cumle": "Halk şiirinde yarım kafiye oldukça sık kullanılır.",
+    "akraba_kelimeler": [
+      "kafiyeli",
+      "kafiyesiz",
+      "mukaffa"
+    ],
+    "zorluk": 2,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "mısra",
+    "koken_dil": "Arapça",
+    "giris_yili": 1450,
+    "giris_donemi": "15. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "miṣrāʿ (مصراع)",
+    "anlam": "Şiirde tek satırdan oluşan birim, dize.",
+    "aciklama": "Arapça 'çift kanatlı kapının tek kanadı' anlamındaki 'miṣrāʿ' kelimesinden beyit benzetmesiyle türemiştir.",
+    "ornek_cumle": "Şairin son mısrada kurduğu imge dinleyenleri çok etkiledi.",
+    "akraba_kelimeler": [
+      "mısralık",
+      "mısralı"
+    ],
+    "zorluk": 2,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "fırsat",
+    "koken_dil": "Arapça",
+    "giris_yili": 1450,
+    "giris_donemi": "15. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "furṣa (فرصة)",
+    "anlam": "Bir iş için en uygun zaman ve durum, olanak.",
+    "aciklama": "Arapça 'uygun an, sıra' anlamındaki 'furṣa' sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Eline geçen bu değerli fırsatı en iyi şekilde değerlendirdi.",
+    "akraba_kelimeler": [
+      "fırsatçı",
+      "fırsatçılık"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "şöhret",
+    "koken_dil": "Arapça",
+    "giris_yili": 1450,
+    "giris_donemi": "15. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "şuhra (شهرة)",
+    "anlam": "Herkesçe tanınma durumu, ün, san.",
+    "aciklama": "Arapça 'ş-h-r' (açıklamak, duyurmak) kökünden gelen 'şuhra' sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Genç kemancı kısa sürede uluslararası bir şöhrete kavuştu.",
+    "akraba_kelimeler": [
+      "meşhur",
+      "şöhretli",
+      "teşhir",
+      "iştihar"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kıymet",
+    "koken_dil": "Arapça",
+    "giris_yili": 1350,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "qīma (قيمة)",
+    "anlam": "Bir şeyin önemi, değeri, paha.",
+    "aciklama": "Arapça 'q-w-m' (değer biçmek, ayakta tutmak) kökünden gelen 'qīma' sözcüğünden alınmıştır.",
+    "ornek_cumle": "Sağlığın kıymeti en çok kaybedildiğinde anlaşılır.",
+    "akraba_kelimeler": [
+      "kıymetli",
+      "kıymetsiz",
+      "takvim",
+      "kıyam"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "emanet",
+    "koken_dil": "Arapça",
+    "giris_yili": 1350,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "amāna (أمانة)",
+    "anlam": "Korunması için birine bırakılan şey; güven duygusu.",
+    "aciklama": "Arapça 'a-m-n' (güvenmek, emin olmak) kökünden gelen 'amāna' sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Yolculuğa çıkarken evin anahtarını komşusuna emanet etti.",
+    "akraba_kelimeler": [
+      "emanetçi",
+      "emin",
+      "emniyet",
+      "iman"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  }
+]

@@ -1,0 +1,2472 @@
+[
+  {
+    "kelime": "otobüs",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1926,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "autobus",
+    "anlam": "Çok sayıda yolcu taşıyan motorlu kara taşıtı.",
+    "aciklama": "Fransızca 'auto-' (kendi) ve Latince kökenli 'omnibus' (herkes için) sözcüklerinin birleşiminden oluşmuştur. Cumhuriyet'in ilk yıllarında toplu taşımanın yaygınlaşmasıyla Türkçeye girmiştir.",
+    "ornek_cumle": "Sabah işe gitmek için durakta on dakika otobüs bekledim.",
+    "akraba_kelimeler": [
+      "otomobil",
+      "otogar",
+      "otoyol",
+      "minibüs"
+    ],
+    "zorluk": 1,
+    "kategori": "Denizcilik & Ulaşım",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "asansör",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1900,
+    "giris_donemi": "20. yüzyıl (Geç Osmanlı)",
+    "orijinal": "ascenseur",
+    "anlam": "Çok katlı yapılarda katlar arasında dikey taşıma yapan düzenek.",
+    "aciklama": "Fransızca 'yükselmek' anlamındaki 'ascension' kökünden türeyen 'ascenseur' (yükseltici) kelimesinden alınmıştır. İstanbul'daki ilk çok katlı apartmanlarla birlikte dilimize yerleşmiştir.",
+    "ornek_cumle": "Eşyaları yedinci kata çıkarmak için yük asansörünü kullandık.",
+    "akraba_kelimeler": [
+      "apartman",
+      "kabin",
+      "mekanik",
+      "kablo"
+    ],
+    "zorluk": 1,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "restoran",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1930,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "restaurant",
+    "anlam": "Ücret karşılığı yemek hazırlanıp servis edildiği işletme.",
+    "aciklama": "Fransızca 'restaurer' (onarmak, güç toplamak) fiilinden türeyen 'restaurant' sözcüğünden gelir. Başlangıçta Paris'te besleyici çorba sunan yerler için kullanılmış, sonra tüm dünyaya yayılmıştır.",
+    "ornek_cumle": "Akşam yemeği için deniz kenarında sakin bir restoran seçtik.",
+    "akraba_kelimeler": [
+      "restorasyon",
+      "menü",
+      "garson",
+      "kafe"
+    ],
+    "zorluk": 1,
+    "kategori": "Yemek & İçecek",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kamyon",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1915,
+    "giris_donemi": "20. yüzyıl (Geç Osmanlı)",
+    "orijinal": "camion",
+    "anlam": "Ağır yük taşımaya yarayan büyük motorlu kara taşıtı.",
+    "aciklama": "Fransızca 'camion' sözcüğünden I. Dünya Savaşı yıllarında askeri taşımacılık aracılığıyla Türkçeye geçmiştir. Küçük boyutlusu için yine Fransızcadan gelen 'kamyonet' türetilmiştir.",
+    "ornek_cumle": "İnşaat malzemelerini getiren kamyon sabah erkenden sokağa girdi.",
+    "akraba_kelimeler": [
+      "kamyonet",
+      "şoför",
+      "garaj",
+      "bagaj"
+    ],
+    "zorluk": 1,
+    "kategori": "Denizcilik & Ulaşım",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "bilet",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1860,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "billet",
+    "anlam": "Yolculuk veya bir etkinliğe giriş hakkı sağlayan belge.",
+    "aciklama": "Fransızca 'küçük mektup, pusula' anlamındaki 'billet' kelimesinden Tanzimat döneminde demiryolları ve tiyatrolarla dilimize girmiştir.",
+    "ornek_cumle": "Hafta sonu konseri için iki tane ön sıra bileti aldık.",
+    "akraba_kelimeler": [
+      "biletçi",
+      "gişe",
+      "tren",
+      "konser"
+    ],
+    "zorluk": 1,
+    "kategori": "Denizcilik & Ulaşım",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "otel",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1850,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "hôtel",
+    "anlam": "Yolcuların geçici olarak konakladığı tesis.",
+    "aciklama": "Latince 'hospitale' kökünden gelen Fransızca 'hôtel' (konak, misafirhane) sözcüğünden Türkçeye geçmiştir. Başlangıçta Beyoğlu'ndaki Avrupai konaklama yapıları için kullanılmıştır.",
+    "ornek_cumle": "İzmir'deki konferans süresince merkeze yakın bir otelde kaldık.",
+    "akraba_kelimeler": [
+      "otelci",
+      "motel",
+      "resepsiyon",
+      "valiz"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kuaför",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1930,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "coiffeur",
+    "anlam": "Saç kesimi, boyama ve bakımı yapan uzman veya salon.",
+    "aciklama": "Fransızca 'saç yapmak, başlık takmak' anlamındaki 'coiffer' fiilinden türeyen 'coiffeur' sözcüğünden okunuşuyla Türkçeye aktarılmıştır.",
+    "ornek_cumle": "Düğün öncesinde saçlarını yaptırmak için mahalledeki kuaföre gitti.",
+    "akraba_kelimeler": [
+      "makyaj",
+      "parfüm",
+      "manikür",
+      "pedikür"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kravat",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1870,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "cravate",
+    "anlam": "Gömlek yakasının altına bağlanan uzun kumaş şerit.",
+    "aciklama": "Fransızcaya 17. yüzyılda Hırvat süvarilerinin boyun bağından ('Croate' sözcüğünden 'cravate' biçiminde) girmiş, Tanzimat sonrası Batılı giyimle Osmanlı Türkçesine geçmiştir.",
+    "ornek_cumle": "Resmi toplantıya katılmadan önce lacivert takımına uygun bir kravat taktı.",
+    "akraba_kelimeler": [
+      "ceket",
+      "pantolon",
+      "papyon",
+      "kostüm"
+    ],
+    "zorluk": 2,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "balkon",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1860,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "balcon",
+    "anlam": "Yapıların dış cephesinden çıkıntı yapan korkuluklu açık alan.",
+    "aciklama": "Kökeni İtalyanca 'balcone' olmakla birlikte 19. yüzyıl mimari terimleriyle Fransızca 'balcon' üzerinden Türkçeye geçmiştir.",
+    "ornek_cumle": "Yaz akşamları balkonda oturup serin rüzgarın tadını çıkarıyoruz.",
+    "akraba_kelimeler": [
+      "teras",
+      "apartman",
+      "salon",
+      "koridor"
+    ],
+    "zorluk": 2,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "valiz",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1890,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "valise",
+    "anlam": "Yolculuklarda giysi ve eşya taşımak için kullanılan büyük çanta.",
+    "aciklama": "Fransızca 'valise' sözcüğünden 19. yüzyıl sonlarında demiryolu ve vapur yolculuklarının artmasıyla Türkçeye yerleşmiştir.",
+    "ornek_cumle": "Hafta sonu seyahati için küçük bir valiz hazırlamak yeterli oldu.",
+    "akraba_kelimeler": [
+      "bagaj",
+      "bilet",
+      "tren",
+      "otel"
+    ],
+    "zorluk": 2,
+    "kategori": "Denizcilik & Ulaşım",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "tren",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1860,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "train",
+    "anlam": "Raylar üzerinde lokomotifle çekilen vagon dizisi.",
+    "aciklama": "Fransızca 'çekmek, sürüklemek' anlamındaki 'traîner' fiilinden türeyen 'train' sözcüğünden Osmanlı'da ilk demiryollarının açıldığı yıllarda alınmıştır.",
+    "ornek_cumle": "Ankara'ya giden hızlı tren tam saatinde perondan hareket etti.",
+    "akraba_kelimeler": [
+      "peron",
+      "bilet",
+      "tramvay",
+      "metro"
+    ],
+    "zorluk": 1,
+    "kategori": "Denizcilik & Ulaşım",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "sinema",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1908,
+    "giris_donemi": "20. yüzyıl (II. Meşrutiyet)",
+    "orijinal": "cinéma",
+    "anlam": "Hareketli görüntü sanatı ve bu eserlerin gösterildiği salon.",
+    "aciklama": "Yunanca 'hareket' kökünden türetilen Fransızca 'cinématographe' kelimesinin kısaltılmış biçimi olan 'cinéma'dan Türkçeye geçmiştir.",
+    "ornek_cumle": "Pazar günü arkadaşlarla yeni açılan sinemaya gitmeye karar verdik.",
+    "akraba_kelimeler": [
+      "senaryo",
+      "ekran",
+      "kamera",
+      "komedi"
+    ],
+    "zorluk": 1,
+    "kategori": "Spor & Eğlence",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ekran",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1950,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "écran",
+    "anlam": "Görüntülerin yansıtıldığı veya elektronik olarak gösterildiği yüzey.",
+    "aciklama": "Fransızcada başlangıçta 'ateş siperi, perde' anlamına gelen 'écran' kelimesi, sinema ve televizyonun yaygınlaşmasıyla Türkçeye girmiştir.",
+    "ornek_cumle": "Uzun süre bilgisayar ekranına bakmak gözlerimi oldukça yordu.",
+    "akraba_kelimeler": [
+      "televizyon",
+      "sinema",
+      "kamera",
+      "mikrofon"
+    ],
+    "zorluk": 2,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kültür",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1920,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "culture",
+    "anlam": "Bir toplumun tarihsel süreçte ürettiği maddi ve manevi değerlerin bütünü.",
+    "aciklama": "Latince 'ekmek, işlemek, yetiştirmek' anlamındaki 'cultura' kökünden Fransızca 'culture' biçimiyle Türkçeye geçmiştir.",
+    "ornek_cumle": "Anadolu'nun her köşesi farklı medeniyetlerden izler taşıyan zengin bir kültüre sahiptir.",
+    "akraba_kelimeler": [
+      "kültürel",
+      "sosyoloji",
+      "müze",
+      "estetik"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "müze",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1869,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "musée",
+    "anlam": "Tarih, sanat ve bilim eserlerinin korunup sergilendiği kurum.",
+    "aciklama": "Antik Yunanca ilham perileri 'Mousa'ların tapınağı anlamındaki 'mouseion'dan Fransızca 'musée' yoluyla Osmanlı'da ilk müzecilik çalışmaları döneminde alınmıştır.",
+    "ornek_cumle": "Okul gezisi kapsamında arkeoloji müzesindeki heykelleri yakından inceledik.",
+    "akraba_kelimeler": [
+      "koleksiyon",
+      "galeri",
+      "tablo",
+      "seramik"
+    ],
+    "zorluk": 2,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "apartman",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1900,
+    "giris_donemi": "20. yüzyıl (Geç Osmanlı)",
+    "orijinal": "appartement",
+    "anlam": "İçinde birden fazla bağımsız konut bulunan çok katlı yapı.",
+    "aciklama": "Fransızcada 'bölünmüş daire' anlamındaki 'appartement' sözcüğünden gelir; Türkçede tek bir daireden çok binanın tamamını ifade edecek şekilde anlam genişlemesine uğramıştır.",
+    "ornek_cumle": "Beş katlı apartmanın en üst dairesi gün boyu güneş alıyor.",
+    "akraba_kelimeler": [
+      "balkon",
+      "asansör",
+      "koridor",
+      "kalorifer"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "bluz",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1920,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "blouse",
+    "anlam": "Vücudun üst kısmına giyilen hafif kadın giysisi.",
+    "aciklama": "Fransızca iş önlüğü veya bol üst giysi anlamındaki 'blouse' kelimesinden modern moda terimi olarak Türkçeye geçmiştir.",
+    "ornek_cumle": "İlkbahar için ince kumaştan beyaz bir bluz diktirdi.",
+    "akraba_kelimeler": [
+      "ceket",
+      "moda",
+      "manken",
+      "kostüm"
+    ],
+    "zorluk": 2,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "büro",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1930,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "bureau",
+    "anlam": "Yönetim veya danışma işlerinin yürütüldüğü çalışma odası, yazıhane.",
+    "aciklama": "Fransızcada çalışma masalarının üzerine serilen yünlü kumaştan ('bure') türeyen 'bureau' kelimesi, 'çalışma odası' anlamıyla Türkçeye geçmiştir.",
+    "ornek_cumle": "Avukatlık bürosu adliye binasının hemen karşısındaki sokakta bulunuyor.",
+    "akraba_kelimeler": [
+      "bürokrasi",
+      "sekreter",
+      "dosya",
+      "direktör"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ceket",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1890,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "jaquette",
+    "anlam": "Gömlek veya kazak üzerine giyilen, önü açık kollu üst giysi.",
+    "aciklama": "Fransızca 'jaquette' sözcüğünden Batı tarzı giyimin yaygınlaştığı 19. yüzyıl sonunda ses uyumuyla 'ceket' olarak Türkçeye geçmiştir.",
+    "ornek_cumle": "Akşam serinliği başlayınca ince ceketini omuzlarına aldı.",
+    "akraba_kelimeler": [
+      "pantolon",
+      "kravat",
+      "palto",
+      "bluz"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "gardırop",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1900,
+    "giris_donemi": "20. yüzyıl (Geç Osmanlı)",
+    "orijinal": "garde-robe",
+    "anlam": "Giysilerin asıldığı ve saklandığı büyük dolap.",
+    "aciklama": "Fransızca 'garder' (korumak) ve 'robe' (giysi) kelimelerinin birleşiminden oluşan 'garde-robe' ifadesinden Türkçeye geçmiştir.",
+    "ornek_cumle": "Kışlık paltoları yer açmak için gardırobun üst rafına kaldırdım.",
+    "akraba_kelimeler": [
+      "palto",
+      "ceket",
+      "bluz",
+      "apartman"
+    ],
+    "zorluk": 2,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kabin",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1930,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "cabine",
+    "anlam": "Deneme, soyunma, telefon veya asansör için ayrılmış küçük kapalı bölme.",
+    "aciklama": "Fransızca 'küçük oda, bölme' anlamındaki 'cabine' sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Mağazada beğendiği gömleği denemek için soyunma kabinine girdi.",
+    "akraba_kelimeler": [
+      "asansör",
+      "plaj",
+      "telefon",
+      "duş"
+    ],
+    "zorluk": 2,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "karton",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1890,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "carton",
+    "anlam": "Kalın ve sertleştirilmiş kağıt türü.",
+    "aciklama": "Fransızca 'carte' (kağıt, kart) sözcüğünden türeyen 'carton' kelimesinden ambalaj ve kırtasiye terimi olarak alınmıştır.",
+    "ornek_cumle": "Taşınma sırasında kırılacak eşyaları kalın karton kutulara yerleştirdik.",
+    "akraba_kelimeler": [
+      "kart",
+      "blok",
+      "maket",
+      "dosya"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "lastik",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1880,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "élastique",
+    "anlam": "Esnek kauçuk madde veya araç tekerleğinin dış çemberi.",
+    "aciklama": "Fransızca 'élastique' (esnek) sözcüğünün başındaki ünlünün düşmesiyle 'lastik' biçiminde Türkçeye yerleşmiştir.",
+    "ornek_cumle": "Kış ayları gelmeden aracın dört lastiğini de mevsimine uygun olanlarla değiştirdik.",
+    "akraba_kelimeler": [
+      "elastiki",
+      "bisiklet",
+      "kamyon",
+      "garaj"
+    ],
+    "zorluk": 2,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "lavabo",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1920,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "lavabo",
+    "anlam": "El ve yüz yıkamak için kullanılan musluklu su teknesi.",
+    "aciklama": "Latince 'lavare' (yıkamak) fiilinin gelecek zaman çekimi 'lavabo' (yıkayacağım) biçiminden Fransızca aracılığıyla Türkçeye geçmiştir.",
+    "ornek_cumle": "Dışarıdan eve döner dönmez ellerini yıkamak için lavaboya yöneldi.",
+    "akraba_kelimeler": [
+      "hijyen",
+      "krem",
+      "apartman",
+      "duş"
+    ],
+    "zorluk": 2,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "liste",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1890,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "liste",
+    "anlam": "İsim, madde veya nesnelerin alt alta sıralandığı çizelge.",
+    "aciklama": "Eski Cermence 'şerit, kenar' kökünden Fransızca 'liste' biçimiyle Türkçeye geçmiştir.",
+    "ornek_cumle": "Alışverişe çıkmadan önce mutfak eksiklerini içeren kısa bir liste hazırladık.",
+    "akraba_kelimeler": [
+      "katalog",
+      "dosya",
+      "menü",
+      "kadro"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "lüks",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1908,
+    "giris_donemi": "20. yüzyıl (II. Meşrutiyet)",
+    "orijinal": "luxe",
+    "anlam": "Temel gereksinimin ötesinde aşırılık ve gösteriş barındıran yaşam tarzı.",
+    "aciklama": "Latince 'luxus' (bolluk, aşırılık) kelimesinden Fransızca 'luxe' biçimiyle Türkçeye girmiştir.",
+    "ornek_cumle": "Sade yaşamayı tercih ettiği için gösterişli ve lüks mekanlardan uzak durur.",
+    "akraba_kelimeler": [
+      "moda",
+      "otel",
+      "restoran",
+      "vitrin"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "makyaj",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "maquillage",
+    "anlam": "Yüzü güzelleştirmek veya sahne rolüne uygun hale getirmek için yapılan boyama.",
+    "aciklama": "Fransızca 'maquiller' (boyamak, yüzü şekillendirmek) fiilinden türeyen 'maquillage' sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Tiyatro oyuncuları sahneye çıkmadan yarım saat önce kuliste makyajlarını tamamladı.",
+    "akraba_kelimeler": [
+      "kuaför",
+      "ruj",
+      "krem",
+      "kostüm"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "palto",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1870,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "paletot",
+    "anlam": "Soğuk havalarda diğer giysilerin üzerine giyilen uzun ve kalın dış giysi.",
+    "aciklama": "Fransızca 'paletot' sözcüğünün orta hecesindeki ünlünün düşmesiyle 'palto' biçiminde Türkçeye yerleşmiştir.",
+    "ornek_cumle": "Aralık ayazında dışarı çıkarken kalın yün paltosunu giymeyi ihmal etmedi.",
+    "akraba_kelimeler": [
+      "ceket",
+      "pantolon",
+      "gardırop",
+      "kravat"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "pantolon",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1840,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "pantalon",
+    "anlam": "Belden ayak bileklerine kadar inen, iki paçalı alt giysi.",
+    "aciklama": "Venedik tiyatrosundaki 'Pantalone' karakterinin giysisinden Fransızcaya 'pantalon' olarak geçmiş, Tanzimat'ta Osmanlı kıyafet reformuyla Türkçeye girmiştir.",
+    "ornek_cumle": "Uzun yürüyüşler için rahat kesimli keten bir pantolon tercih etti.",
+    "akraba_kelimeler": [
+      "ceket",
+      "palto",
+      "kravat",
+      "bluz"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "parfüm",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1930,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "parfum",
+    "anlam": "Hoş koku vermek amacıyla kullanılan esanslı sıvı.",
+    "aciklama": "Latince 'per fumum' (duman/tütsü yoluyla) ifadesinden gelen Fransızca 'parfum' sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Çiçek ve narenciye notalarına sahip hafif bir parfüm seçti.",
+    "akraba_kelimeler": [
+      "krem",
+      "makyaj",
+      "kuaför",
+      "lüks"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "plaj",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1925,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "plage",
+    "anlam": "Deniz, göl veya nehir kıyısında yüzmeye elverişli kumlu ya da çakıllı kıyı.",
+    "aciklama": "İtalyanca 'spiaggia' ile kökteş olan Fransızca 'plage' sözcüğünden Cumhuriyet'in ilk yıllarındaki deniz kültürüyle Türkçeye geçmiştir.",
+    "ornek_cumle": "Temmuz sıcağında serinlemek için sabah erkenden halk plajına indik.",
+    "akraba_kelimeler": [
+      "mayo",
+      "turist",
+      "sezon",
+      "kabin"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "porselen",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1880,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "porcelaine",
+    "anlam": "Kaolin ve kuvarsın yüksek ısıda pişirilmesiyle yapılan ince, beyaz seramik türü.",
+    "aciklama": "İtalyanca 'porcellana' (sedefli deniz kabuğu) kökünden Fransızca 'porcelaine' biçimiyle Yıldız Porselen Fabrikası döneminde Türkçeye geçmiştir.",
+    "ornek_cumle": "Misafirlere kahveyi ince desenli porselen fincanlarda ikram ettik.",
+    "akraba_kelimeler": [
+      "seramik",
+      "vazo",
+      "dekor",
+      "fabrika"
+    ],
+    "zorluk": 2,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "pratik",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1920,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "pratique",
+    "anlam": "Uygulamaya dayalı; kullanışlı ve kolay çözümler üreten.",
+    "aciklama": "Yunanca 'prassein' (yapmak, uygulamak) kökünden Fransızca 'pratique' yoluyla Türkçeye geçmiştir.",
+    "ornek_cumle": "Katlanabilir kamp masası hafif ve pratik olduğu için yolculuklarda çok işe yarıyor.",
+    "akraba_kelimeler": [
+      "teori",
+      "teknik",
+      "metot",
+      "sistem"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "randevu",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1900,
+    "giris_donemi": "20. yüzyıl (Geç Osmanlı)",
+    "orijinal": "rendez-vous",
+    "anlam": "Buluşmak veya görüşmek için önceden kararlaştırılan gün, saat ve yer.",
+    "aciklama": "Fransızca 'gidin, hazır bulunun' anlamındaki 'rendez-vous' emir cümleciğinin isimleşmiş halinden Türkçeye geçmiştir.",
+    "ornek_cumle": "Hastaneye gitmeden önce internet üzerinden muayene randevusu aldım.",
+    "akraba_kelimeler": [
+      "klinik",
+      "doktor",
+      "kuaför",
+      "otel"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ruj",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1930,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "rouge",
+    "anlam": "Dudakları renklendirmek ve korumak için sürülen kozmetik ürün.",
+    "aciklama": "Fransızcada 'kırmızı' anlamına gelen 'rouge' (à lèvres) kelimesinden Türkçeye kozmetik terimi olarak yerleşmiştir.",
+    "ornek_cumle": "Çantasından küçük aynasını çıkarıp doğal tonlarda bir ruj sürdü.",
+    "akraba_kelimeler": [
+      "makyaj",
+      "krem",
+      "parfüm",
+      "kuaför"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "salon",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1860,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "salon",
+    "anlam": "Evlerde konuk ağırlanan büyük oda; toplantı, gösteri veya hizmet mekanı.",
+    "aciklama": "İtalyanca 'salone'den Fransızca 'salon' biçimine geçmiş, Tanzimat konağı mimarisiyle Türkçeye girmiştir.",
+    "ornek_cumle": "Konferans salonundaki tüm koltuklar etkinlik başlamadan yarım saat önce doldu.",
+    "akraba_kelimeler": [
+      "balkon",
+      "koridor",
+      "apartman",
+      "dekor"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "servis",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1900,
+    "giris_donemi": "20. yüzyıl (Geç Osmanlı)",
+    "orijinal": "service",
+    "anlam": "Müşteriye veya yolcuya sunulan hizmet; yemek takımı; teknik bakım birimi.",
+    "aciklama": "Latince 'servire' (hizmet etmek) fiilinden türeyen Fransızca 'service' sözcüğünden günlük yaşamımıza girmiştir.",
+    "ornek_cumle": "Şirketin personel servisi her sabah saat yedide duraktan hareket ediyor.",
+    "akraba_kelimeler": [
+      "restoran",
+      "menü",
+      "garanti",
+      "kurye"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "şans",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1900,
+    "giris_donemi": "20. yüzyıl (Geç Osmanlı)",
+    "orijinal": "chance",
+    "anlam": "Olayların istenen yönde gerçekleşme olasılığı, talih veya fırsat.",
+    "aciklama": "Latince 'cadere' (düşmek, zarın gelmesi) kökünden türeyen Fransızca 'chance' sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Yeni kurulan projede genç mühendislere kendilerini gösterme şansı tanındı.",
+    "akraba_kelimeler": [
+      "şanslı",
+      "avantaj",
+      "fırsat",
+      "risk"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "şömine",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1900,
+    "giris_donemi": "20. yüzyıl (Geç Osmanlı)",
+    "orijinal": "cheminée",
+    "anlam": "Oda içinde duvar içine yerleştirilmiş, bacalı odun ocağı.",
+    "aciklama": "Latince 'caminus' (ocak, baca) kökünden gelen Fransızca 'cheminée' sözcüğünden mimari terim olarak Türkçeye geçmiştir.",
+    "ornek_cumle": "Dağ evindeki şöminede çıtırdayan odun ateşi odayı sıcacık yaptı.",
+    "akraba_kelimeler": [
+      "salon",
+      "balkon",
+      "apartman",
+      "dekor"
+    ],
+    "zorluk": 2,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "teras",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1925,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "terrasse",
+    "anlam": "Yapıların üst katında veya bahçede bulunan geniş, üstü açık düz alan, taraça.",
+    "aciklama": "Latince 'terra' (toprak, yer) kökünden Fransızca 'terrasse' biçimiyle modern mimarlık terimi olarak Türkçeye geçmiştir.",
+    "ornek_cumle": "Otelin çatı terasından bakınca bütün eski şehir manzarası görünüyordu.",
+    "akraba_kelimeler": [
+      "balkon",
+      "panorama",
+      "apartman",
+      "salon"
+    ],
+    "zorluk": 1,
+    "kategori": "Günlük Yaşam",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "bagaj",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1890,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "bagage",
+    "anlam": "Yolcunun yanında taşıdığı yük veya taşıtlarda eşya koyulan bölüm.",
+    "aciklama": "Fransızca 'yük, denk' anlamındaki 'bagage' sözcüğünden demiryolu taşımacılığı ile Türkçeye girmiştir.",
+    "ornek_cumle": "Havalimanında bagaj teslim noktasının önünde uzun bir kuyruk vardı.",
+    "akraba_kelimeler": [
+      "valiz",
+      "bilet",
+      "tren",
+      "garaj"
+    ],
+    "zorluk": 1,
+    "kategori": "Denizcilik & Ulaşım",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "bisiklet",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1895,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "bicyclette",
+    "anlam": "Pedalla çevrilen iki tekerlekli motorsuz taşıt.",
+    "aciklama": "Fransızca 'bi-' (iki) ve 'cycle' (tekerlek) köklerinden türeyen 'bicyclette' sözcüğünden 19. yüzyıl sonunda İstanbul'a girişiyle birlikte alınmıştır.",
+    "ornek_cumle": "Hafta sonları sahil yolunda bisiklet sürmek bana çok iyi geliyor.",
+    "akraba_kelimeler": [
+      "pedal",
+      "lastik",
+      "tur",
+      "park"
+    ],
+    "zorluk": 1,
+    "kategori": "Denizcilik & Ulaşım",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "garaj",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1930,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "garage",
+    "anlam": "Motorlu taşıtların park edildiği veya bakımının yapıldığı kapalı alan.",
+    "aciklama": "Fransızca 'garer' (kenara çekmek, korumaya almak) fiilinden türeyen 'garage' kelimesinden otomobillerin yaygınlaşmasıyla alınmıştır.",
+    "ornek_cumle": "Kar yağışı başlamadan önce arabayı kapalı garaja çektik.",
+    "akraba_kelimeler": [
+      "otobüs",
+      "kamyon",
+      "taksi",
+      "motor"
+    ],
+    "zorluk": 1,
+    "kategori": "Denizcilik & Ulaşım",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kurye",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1950,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "courrier",
+    "anlam": "Belge, paket veya siparişleri hızlı biçimde alıcıya ulaştıran görevli.",
+    "aciklama": "Fransızca 'courir' (koşmak) fiilinden türeyen 'courrier' (ulak, posta) sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Sabah verdiğim kitap siparişi öğleden sonra kurye tarafından teslim edildi.",
+    "akraba_kelimeler": [
+      "servis",
+      "transfer",
+      "lojistik",
+      "dosya"
+    ],
+    "zorluk": 1,
+    "kategori": "Denizcilik & Ulaşım",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "metro",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1960,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "métro",
+    "anlam": "Büyük kentlerde çoğunlukla yer altından giden hızlı raylı toplu taşıma sistemi.",
+    "aciklama": "Paris'teki 'Chemin de fer métropolitain' (başkent demiryolu) adının kısaltması olan Fransızca 'métro' sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Trafiğe takılmamak için havaalanına metro ile gitmeyi tercih ettim.",
+    "akraba_kelimeler": [
+      "tren",
+      "tramvay",
+      "peron",
+      "tünel"
+    ],
+    "zorluk": 1,
+    "kategori": "Denizcilik & Ulaşım",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "pedal",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1895,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "pédale",
+    "anlam": "Bisiklet, piyano veya otomobilde ayakla basılarak çalıştırılan kol.",
+    "aciklama": "Latince 'pes, pedis' (ayak) kökünden türeyen Fransızca 'pédale' sözcüğünden teknik ve müzik diline girmiştir.",
+    "ornek_cumle": "Yokuşu çıkarken bisikletin pedallarına biraz daha güçlü basmak gerekti.",
+    "akraba_kelimeler": [
+      "bisiklet",
+      "motor",
+      "mekanik",
+      "fren"
+    ],
+    "zorluk": 1,
+    "kategori": "Denizcilik & Ulaşım",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "peron",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1890,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "perron",
+    "anlam": "Tren garlarında veya otobüs terminallerinde yolcuların inip bindiği yükseltilmiş platform.",
+    "aciklama": "Fransızca 'pierre' (taş) kökünden 'taş merdiven, sahanlık' anlamında türeyen 'perron' kelimesinden demiryollarıyla dilimize girmiştir.",
+    "ornek_cumle": "Yolcular trenin yanaşacağı üç numaralı peronda beklemeye başladı.",
+    "akraba_kelimeler": [
+      "tren",
+      "bilet",
+      "terminal",
+      "bagaj"
+    ],
+    "zorluk": 2,
+    "kategori": "Denizcilik & Ulaşım",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "şoför",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1910,
+    "giris_donemi": "20. yüzyıl (II. Meşrutiyet)",
+    "orijinal": "chauffeur",
+    "anlam": "Motorlu kara taşıtlarını kullanan sürücü.",
+    "aciklama": "Fransızca 'chauffer' (ısıtmak) fiilinden türeyen 'chauffeur' (buharlı lokomotif veya otomobilde ateşçi/sürücü) kelimesinden Türkçeye geçmiştir.",
+    "ornek_cumle": "Otobüs şoförü yağmurlu havada hızını düşürerek güvenli bir yolculuk sağladı.",
+    "akraba_kelimeler": [
+      "otobüs",
+      "kamyon",
+      "taksi",
+      "trafik"
+    ],
+    "zorluk": 1,
+    "kategori": "Denizcilik & Ulaşım",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "taksi",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1925,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "taxi",
+    "anlam": "Gidilen mesafeye göre taksimetreyle ücret yazan ticari binek aracı.",
+    "aciklama": "Fransızca 'taximètre' (ücret ölçer) kelimesinin kısaltılmış biçimi olan 'taxi'den Türkçeye geçmiştir.",
+    "ornek_cumle": "Yağmur bastırınca evden çıkıp köşedeki duraktan bir taksi çağırdık.",
+    "akraba_kelimeler": [
+      "şoför",
+      "otobüs",
+      "trafik",
+      "garaj"
+    ],
+    "zorluk": 1,
+    "kategori": "Denizcilik & Ulaşım",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "terminal",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1950,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "terminal",
+    "anlam": "Ulaşım hatlarının başlangıç veya bitiş istasyonu, gar ya da havaalanı binası.",
+    "aciklama": "Latince 'terminus' (sınır, uç nokta) kökünden gelen Fransızca 'terminal' sözcüğünden ulaşım ve bilişim dilimize girmiştir.",
+    "ornek_cumle": "Dış hatlar terminalinde pasaport kontrolünden geçtikten sonra bekleme salonuna geçtik.",
+    "akraba_kelimeler": [
+      "otobüs",
+      "peron",
+      "bagaj",
+      "bilet"
+    ],
+    "zorluk": 2,
+    "kategori": "Denizcilik & Ulaşım",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "turist",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1925,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "touriste",
+    "anlam": "Dinlenmek, görmek ve tanımak amacıyla geziye çıkan kimse, gezgin.",
+    "aciklama": "Fransızca 'tour' (gezi, dolaşma) kökünden türeyen 'touriste' sözcüğünden Cumhuriyet dönemi turizm gelişmeleriyle Türkçeye girmiştir.",
+    "ornek_cumle": "Yaz aylarında Kapadokya'yı dünyanın pek çok ülkesinden gelen turistler ziyaret ediyor.",
+    "akraba_kelimeler": [
+      "turizm",
+      "tur",
+      "otel",
+      "plaj"
+    ],
+    "zorluk": 1,
+    "kategori": "Denizcilik & Ulaşım",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "tünel",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1875,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "tunnel",
+    "anlam": "Dağların, suların veya yerleşimlerin altından açılan yer altı geçidi.",
+    "aciklama": "Eski Fransızca 'tonnelle' (tonozlu geçit) kökünden İngilizceye ve oradan Fransızca 'tunnel' biçimiyle 1875'te Karaköy-Beyoğlu Tüneli ile Türkçeye girmiştir.",
+    "ornek_cumle": "Dağın altından açılan yeni tünel sayesinde iki şehir arasındaki yolculuk kısaldı.",
+    "akraba_kelimeler": [
+      "metro",
+      "tren",
+      "kanal",
+      "koridor"
+    ],
+    "zorluk": 1,
+    "kategori": "Denizcilik & Ulaşım",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "dans",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1870,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "danse",
+    "anlam": "Müzik ritmine uyularak yapılan düzenli beden hareketleri.",
+    "aciklama": "Fransızca 'danse' kelimesinden Tanzimat ve Meşrutiyet dönemindeki salon toplantıları aracılığıyla Türkçeye geçmiştir.",
+    "ornek_cumle": "Düğün salonundaki ilk dans herkesin alkışları eşliğinde başladı.",
+    "akraba_kelimeler": [
+      "bale",
+      "müzik",
+      "ritim",
+      "melodi"
+    ],
+    "zorluk": 1,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "dekor",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1920,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "décor",
+    "anlam": "Sahneyi veya bir mekanı olayın geçtiği ortama göre süsleyen düzenleme.",
+    "aciklama": "Fransızca 'décorer' (süslemek) fiilinden türeyen 'décor' kelimesi, tiyatro ve iç mimari terimi olarak Türkçeye girmiştir.",
+    "ornek_cumle": "Oyunun sahne dekoru seyircileri 19. yüzyıl İstanbul'una götürüyordu.",
+    "akraba_kelimeler": [
+      "dekorasyon",
+      "kostüm",
+      "estetik",
+      "tablo"
+    ],
+    "zorluk": 2,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "diyalog",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1930,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "dialogue",
+    "anlam": "İki veya daha fazla kişi arasındaki karşılıklı konuşma, iletişim.",
+    "aciklama": "Antik Yunanca 'dialogos' (karşılıklı söyleşi) kelimesinden Fransızca 'dialogue' aracılığıyla edebiyat ve günlük dile girmiştir.",
+    "ornek_cumle": "Romandaki akıcı diyaloglar karakterlerin kişiliklerini hemen ele veriyor.",
+    "akraba_kelimeler": [
+      "roman",
+      "senaryo",
+      "komedi",
+      "dram"
+    ],
+    "zorluk": 2,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "dram",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1870,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "drame",
+    "anlam": "Acıklı ve duygusal olayları konu alan sahne veya edebiyat eseri.",
+    "aciklama": "Yunanca 'eylem, oyun' anlamındaki 'drama'dan Fransızca 'drame' olarak Tanzimat tiyatrosuyla Türkçeye girmiştir.",
+    "ornek_cumle": "İzlediğimiz son film izleyiciyi derinden etkileyen bir aile dramını anlatıyordu.",
+    "akraba_kelimeler": [
+      "trajedi",
+      "komedi",
+      "senaryo",
+      "rol"
+    ],
+    "zorluk": 2,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "estetik",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1930,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "esthétique",
+    "anlam": "Sanatta ve doğada güzelliği inceleyen felsefe dalı; göze hoş gelen.",
+    "aciklama": "Yunanca 'duyum, algı' anlamındaki 'aisthētikos'tan türeyen Fransızca 'esthétique' sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Tarihi köprünün taş işçiliği hem sağlam hem de son derece estetik görünüyor.",
+    "akraba_kelimeler": [
+      "dekor",
+      "portre",
+      "sanat",
+      "kültür"
+    ],
+    "zorluk": 2,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "festival",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "festival",
+    "anlam": "Belirli aralıklarla düzenlenen sanat, müzik veya kültür şenliği.",
+    "aciklama": "Latince 'şenlik günü' anlamındaki 'festivus'tan türeyen Fransızca 'festival' sözcüğünden kültür yaşamımıza girmiştir.",
+    "ornek_cumle": "Her yaz düzenlenen film festivaline dünyanın dört bir yanından yönetmenler katılıyor.",
+    "akraba_kelimeler": [
+      "konser",
+      "sinema",
+      "kültür",
+      "bale"
+    ],
+    "zorluk": 1,
+    "kategori": "Spor & Eğlence",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "fotoğraf",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1860,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "photographe",
+    "anlam": "Işık yardımıyla duyarlı yüzey veya sensör üzerine kaydedilmiş görüntü.",
+    "aciklama": "Yunanca 'phōs' (ışık) ve 'graphein' (yazmak, çizmek) köklerinden türetilen Fransızca 'photographe' teriminden Türkçeye geçmiştir.",
+    "ornek_cumle": "Eski albümlerdeki siyah beyaz fotoğraflara bakarken geçmişi andık.",
+    "akraba_kelimeler": [
+      "kamera",
+      "portre",
+      "mikroskop",
+      "ekran"
+    ],
+    "zorluk": 1,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "gitar",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1930,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "guitare",
+    "anlam": "Parmakla veya pena ile çalınan altı telli müzik aleti.",
+    "aciklama": "Antik Yunanca 'kithara' kökünden İspanyolca ve Fransızca 'guitare' yoluyla Cumhuriyet dönemi müzik kültürüne geçmiştir.",
+    "ornek_cumle": "Yaz akşamları sahilde arkadaşlarıyla toplanıp gitar çalmayı çok seviyor.",
+    "akraba_kelimeler": [
+      "müzik",
+      "melodi",
+      "konser",
+      "orkestra"
+    ],
+    "zorluk": 1,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "illüzyon",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1930,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "illusion",
+    "anlam": "Duyu organlarının yanılmasıyla oluşan gerçek dışı algı, göz yanılması.",
+    "aciklama": "Latince 'illudere' (oyun oynamak, aldatmak) kökünden gelen Fransızca 'illusion' kelimesinden sanat ve psikoloji terimi olarak alınmıştır.",
+    "ornek_cumle": "Resimdeki ışık gölge oyunları derinlik hissi veren bir illüzyon yaratıyor.",
+    "akraba_kelimeler": [
+      "imaj",
+      "dekor",
+      "estetik",
+      "psikoloji"
+    ],
+    "zorluk": 3,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "karikatür",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1870,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "caricature",
+    "anlam": "İnsan ve olayların gülünç yanlarını abartarak yansıtan mizahi çizim.",
+    "aciklama": "İtalyanca 'caricare' (yüklemek, abartmak) kökünden Fransızca 'caricature' biçimiyle Osmanlı mizah dergileri döneminde Türkçeye girmiştir.",
+    "ornek_cumle": "Derginin arka sayfasındaki karikatür, günlük yaşamın ironisini ustaca anlatıyordu.",
+    "akraba_kelimeler": [
+      "komedi",
+      "portre",
+      "kroki",
+      "mizah"
+    ],
+    "zorluk": 2,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "koleksiyon",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1925,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "collection",
+    "anlam": "İlgi veya uzmanlık gereği bir araya getirilmiş nesneler bütünü; giysi dizisi.",
+    "aciklama": "Latince 'colligere' (toplamak) fiilinden Fransızca 'collection' biçimiyle sanat, müzecilik ve moda diline geçmiştir.",
+    "ornek_cumle": "Dedesinden kalan eski pul koleksiyonunu büyük bir özenle koruyor.",
+    "akraba_kelimeler": [
+      "müze",
+      "moda",
+      "galeri",
+      "seri"
+    ],
+    "zorluk": 2,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "komedi",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1870,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "comédie",
+    "anlam": "İnsanların ve toplumun gülünç yönlerini yansıtan tiyatro veya sinema türü.",
+    "aciklama": "Antik Yunanca 'kōmōidia'dan Fransızca 'comédie' yoluyla Tanzimat dönemi sahne edebiyatıyla Türkçeye girmiştir.",
+    "ornek_cumle": "Günün yorgunluğunu atmak için eğlenceli bir komedi filmi izlemeye karar verdik.",
+    "akraba_kelimeler": [
+      "dram",
+      "trajedi",
+      "karikatür",
+      "sinema"
+    ],
+    "zorluk": 1,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "konser",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1870,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "concert",
+    "anlam": "Müzik sanatçılarının veya orkestranın dinleyici önünde verdiği müzik dinletisi.",
+    "aciklama": "İtalyanca 'concerto' ile bağlantılı olan Fransızca 'concert' kelimesi, okunuşuna uygun biçimde 'konser' olarak Türkçeye geçmiştir.",
+    "ornek_cumle": "Açık hava tiyatrosundaki senfoni konseri izleyicilerden büyük alkış aldı.",
+    "akraba_kelimeler": [
+      "orkestra",
+      "senfoni",
+      "gitar",
+      "bilet"
+    ],
+    "zorluk": 1,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kostüm",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1900,
+    "giris_donemi": "20. yüzyıl (Geç Osmanlı)",
+    "orijinal": "costume",
+    "anlam": "Tiyatro, sinema veya özel günlerde giyilen döneme ve role uygun kıyafet.",
+    "aciklama": "Latince 'consuetudo' (alışkanlık, töre) kökünden gelen Fransızca 'costume' sözcüğünden sahne sanatları yoluyla Türkçeye geçmiştir.",
+    "ornek_cumle": "Tarihi dizide kullanılan dönem kostümleri büyük bir titizlikle dikilmişti.",
+    "akraba_kelimeler": [
+      "dekor",
+      "rol",
+      "bale",
+      "ceket"
+    ],
+    "zorluk": 2,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "manken",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1940,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "mannequin",
+    "anlam": "Moda defilelerinde giysileri tanıtan kişi veya vitrinlerde kullanılan insan maketi.",
+    "aciklama": "Felemenkçe 'manneken' (küçük adam) sözcüğünün Fransızca 'mannequin' biçiminden Türkçeye geçmiştir.",
+    "ornek_cumle": "Sonbahar defilesinde ünlü tasarımcının kıyafetlerini genç mankenler tanıttı.",
+    "akraba_kelimeler": [
+      "moda",
+      "vitrin",
+      "koleksiyon",
+      "makyaj"
+    ],
+    "zorluk": 2,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "marş",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1831,
+    "giris_donemi": "19. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "marche",
+    "anlam": "Tören veya yürüyüşlerde söylenen coşkulu, ritimli müzik parçası; motor çalıştırma düzeni.",
+    "aciklama": "Fransızca 'marcher' (yürümek) fiilinden türeyen 'marche' sözcüğünden II. Mahmud döneminde Mızıka-yı Hümayun'un kurulmasıyla dilimize girmiştir.",
+    "ornek_cumle": "Tören alanında İstiklal Marşı söylenirken herkes saygı duruşuna geçti.",
+    "akraba_kelimeler": [
+      "orkestra",
+      "ritim",
+      "motor",
+      "müzik"
+    ],
+    "zorluk": 2,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "mimik",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1930,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "mimique",
+    "anlam": "Duygu ve düşünceleri yüz kaslarının hareketleriyle anlatma biçimi.",
+    "aciklama": "Yunanca 'mimos' (taklitçi) kökünden gelen Fransızca 'mimique' kelimesinden tiyatro ve iletişim terimi olarak Türkçeye geçmiştir.",
+    "ornek_cumle": "Usta oyuncunun tek kelime etmeden yaptığı mimikler salonu kahkahaya boğdu.",
+    "akraba_kelimeler": [
+      "jest",
+      "rol",
+      "komedi",
+      "karakter"
+    ],
+    "zorluk": 2,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "moda",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1870,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "mode",
+    "anlam": "Belirli bir dönemde toplumda geçerli olan giyim, yaşam veya sanat eğilimi.",
+    "aciklama": "Latince 'modus' (ölçü, tarz) kökünden Fransızca 'mode' (İtalyanca etkisiyle sonu -a biçiminde) olarak Osmanlı basınında yerleşmiştir.",
+    "ornek_cumle": "Geçmiş yılların bazı giyim tarzları birkaç on yıl sonra yeniden moda olabiliyor.",
+    "akraba_kelimeler": [
+      "manken",
+      "koleksiyon",
+      "stil",
+      "bluz"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "müzik",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1925,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "musique",
+    "anlam": "Seslerin belirli bir uyum ve ritim içinde düzenlenmesiyle oluşan sanat.",
+    "aciklama": "Yunanca 'Mousa' (ilham perileri) kökünden Fransızca 'musique' olarak alınmış, daha eski Arapça kökenli 'musiki'nin yanında yaygınlaşmıştır.",
+    "ornek_cumle": "Ders çalışırken arka planda sözsüz klasik müzik dinlemeyi seviyor.",
+    "akraba_kelimeler": [
+      "melodi",
+      "ritim",
+      "konser",
+      "orkestra"
+    ],
+    "zorluk": 1,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "orijinal",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1930,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "original",
+    "anlam": "Taklit olmayan, ilk ve özgün biçiminde olan.",
+    "aciklama": "Latince 'origo' (köken, başlangıç) kökünden gelen Fransızca 'original' kelimesinden Türkçeye geçmiştir.",
+    "ornek_cumle": "Sergide ünlü ressamın eskiz defterinin orijinal sayfaları da yer alıyordu.",
+    "akraba_kelimeler": [
+      "orijinalite",
+      "estetik",
+      "portre",
+      "garanti"
+    ],
+    "zorluk": 1,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "orkestra",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1880,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "orchestre",
+    "anlam": "Çeşitli çalgıları bir arada ve uyum içinde çalan büyük müzik topluluğu.",
+    "aciklama": "Antik Yunan tiyatrosunda koronun dans ettiği alan olan 'orkhēstra'dan Fransızca 'orchestre' yoluyla Türkçeye geçmiştir.",
+    "ornek_cumle": "Şefin el işaretiyle birlikte elli kişilik orkestra aynı anda çalmaya başladı.",
+    "akraba_kelimeler": [
+      "senfoni",
+      "konser",
+      "şef",
+      "marş"
+    ],
+    "zorluk": 2,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "portre",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1890,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "portrait",
+    "anlam": "Bir kimsenin yüzünü veya kişiliğini betimleyen resim, fotoğraf ya da yazı.",
+    "aciklama": "Fransızca 'portraire' (çizerek ortaya çıkarmak) fiilinden türeyen 'portrait' sözcüğünden sanat ve edebiyat dilimize girmiştir.",
+    "ornek_cumle": "Müzenin giriş salonunda dönemin önemli yazarlarının yağlı boya portreleri asılıydı.",
+    "akraba_kelimeler": [
+      "tablo",
+      "fotoğraf",
+      "karikatür",
+      "estetik"
+    ],
+    "zorluk": 2,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "roman",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1870,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "roman",
+    "anlam": "İnsan yaşamını ve olayları geniş bir kurguyla anlatan uzun düzyazı türü.",
+    "aciklama": "Ortaçağ'da Latince yerine halkın konuştuğu Roman dillerinde yazılan öykülere verilen Fransızca 'roman' adından Tanzimat edebiyatına geçmiştir.",
+    "ornek_cumle": "Yakup Kadri ve Halit Ziya, Türk edebiyatında modern roman geleneğinin öncülerindendir.",
+    "akraba_kelimeler": [
+      "romantik",
+      "diyalog",
+      "karakter",
+      "senaryo"
+    ],
+    "zorluk": 1,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "romantik",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1910,
+    "giris_donemi": "20. yüzyıl (II. Meşrutiyet)",
+    "orijinal": "romantique",
+    "anlam": "Duygusal, coşkulu ve hayal gücü yüksek; romantizm akımına özgü.",
+    "aciklama": "Fransızca 'roman' kökünden türeyen 'romantique' sıfatından edebiyat ve günlük konuşma diline geçmiştir.",
+    "ornek_cumle": "Göl kıyısındaki gün batımı son derece romantik ve huzurlu bir atmosfer oluşturdu.",
+    "akraba_kelimeler": [
+      "roman",
+      "melodi",
+      "estetik",
+      "ideal"
+    ],
+    "zorluk": 1,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "tablo",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1880,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "tableau",
+    "anlam": "Çerçeveli resim eseri; verilerin satır ve sütunlarla gösterildiği çizelge.",
+    "aciklama": "Latince 'tabula' (levha, yazı tahtası) kökünden Fransızca 'tableau' biçimiyle resim sanatı ve istatistik dilimize girmiştir.",
+    "ornek_cumle": "Müzenin üst katındaki manzara tablosu izleyenleri kendine hayran bıraktı.",
+    "akraba_kelimeler": [
+      "portre",
+      "müze",
+      "grafik",
+      "estetik"
+    ],
+    "zorluk": 1,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "bakteri",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1900,
+    "giris_donemi": "20. yüzyıl (Geç Osmanlı)",
+    "orijinal": "bactérie",
+    "anlam": "Tek hücreli, mikroskobik canlıların genel adı.",
+    "aciklama": "Yunanca 'küçük çubuk' anlamındaki 'bakterion'dan türetilen Fransızca 'bactérie' terimi, modern tıp ve mikrobiyoloji aracılığıyla Türkçeye girmiştir.",
+    "ornek_cumle": "Doktor, boğazdaki enfeksiyona bir bakterinin yol açtığını söyledi.",
+    "akraba_kelimeler": [
+      "mikroskop",
+      "laboratuvar",
+      "hijyen",
+      "klinik"
+    ],
+    "zorluk": 2,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "baraj",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "barrage",
+    "anlam": "Suyu biriktirmek veya enerji üretmek amacıyla akarsu önüne kurulan bent.",
+    "aciklama": "Fransızca 'barrer' (kapatmak, set çekmek) fiilinden türeyen 'barrage' sözcüğünden gelir; Cumhuriyet'in bayındırlık projeleriyle yerleşmiştir.",
+    "ornek_cumle": "Bahar yağmurlarının ardından bölgedeki barajın doluluk oranı yükseldi.",
+    "akraba_kelimeler": [
+      "enerji",
+      "elektrik",
+      "kanal",
+      "proje"
+    ],
+    "zorluk": 2,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "batarya",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1880,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "batterie",
+    "anlam": "Elektrik enerjisi depolayan pil grubu; topçu birliği veya davul takımı.",
+    "aciklama": "Fransızca 'battre' (vurmak) fiilinden türeyen 'batterie' kelimesi önce askeri terim olarak, ardından elektrik ve müzik alanlarında Türkçeye geçmiştir.",
+    "ornek_cumle": "Telefonun bataryası eskidiği için şarjı gün sonuna kadar dayanmıyor.",
+    "akraba_kelimeler": [
+      "elektrik",
+      "enerji",
+      "jeneratör",
+      "telefon"
+    ],
+    "zorluk": 2,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "depresyon",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1960,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "dépression",
+    "anlam": "Sürekli üzüntü, isteksizlik ve ruhsal çöküntü ile seyreden durum.",
+    "aciklama": "Latince 'bastırmak, çökertmek' anlamındaki 'deprimere' kökünden gelen Fransızca 'dépression' terimi, psikoloji ve tıp yoluyla dilimize yerleşmiştir.",
+    "ornek_cumle": "Uzun süren iş stresinin ardından depresyon belirtileri göstermeye başladı.",
+    "akraba_kelimeler": [
+      "psikoloji",
+      "terapi",
+      "sendrom",
+      "moral"
+    ],
+    "zorluk": 2,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "doktor",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1850,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "docteur",
+    "anlam": "Hastalıkları teşhis ve tedavi eden hekim; doktora derecesi sahibi.",
+    "aciklama": "Latince 'docere' (öğretmek) kökünden gelen Fransızca 'docteur' sözcüğü, modern tıp mekteplerinin açılmasıyla Türkçeye yerleşmiştir.",
+    "ornek_cumle": "Nöbetçi doktor hastanın tahlil sonuçlarını dikkatlice inceledi.",
+    "akraba_kelimeler": [
+      "klinik",
+      "asistan",
+      "terapi",
+      "hijyen"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "elektrik",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1880,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "électrique",
+    "anlam": "Elektron hareketiyle ortaya çıkan enerji biçimi ve aydınlatma gücü.",
+    "aciklama": "Antik Yunanca 'kehribar' anlamındaki 'ēlektron'dan Fransızca 'électrique' sıfatı yoluyla 19. yüzyıl sonunda Türkçeye geçmiştir.",
+    "ornek_cumle": "Fırtına yüzünden mahallede iki saat boyunca elektrik kesintisi yaşandı.",
+    "akraba_kelimeler": [
+      "enerji",
+      "batarya",
+      "jeneratör",
+      "kablo"
+    ],
+    "zorluk": 1,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "enerji",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1920,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "énergie",
+    "anlam": "İş yapabilme gücü; canlılık ve dirilik.",
+    "aciklama": "Yunanca 'energeia' (etkinlik, çalışma gücü) sözcüğünden Fransızca 'énergie' biçimiyle bilim ve günlük dile girmiştir.",
+    "ornek_cumle": "Güneş panelleri sayesinde binanın tüm enerji ihtiyacı temiz yoldan karşılanıyor.",
+    "akraba_kelimeler": [
+      "elektrik",
+      "baraj",
+      "batarya",
+      "kalori"
+    ],
+    "zorluk": 1,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "faktör",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "facteur",
+    "anlam": "Bir sonucun ortaya çıkmasında rol oynayan etken, etmen.",
+    "aciklama": "Latince 'yapan, işleyen' anlamındaki 'factor'dan Fransızca 'facteur' biçimiyle bilim ve analiz diline geçmiştir.",
+    "ornek_cumle": "Kaliteli uyku, gün içindeki verimliliği belirleyen en önemli faktörlerden biridir.",
+    "akraba_kelimeler": [
+      "teori",
+      "sistem",
+      "problem",
+      "reaksiyon"
+    ],
+    "zorluk": 2,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "filtre",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1930,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "filtre",
+    "anlam": "Sıvı, gaz veya ışığı süzerek istenmeyen maddeleri ayıran düzenek.",
+    "aciklama": "Ortaçağ Latincesinde 'keçe süzgeç' anlamına gelen 'filtrum'dan Fransızca 'filtre' yoluyla Türkçeye geçmiştir.",
+    "ornek_cumle": "Kahve makinesinin filtresini düzenli olarak temizlemek tadı doğrudan etkiler.",
+    "akraba_kelimeler": [
+      "laboratuvar",
+      "mikroskop",
+      "fotoğraf",
+      "klima"
+    ],
+    "zorluk": 2,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "fizik",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1860,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "physique",
+    "anlam": "Madde, enerji ve doğa yasalarını inceleyen temel doğa bilimi.",
+    "aciklama": "Yunanca 'physis' (doğa) kökünden gelen Fransızca 'physique' sözcüğü, Tanzimat dönemi modern fen eğitimiyle Türkçeye girmiştir.",
+    "ornek_cumle": "Lisedeki fizik dersinde elektrik devreleri üzerine deney yaptık.",
+    "akraba_kelimeler": [
+      "matematik",
+      "enerji",
+      "elektrik",
+      "laboratuvar"
+    ],
+    "zorluk": 1,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "grafik",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1930,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "graphique",
+    "anlam": "Sayısal verilerin çizgi, sütun veya şekillerle görsel olarak gösterimi.",
+    "aciklama": "Yunanca 'graphein' (çizmek, yazmak) kökünden Fransızca 'graphique' sözcüğü aracılığıyla bilim, istatistik ve tasarım alanlarına girmiştir.",
+    "ornek_cumle": "Sunumdaki satış grafiği son çeyrekteki artışı net biçimde ortaya koyuyordu.",
+    "akraba_kelimeler": [
+      "kroki",
+      "matematik",
+      "plan",
+      "fotoğraf"
+    ],
+    "zorluk": 2,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "hijyen",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "hygiène",
+    "anlam": "Sağlığa zarar verecek ortamlardan korunmak için yapılan temizlik kuralları.",
+    "aciklama": "Antik Yunan sağlık tanrıçası 'Hygieia'nın adından türetilen Fransızca 'hygiène' kelimesi, halk sağlığı çalışmalarıyla Türkçeye girmiştir.",
+    "ornek_cumle": "Gıda üretimi yapılan tesislerde hijyen kurallarına eksiksiz uyulmalıdır.",
+    "akraba_kelimeler": [
+      "bakteri",
+      "doktor",
+      "klinik",
+      "lavabo"
+    ],
+    "zorluk": 2,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "hormon",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1940,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "hormone",
+    "anlam": "İç salgı bezlerinin kana salgıladığı ve organları düzenleyen kimyasal madde.",
+    "aciklama": "Yunanca 'harekete geçirmek' anlamındaki 'hormān' fiilinden türetilen Fransızca 'hormone' terimi, tıp diliyle Türkçeye geçmiştir.",
+    "ornek_cumle": "Kan tahlilinde tiroit hormonlarının normal düzeyde olduğu görüldü.",
+    "akraba_kelimeler": [
+      "vitamin",
+      "bakteri",
+      "doktor",
+      "laboratuvar"
+    ],
+    "zorluk": 2,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "jeneratör",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1950,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "générateur",
+    "anlam": "Mekanik enerjiyi elektrik enerjisine çeviren üreteç.",
+    "aciklama": "Fransızca 'générer' (üretmek, doğurmak) fiilinden türeyen 'générateur' sözcüğünden teknik terim olarak Türkçeye geçmiştir.",
+    "ornek_cumle": "Hastanedeki kesinti sırasında yedek jeneratör saniyeler içinde devreye girdi.",
+    "akraba_kelimeler": [
+      "elektrik",
+      "enerji",
+      "motor",
+      "batarya"
+    ],
+    "zorluk": 2,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kablo",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1880,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "câble",
+    "anlam": "Elektrik akımı veya sinyal ileten, dışı yalıtılmış tel demeti.",
+    "aciklama": "Fransızca 'kalın halat' anlamındaki 'câble' sözcüğünden telgraf hatlarının döşenmesi sırasında teknik dilimize girmiştir.",
+    "ornek_cumle": "Masanın arkasındaki karmaşık kabloları tek tek düzenleyip topladık.",
+    "akraba_kelimeler": [
+      "elektrik",
+      "telgraf",
+      "telefon",
+      "sinyal"
+    ],
+    "zorluk": 1,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kalori",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "calorie",
+    "anlam": "Isı ve besinlerin vücuda sağladığı enerjiyi ölçen birim.",
+    "aciklama": "Latince 'calor' (sıcaklık, ısı) kökünden türetilen Fransızca 'calorie' terimi, fizik ve beslenme bilimi yoluyla Türkçeye geçmiştir.",
+    "ornek_cumle": "Diyetisyen, günlük alınan kalori miktarının dengeli dağılmasını önerdi.",
+    "akraba_kelimeler": [
+      "enerji",
+      "vitamin",
+      "fizik",
+      "rejim"
+    ],
+    "zorluk": 2,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kamera",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1950,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "caméra",
+    "anlam": "Fotoğraf veya hareketli görüntü kaydetmeye yarayan optik aygıt.",
+    "aciklama": "Latince 'camera obscura' (karanlık oda) teriminden kısalarak Fransızca 'caméra' yoluyla sinema ve televizyon dilimize geçmiştir.",
+    "ornek_cumle": "Belgesel ekibi gün doğarken dağın zirvesindeki kameraları hazırladı.",
+    "akraba_kelimeler": [
+      "fotoğraf",
+      "sinema",
+      "ekran",
+      "mikrofon"
+    ],
+    "zorluk": 1,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "klinik",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1910,
+    "giris_donemi": "20. yüzyıl (II. Meşrutiyet)",
+    "orijinal": "clinique",
+    "anlam": "Hastaların muayene ve tedavi edildiği küçük sağlık kuruluşu veya bölüm.",
+    "aciklama": "Yunanca 'klinē' (hasta yatağı) kökünden türeyen Fransızca 'clinique' sözcüğünden modern tıp kurumlarıyla dilimize girmiştir.",
+    "ornek_cumle": "Diş ağrısı artınca evin yakınındaki özel kliniğe gidip randevu aldı.",
+    "akraba_kelimeler": [
+      "doktor",
+      "terapi",
+      "hijyen",
+      "randevu"
+    ],
+    "zorluk": 2,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "laboratuvar",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1910,
+    "giris_donemi": "20. yüzyıl (II. Meşrutiyet)",
+    "orijinal": "laboratoire",
+    "anlam": "Bilimsel deneylerin, analizlerin ve araştırmaların yapıldığı donanımlı yer.",
+    "aciklama": "Latince 'laborare' (çalışmak) fiilinden türeyen Fransızca 'laboratoire' kelimesi, modern tıp ve fen fakülteleriyle dilimize yerleşmiştir.",
+    "ornek_cumle": "Kimya öğrencileri yeni bileşiği test etmek üzere laboratuvarda toplandı.",
+    "akraba_kelimeler": [
+      "mikroskop",
+      "bakteri",
+      "fizik",
+      "asistan"
+    ],
+    "zorluk": 2,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "matematik",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1925,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "mathématique",
+    "anlam": "Sayı, şekil, uzay ve nicelik ilişkilerini inceleyen temel bilim dalı.",
+    "aciklama": "Antik Yunanca 'mathēmatikē' (öğrenmeye dayalı bilim) sözcüğünden Fransızca 'mathématique' aracılığıyla Türkçeye geçmiştir.",
+    "ornek_cumle": "Günlük hayattaki pek çok mühendislik problemi sağlam bir matematik temeliyle çözülür.",
+    "akraba_kelimeler": [
+      "fizik",
+      "grafik",
+      "geometri",
+      "problem"
+    ],
+    "zorluk": 1,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "mikrofon",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1930,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "microphone",
+    "anlam": "Ses dalgalarını elektrik sinyallerine çeviren ses kayıt ve iletim aygıtı.",
+    "aciklama": "Yunanca 'mikros' (küçük) ve 'phōnē' (ses) köklerinden türetilen Fransızca 'microphone' kelimesinden radyo yayıncılığıyla dilimize girmiştir.",
+    "ornek_cumle": "Konuşmacı sahneye çıkınca ses kontrolü için mikrofona birkaç kez dokundu.",
+    "akraba_kelimeler": [
+      "radyo",
+      "kamera",
+      "stüdyo",
+      "sinyal"
+    ],
+    "zorluk": 1,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "mikroskop",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1900,
+    "giris_donemi": "20. yüzyıl (Geç Osmanlı)",
+    "orijinal": "microscope",
+    "anlam": "Çıplak gözle görülemeyecek kadar küçük cisimleri büyüterek incelemeye yarayan aygıt.",
+    "aciklama": "Yunanca 'mikros' (küçük) ve 'skopein' (bakmak) köklerinden oluşturulan Fransızca 'microscope' sözcüğünden bilim diline geçmiştir.",
+    "ornek_cumle": "Biyoloji dersinde soğan zarındaki hücreleri mikroskop altında inceledik.",
+    "akraba_kelimeler": [
+      "laboratuvar",
+      "bakteri",
+      "fizik",
+      "filtre"
+    ],
+    "zorluk": 2,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "molekül",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1925,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "molécule",
+    "anlam": "Bir bileşiğin kimyasal özelliklerini taşıyan en küçük atom grubu.",
+    "aciklama": "Latince 'moles' (kütle) kelimesinin küçültme biçimi olan Fransızca 'molécule' (küçük kütle) teriminden kimya diline geçmiştir.",
+    "ornek_cumle": "Su molekülü iki hidrojen ve bir oksijen atomunun birleşmesiyle oluşur.",
+    "akraba_kelimeler": [
+      "oksijen",
+      "laboratuvar",
+      "fizik",
+      "reaksiyon"
+    ],
+    "zorluk": 2,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "montaj",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1940,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "montage",
+    "anlam": "Parçaları birleştirip kurma işi; film veya ses kayıtlarını bir araya getirme.",
+    "aciklama": "Fransızca 'monter' (yukarı çıkarmak, kurmak) fiilinden türeyen 'montage' sözcüğünden sanayi ve sinema diline geçmiştir.",
+    "ornek_cumle": "Yeni aldığımız mobilyaların montajını gelen ustalar bir saatte bitirdi.",
+    "akraba_kelimeler": [
+      "sinema",
+      "fabrika",
+      "motor",
+      "teknik"
+    ],
+    "zorluk": 2,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "motor",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1910,
+    "giris_donemi": "20. yüzyıl (II. Meşrutiyet)",
+    "orijinal": "moteur",
+    "anlam": "Herhangi bir enerjiyi mekanik harekete dönüştüren makine.",
+    "aciklama": "Latince 'movere' (hareket ettirmek) kökünden türeyen Fransızca 'moteur' sözcüğünden teknik ve ulaşım diline girmiştir.",
+    "ornek_cumle": "Teknenin motoru bakımdan çıktıktan sonra çok daha sessiz çalışmaya başladı.",
+    "akraba_kelimeler": [
+      "kamyon",
+      "otobüs",
+      "jeneratör",
+      "montaj"
+    ],
+    "zorluk": 1,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "oksijen",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1880,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "oxygène",
+    "anlam": "Canlıların solunumu ve yanma olayları için zorunlu olan renksiz gaz elementi.",
+    "aciklama": "Fransız kimyager Lavoisier'nin Yunanca 'asit üreten' anlamında türettiği 'oxygène' teriminden Türkçeye geçmiştir.",
+    "ornek_cumle": "Ormanlık alanların korunması atmosferdeki oksijen dengesi açısından hayati önem taşır.",
+    "akraba_kelimeler": [
+      "molekül",
+      "laboratuvar",
+      "reaksiyon",
+      "enerji"
+    ],
+    "zorluk": 2,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "psikoloji",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1920,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "psychologie",
+    "anlam": "İnsan davranışlarını ve zihinsel süreçlerini inceleyen bilim dalı, ruh bilimi.",
+    "aciklama": "Yunanca 'psykhē' (ruh, zihin) ve 'logos' (bilim) köklerinden oluşan Fransızca 'psychologie' teriminden Türkçeye geçmiştir.",
+    "ornek_cumle": "Çocuk psikolojisi üzerine düzenlenen seminerde ailelere önemli bilgiler aktarıldı.",
+    "akraba_kelimeler": [
+      "depresyon",
+      "terapi",
+      "moral",
+      "sosyoloji"
+    ],
+    "zorluk": 2,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "radyo",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1927,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "radio",
+    "anlam": "Elektromanyetik dalgalarla ses yayını yapan sistem ve alıcı aygıt.",
+    "aciklama": "Latince 'radius' (ışın) kökünden gelen Fransızca 'radiodiffusion' teriminin kısaltması olan 'radio'dan 1927'de ilk Türkiye yayınlarıyla dilimize girmiştir.",
+    "ornek_cumle": "Uzun araba yolculuklarında radyodan klasik müzik kanallarını dinleriz.",
+    "akraba_kelimeler": [
+      "televizyon",
+      "mikrofon",
+      "stüdyo",
+      "sinyal"
+    ],
+    "zorluk": 1,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "avantaj",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1930,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "avantage",
+    "anlam": "Üstünlük veya yarar sağlayan durum, elverişli koşul.",
+    "aciklama": "Fransızca 'avant' (ön, ileri) kökünden türeyen 'avantage' kelimesinden alınmıştır; ticaret ve günlük konuşma dilinde sıkça kullanılır.",
+    "ornek_cumle": "Yabancı dil bilmek iş başvurularında adaylara büyük bir avantaj sağlıyor.",
+    "akraba_kelimeler": [
+      "dezavantaj",
+      "avantajlı",
+      "strateji",
+      "şans"
+    ],
+    "zorluk": 1,
+    "kategori": "Ticaret & Ekonomi",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "bütçe",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1860,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "budget",
+    "anlam": "Belirli bir dönemdeki gelir ve giderleri gösteren mali plan.",
+    "aciklama": "Eski Fransızca 'bougette' (küçük deri çanta) sözcüğünün İngilizcede mali terim olduktan sonra Fransızca 'budget' üzerinden Osmanlı maliyesine geçmesiyle yerleşmiştir.",
+    "ornek_cumle": "Yıl sonu gelmeden gelecek yılın aile bütçesini yeniden gözden geçirdik.",
+    "akraba_kelimeler": [
+      "finans",
+      "ekonomi",
+      "kredi",
+      "kriz"
+    ],
+    "zorluk": 2,
+    "kategori": "Ticaret & Ekonomi",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "demokrasi",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1908,
+    "giris_donemi": "20. yüzyıl (II. Meşrutiyet)",
+    "orijinal": "démocratie",
+    "anlam": "Egemenliğin doğrudan veya seçilmiş temsilciler yoluyla halkta olduğu yönetim biçimi.",
+    "aciklama": "Yunanca 'demos' (halk) ve 'kratos' (güç, yönetim) köklerinden oluşan terim, II. Meşrutiyet dönemi aydınlarının yazılarıyla Fransızca 'démocratie' üzerinden Türkçeye girmiştir.",
+    "ornek_cumle": "Seçimler, demokrasinin işleyişindeki en temel araçlardan biridir.",
+    "akraba_kelimeler": [
+      "parlamento",
+      "konsey",
+      "otorite",
+      "rejim"
+    ],
+    "zorluk": 2,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "diploma",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1860,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "diplôme",
+    "anlam": "Bir eğitim kurumunu başarıyla bitirenlere verilen resmi belge.",
+    "aciklama": "Yunanca 'ikiye katlanmış belge' anlamındaki 'diplōma'dan Fransızca 'diplôme' yoluyla Tanzimat okullarıyla birlikte Türkçeye geçmiştir.",
+    "ornek_cumle": "Dört yıllık fakülte eğitiminin sonunda diplomasını törenle aldı.",
+    "akraba_kelimeler": [
+      "üniversite",
+      "lise",
+      "profesör",
+      "enstitü"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "direktör",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1880,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "directeur",
+    "anlam": "Bir kurum, kuruluş veya projeyi yöneten en yetkili yönetici, müdür.",
+    "aciklama": "Fransızca 'diriger' (yönlendirmek, yönetmek) fiilinden türeyen 'directeur' sözcüğünden gelir.",
+    "ornek_cumle": "Şirketin yeni pazarlama direktörü gelecek ay göreve başlayacak.",
+    "akraba_kelimeler": [
+      "büro",
+      "kadro",
+      "komite",
+      "patron"
+    ],
+    "zorluk": 2,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "disiplin",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1908,
+    "giris_donemi": "20. yüzyıl (II. Meşrutiyet)",
+    "orijinal": "discipline",
+    "anlam": "Kurallara sıkı sıkıya uyma düzeni; bir bilim dalı.",
+    "aciklama": "Latince 'öğretim, düzen' anlamındaki 'disciplina'dan Fransızca 'discipline' biçimiyle eğitim, ordu ve bilim diline girmiştir.",
+    "ornek_cumle": "Başarılı sporcuların arkasında yıllarca süren sıkı bir çalışma disiplini vardır.",
+    "akraba_kelimeler": [
+      "branş",
+      "kontrol",
+      "sistem",
+      "etik"
+    ],
+    "zorluk": 2,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "dosya",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1925,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "dossier",
+    "anlam": "Aynı konuya ait belgelerin bir arada saklandığı kap veya dijital veri bütünü.",
+    "aciklama": "Fransızca 'dos' (sırt) kökünden 'sırtında etiketi olan belge demeti' anlamında türeyen 'dossier' kelimesinden alınmıştır.",
+    "ornek_cumle": "Başvuru için gereken tüm belgeleri mavi dosyanın içine yerleştirdik.",
+    "akraba_kelimeler": [
+      "büro",
+      "rapor",
+      "sekreter",
+      "liste"
+    ],
+    "zorluk": 1,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ekonomi",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1880,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "économie",
+    "anlam": "Üretim, tüketim ve bölüşüm ilişkilerini inceleyen bilim dalı, iktisat.",
+    "aciklama": "Yunanca 'oikos' (ev) ve 'nomos' (yasa, yönetim) kelimelerinden türeyen Fransızca 'économie' sözcüğünden Türkçeye geçmiştir.",
+    "ornek_cumle": "Yeni yatırım kararları ülke ekonomisinde olumlu bir hareketlilik yarattı.",
+    "akraba_kelimeler": [
+      "ekonomik",
+      "finans",
+      "bütçe",
+      "kriz"
+    ],
+    "zorluk": 1,
+    "kategori": "Ticaret & Ekonomi",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "enstitü",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1925,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "institut",
+    "anlam": "Belirli bir alanda bilimsel araştırma ve yükseköğretim yapan kurum.",
+    "aciklama": "Latince 'kurmak, düzenlemek' anlamındaki 'instituere'den gelen Fransızca 'institut' kelimesinden Cumhuriyet döneminde Türkçeye geçmiştir.",
+    "ornek_cumle": "Yüksek lisans tezini sosyal bilimler enstitüsü bünyesinde tamamladı.",
+    "akraba_kelimeler": [
+      "üniversite",
+      "asistan",
+      "profesör",
+      "seminer"
+    ],
+    "zorluk": 2,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "etüt",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1925,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "étude",
+    "anlam": "Ders dışı çalışma saati; bir konu üzerinde yapılan ön inceleme.",
+    "aciklama": "Fransızca 'étudier' (çalışmak, incelemek) fiilinden türeyen 'étude' sözcüğünden eğitim ve mühendislik terimi olarak alınmıştır.",
+    "ornek_cumle": "Öğrenciler okul çıkışı kütüphanedeki etüt saatinde ödevlerini tamamladı.",
+    "akraba_kelimeler": [
+      "lise",
+      "seminer",
+      "proje",
+      "kroki"
+    ],
+    "zorluk": 2,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "fabrika",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1850,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "fabrique",
+    "anlam": "Hammaddelerin makinelerle işlenerek ürüne dönüştürüldüğü büyük üretim tesisi.",
+    "aciklama": "Latince 'fabrica' (zanaat atölyesi) kökünden Fransızca 'fabrique' aracılığıyla Osmanlı sanayileşme hamleleri sırasında Türkçeye girmiştir.",
+    "ornek_cumle": "Şehrin dışındaki tekstil fabrikası yüzlerce kişiye istihdam sağlıyor.",
+    "akraba_kelimeler": [
+      "fabrikasyon",
+      "motor",
+      "ekonomi",
+      "üretim"
+    ],
+    "zorluk": 1,
+    "kategori": "Ticaret & Ekonomi",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "finans",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1890,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "finance",
+    "anlam": "Para kaynaklarının yönetimi, mali işler ve sermaye piyasası.",
+    "aciklama": "Eski Fransızca 'finer' (ödemek, sonuca bağlamak) fiilinden türeyen 'finance' sözcüğünden alınmıştır.",
+    "ornek_cumle": "Şirketin finans departmanı yıllık gelir tablolarını yönetim kuruluna sundu.",
+    "akraba_kelimeler": [
+      "ekonomi",
+      "bütçe",
+      "kredi",
+      "kriz"
+    ],
+    "zorluk": 2,
+    "kategori": "Ticaret & Ekonomi",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "garanti",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1890,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "garantie",
+    "anlam": "Bir ürün veya taahhüt için verilen güvence belgesi ve sorumluluğu.",
+    "aciklama": "Fransızca 'garantir' (güvence vermek) fiilinden türeyen 'garantie' kelimesinden ticaret hukukuna ve günlük dile girmiştir.",
+    "ornek_cumle": "Yeni aldığımız beyaz eşyanın üç yıllık yetkili servis garantisi var.",
+    "akraba_kelimeler": [
+      "servis",
+      "kredi",
+      "finans",
+      "kontrol"
+    ],
+    "zorluk": 1,
+    "kategori": "Ticaret & Ekonomi",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "gramer",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1900,
+    "giris_donemi": "20. yüzyıl (Geç Osmanlı)",
+    "orijinal": "grammaire",
+    "anlam": "Bir dilin ses, şekil ve cümle yapısını inceleyen kurallar bütünü, dil bilgisi.",
+    "aciklama": "Yunanca 'gramma' (harf, yazı) kökünden Fransızca 'grammaire' biçimiyle modern dil eğitimi döneminde Türkçeye geçmiştir.",
+    "ornek_cumle": "Yabancı dil öğrenirken sözcük bilgisinin yanında gramer kurallarına da çalışmak gerekir.",
+    "akraba_kelimeler": [
+      "lise",
+      "literatür",
+      "diyalog",
+      "etüt"
+    ],
+    "zorluk": 2,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ideal",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1908,
+    "giris_donemi": "20. yüzyıl (II. Meşrutiyet)",
+    "orijinal": "idéal",
+    "anlam": "Ulaşılmak istenen en mükemmel amaç, ülkü; tam uygun.",
+    "aciklama": "Yunanca 'idea' (düşünce, biçim) kökünden türeyen Fransızca 'idéal' sözcüğünden II. Meşrutiyet sonrası fikir tartışmalarıyla Türkçeye geçmiştir.",
+    "ornek_cumle": "İlkbahar ayları doğa yürüyüşü yapmak için ideal bir mevsimdir.",
+    "akraba_kelimeler": [
+      "idealist",
+      "realist",
+      "moral",
+      "prensip"
+    ],
+    "zorluk": 2,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "jandarma",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1879,
+    "giris_donemi": "19. yüzyıl (Osmanlı Dönemi)",
+    "orijinal": "gendarme",
+    "anlam": "Kırsal kesimde ve şehir dışında güvenliği sağlayan askeri kolluk kuvveti.",
+    "aciklama": "Fransızca 'gens d'armes' (silahlı adamlar) ifadesinin birleşmesinden doğan 'gendarme' kelimesinden Osmanlı'da kolluk teşkilatının kurulmasıyla alınmıştır.",
+    "ornek_cumle": "Köy yolundaki trafik kontrolü jandarma ekipleri tarafından yapıldı.",
+    "akraba_kelimeler": [
+      "polis",
+      "garnizon",
+      "kontrol",
+      "üniforma"
+    ],
+    "zorluk": 2,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kadro",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1925,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "cadre",
+    "anlam": "Bir kurum veya takımda görev yapan personel listesi ve düzeni.",
+    "aciklama": "Fransızca 'çerçeve' anlamındaki 'cadre' kelimesi, önce askeri birlik şeması, ardından memuriyet ve spor takımı anlamıyla Türkçeye yerleşmiştir.",
+    "ornek_cumle": "Teknik direktör, kupa maçı için sahaya genç ağırlıklı bir kadro çıkardı.",
+    "akraba_kelimeler": [
+      "personel",
+      "komite",
+      "direktör",
+      "ekip"
+    ],
+    "zorluk": 2,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kampanya",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1930,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "campagne",
+    "anlam": "Belirli bir amaçla yürütülen planlı tanıtım, indirim veya yardım girişimi.",
+    "aciklama": "Fransızca 'kır, sefer' anlamındaki 'campagne' kelimesi, zamanla seçim ve reklam çalışmaları anlamıyla Türkçeye girmiştir.",
+    "ornek_cumle": "Kütüphaneye kitap bağışı toplamak için okul çapında bir kampanya başlattık.",
+    "akraba_kelimeler": [
+      "reklam",
+      "imaj",
+      "afiş",
+      "pankart"
+    ],
+    "zorluk": 1,
+    "kategori": "Ticaret & Ekonomi",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "katalog",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1890,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "catalogue",
+    "anlam": "Kitap, ürün veya eserlerin düzenli listesini içeren tanıtım kitapçığı.",
+    "aciklama": "Yunanca 'katalogos' (sayım, liste) sözcüğünden Fransızca 'catalogue' aracılığıyla kütüphanecilik ve ticarete girmiştir.",
+    "ornek_cumle": "Kütüphane kataloğunda aradığım tarihi sözlüğün yer numarasını hemen buldum.",
+    "akraba_kelimeler": [
+      "liste",
+      "broşür",
+      "koleksiyon",
+      "reklam"
+    ],
+    "zorluk": 2,
+    "kategori": "Ticaret & Ekonomi",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "komisyon",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1860,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "commission",
+    "anlam": "Belirli bir işi incelemek üzere kurulan heyet; aracılık ücreti.",
+    "aciklama": "Latince 'committere' (görevlendirmek) kökünden Fransızca 'commission' sözcüğüyle Osmanlı idari ve ticari diline girmiştir.",
+    "ornek_cumle": "Mecliste kurulan araştırma komisyonu raporunu önümüzdeki hafta açıklayacak.",
+    "akraba_kelimeler": [
+      "komite",
+      "konsey",
+      "jüri",
+      "rapor"
+    ],
+    "zorluk": 2,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "komite",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1908,
+    "giris_donemi": "20. yüzyıl (II. Meşrutiyet)",
+    "orijinal": "comité",
+    "anlam": "Belirli bir görevi yürütmek için seçilmiş alt kurul, encümen.",
+    "aciklama": "Fransızca 'comité' kelimesinden II. Meşrutiyet dönemi cemiyetleri ve örgütlenme diliyle Türkçeye geçmiştir.",
+    "ornek_cumle": "Kongre düzenleme komitesi uluslararası konukların programını netleştirdi.",
+    "akraba_kelimeler": [
+      "komisyon",
+      "konsey",
+      "sendika",
+      "grup"
+    ],
+    "zorluk": 2,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kredi",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1880,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "crédit",
+    "anlam": "Geri ödenmek üzere verilen ödünç para; güven ve saygınlık; ders puanı.",
+    "aciklama": "Latince 'credere' (inanmak, güvenmek) kökünden gelen Fransızca 'crédit' sözcüğünden bankacılık ve eğitim alanlarına geçmiştir.",
+    "ornek_cumle": "Küçük işletmeler için düşük faizli yeni bir kredi paketi açıklandı.",
+    "akraba_kelimeler": [
+      "finans",
+      "ekonomi",
+      "bütçe",
+      "garanti"
+    ],
+    "zorluk": 1,
+    "kategori": "Ticaret & Ekonomi",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kriz",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1929,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "crise",
+    "anlam": "Ekonomi, siyaset veya sağlıkta ortaya çıkan ani bunalım ve güçlük dönemi.",
+    "aciklama": "Yunanca 'krisis' (karar anı, dönüm noktası) sözcüğünden Fransızca 'crise' olarak alınmış, 1929 Büyük Buhranı yıllarında yaygınlaşmıştır.",
+    "ornek_cumle": "Küresel ekonomik kriz döneminde birçok sektör tasarruf tedbirlerine yöneldi.",
+    "akraba_kelimeler": [
+      "ekonomi",
+      "finans",
+      "bütçe",
+      "stres"
+    ],
+    "zorluk": 1,
+    "kategori": "Ticaret & Ekonomi",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "lise",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1868,
+    "giris_donemi": "19. yüzyıl (Tanzimat Dönemi)",
+    "orijinal": "lycée",
+    "anlam": "Ortaokuldan sonra yükseköğretime hazırlayan dört yıllık ortaöğretim kurumu.",
+    "aciklama": "Antik Atina'da Aristoteles'in ders verdiği 'Lykeion' okulundan Fransızca 'lycée' biçimine geçmiş, 1868'de Galatasaray Sultanisi ile Osmanlı eğitimine girmiştir.",
+    "ornek_cumle": "Kardeşim bu yıl girdiği sınavla Anadolu lisesine yerleşmeye hak kazandı.",
+    "akraba_kelimeler": [
+      "üniversite",
+      "diploma",
+      "etüt",
+      "müfredat"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "parlamento",
+    "koken_dil": "Fransızca",
+    "giris_yili": 1908,
+    "giris_donemi": "20. yüzyıl (II. Meşrutiyet)",
+    "orijinal": "parlement",
+    "anlam": "Seçilmiş temsilcilerden oluşan yasama meclisi.",
+    "aciklama": "Fransızca 'parler' (konuşmak) fiilinden türeyen 'parlement' kelimesi, İtalyanca etkisiyle sonuna '-o' alarak meşrutiyet döneminde dilimize yerleşmiştir.",
+    "ornek_cumle": "Yeni yasa tasarısı parlamentodaki genel kurul görüşmelerinin ardından kabul edildi.",
+    "akraba_kelimeler": [
+      "demokrasi",
+      "konsey",
+      "komisyon",
+      "rejim"
+    ],
+    "zorluk": 2,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  }
+]

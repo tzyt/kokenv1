@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f6f1e7" />
+  <meta name="description" content="1.000 kelimelik Türkçe etimoloji, giriş yılı ve köken dili bilgi yarışması." />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Köken" />
+  <title>Köken — Kelime Kökeni Yarışması</title>
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" href="/static/icons/icon-192.png" type="image/png" />
+  <link rel="apple-touch-icon" href="/static/icons/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Lora:ital,wght@0,600;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/css/app.css?v=7" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-seal" aria-hidden="true">K</span>
+        <div>
+          <div class="brand-title">Köken</div>
+          <div class="brand-sub">Kelime Kökeni Yarışması</div>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button type="button" id="musicBtn" class="music-btn" onclick="toggleMusic()" title="1600'ler Türk Musikisi Aç/Kapat" aria-label="Arka Plan Müziği">♪</button>
+        <span id="connBadge" class="conn-badge online" title="Bağlantı durumu">Çevrimiçi</span>
+        <button type="button" id="playerPill" class="player-pill guest" onclick="openNameModal()">✎ Adını Yaz</button>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <!-- TAB: OYNA (HOME) -->
+      <section id="viewHome" class="view active">
+        <div id="installBanner" class="install-banner hidden">
+          <div class="install-text">
+            <strong>Telefonuna Kur</strong>
+            <span>Ana ekrana ekleyip internetsiz oyna.</span>
+          </div>
+          <div class="install-btns">
+            <button type="button" id="installActionBtn" class="btn-primary btn-sm">Kur</button>
+            <button type="button" class="btn-ghost btn-sm" onclick="dismissInstallBanner()">✕</button>
+          </div>
+        </div>
+
+        <article id="resumeCard" class="resume-card hidden">
+          <div class="resume-info">
+            <span id="resumeBadge" class="mode-badge">YARIM KALAN OYUN</span>
+            <strong id="resumeTitle">Kaldığın Yerden Devam Et</strong>
+            <span id="resumeMeta">Soru 1 / 10 · 0 puan</span>
+          </div>
+          <div class="resume-actions">
+            <button type="button" class="btn-primary btn-sm" onclick="resumeSavedQuiz()">Devam Et →</button>
+            <button type="button" class="btn-ghost btn-sm" onclick="discardSavedQuiz()">Sıfırla</button>
+          </div>
+        </article>
+
+        <article class="hero-card">
+          <div class="hero-eyebrow">
+            <span>GÜNÜN YARIŞMASI</span>
+            <span id="dailyDateBadge" class="mono-tag">—</span>
+          </div>
+          <h1 class="hero-title">Her gün herkese aynı 10 kelime</h1>
+          <p class="hero-desc" id="dailyStatusText">Köken dilleri, giriş dönemleri ve etimoloji hikâyeleriyle günlük serini başlat.</p>
+          <div class="hero-actions">
+            <button type="button" id="dailyStartBtn" class="btn-primary" onclick="startDailyQuiz()">Günlük Yarışmayı Başlat</button>
+            <button type="button" id="dailyShareBtn" class="btn-secondary hidden" onclick="shareDailyResult()">Sonucu Paylaş</button>
+          </div>
+        </article>
+
+        <div class="section-head">
+          <h2>Serbest Oyun Modları</h2>
+          <div class="chip-row" id="diffChips">
+            <button type="button" class="chip active" data-diff="">Tümü</button>
+            <button type="button" class="chip" data-diff="1">Kolay</button>
+            <button type="button" class="chip" data-diff="2">Orta</button>
+            <button type="button" class="chip" data-diff="3">Zor</button>
+          </div>
+        </div>
+
+        <div class="mode-grid">
+          <button type="button" class="mode-card" onclick="startFreeQuiz('origin')">
+            <span class="mode-badge">KÖKEN DİLİ</span>
+            <strong>Hangi Dilden Geldi?</strong>
+            <span>4 dil arasından kelimenin Türkçeye geçtiği kaynağı bul.</span>
+          </button>
+          <button type="button" class="mode-card" onclick="startFreeQuiz('year')">
+            <span class="mode-badge">GİRİŞ DÖNEMİ</span>
+            <strong>Ne Zaman Girdi?</strong>
+            <span>Kelimenin Türkçede ilk kez belgelendiği yüzyılı tahmin et.</span>
+          </button>
+          <button type="button" class="mode-card" onclick="startFreeQuiz('odd_one_out')">
+            <span class="mode-badge">FARKLI OLAN</span>
+            <strong>Farklı Olanı Bul</strong>
+            <span>3 kelime aynı dilden, 1 kelime farklı dilden — aykırıyı yakala.</span>
+          </button>
+          <button type="button" class="mode-card" onclick="startFreeQuiz('older')">
+            <span class="mode-badge">ZAMAN ÇİZGİSİ</span>
+            <strong>Hangisi Daha Eski?</strong>
+            <span>4 kelime arasından Türkçeye en erken dönemde gireni seç.</span>
+          </button>
+          <button type="button" class="mode-card mode-wide" onclick="startFreeQuiz('mixed')">
+            <span class="mode-badge">KARIŞIK MARATON</span>
+            <strong>4 Mod Bir Arada (10 Soru)</strong>
+            <span>Köken, dönem, farklı olan ve tarih sıralaması karışık gelir.</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- ACTIVE QUIZ SCREEN -->
+      <section id="viewQuiz" class="view">
+        <div class="quiz-topbar">
+          <button type="button" class="btn-ghost btn-sm" onclick="abortQuiz()">← Çık</button>
+          <div class="quiz-progress-wrap">
+            <div class="quiz-progress-meta">
+              <span id="quizModeLabel">KÖKEN DİLİ</span>
+              <span id="quizStepLabel">1 / 10</span>
+            </div>
+            <div class="progress-track"><div id="progressFill" class="progress-fill"></div></div>
+          </div>
+          <div class="quiz-score-box">
+            <span id="quizScoreLabel">0</span>
+            <small id="quizStreakLabel"></small>
+          </div>
+        </div>
+
+        <article class="quiz-card">
+          <div class="question-hero">
+            <div class="quiz-meta-row">
+              <span id="qCatTag" class="arch-tag">Kategori</span>
+              <span id="qDiffTag" class="arch-tag">Seviye</span>
+            </div>
+            <p id="qPrompt" class="q-prompt"></p>
+            <h2 id="qWord" class="q-word"></h2>
+            <p id="qMeaning" class="q-meaning"></p>
+          </div>
+
+          <div id="qOptions" class="options-grid"></div>
+
+          <div id="etymologyCard" class="etymology-card hidden">
+            <div class="etym-header">
+              <span id="etymVerdict" class="verdict-pill"></span>
+              <span id="etymSummary" class="etym-inline-facts"></span>
+            </div>
+            <p id="etymDesc" class="etym-desc"></p>
+            <div id="etymRelatives" class="relatives-wrap"></div>
+            <div id="etymComparison" class="comparison-wrap hidden"></div>
+            <button type="button" id="nextQuestionBtn" class="btn-primary btn-block" onclick="nextQuestion()">Sonraki Soru →</button>
+          </div>
+        </article>
+      </section>
+
+      <!-- ROUND SUMMARY SCREEN -->
+      <section id="viewSummary" class="view">
+        <article class="summary-card">
+          <span class="arch-tag" id="sumModeBadge">TAMAMLANDI</span>
+          <h2 class="sum-title" id="sumHeadline">Tebrikler!</h2>
+          <div class="sum-stats">
+            <div><small>PUAN</small><strong id="sumScore">0</strong></div>
+            <div><small>DOĞRU</small><strong id="sumCorrect">0/10</strong></div>
+            <div><small>SERİ</small><strong id="sumStreak">0</strong></div>
+          </div>
+          <div id="sumEmojiGrid" class="emoji-grid"></div>
+          <p id="sumSaveNotice" class="sum-save-note"></p>
+          <div id="summaryNamePrompt" class="claim-name-box hidden">
+            <p>Bu skor <strong>Misafir</strong> olarak kaydedildi. Adını yaz, sıralamada kendi adınla görün!</p>
+            <div class="inline-form" style="margin-bottom:0;">
+              <input id="sumNameInput" type="text" maxlength="32" placeholder="Adın veya takma adın..." />
+              <button type="button" class="btn-primary btn-sm" onclick="claimSummaryName()">Kaydet</button>
+            </div>
+          </div>
+          <div class="sum-actions">
+            <button type="button" class="btn-primary" onclick="shareSummary()">Sonucu Paylaş</button>
+            <button type="button" class="btn-secondary" id="sumReplayBtn" onclick="replayQuiz()">Tekrar Oyna</button>
+            <button type="button" class="btn-ghost" onclick="switchTab('home')">Ana Sayfa</button>
+          </div>
+        </article>
+      </section>
+
+      <!-- TAB: SIRALAMA -->
+      <section id="viewLeader" class="view">
+        <div class="card">
+          <div class="section-head">
+            <h2>Liderlik Tablosu</h2>
+            <button type="button" class="btn-ghost btn-sm" onclick="loadLeaderboard()">Yenile</button>
+          </div>
+          <div class="chip-row" id="lbModeChips">
+            <button type="button" class="chip active" data-lbmode="daily">Günlük</button>
+            <button type="button" class="chip" data-lbmode="mixed">Karışık</button>
+            <button type="button" class="chip" data-lbmode="all">Tümü</button>
+          </div>
+          <div class="chip-row" id="lbPeriodChips" style="margin-top:8px;">
+            <button type="button" class="chip active" data-lbperiod="daily">Bugün</button>
+            <button type="button" class="chip" data-lbperiod="weekly">Bu Hafta</button>
+            <button type="button" class="chip" data-lbperiod="all">Tüm Zamanlar</button>
+          </div>
+          <div id="leaderList" class="leader-list"></div>
+        </div>
+      </section>
+
+      <!-- TAB: PROFİL -->
+      <section id="viewProfile" class="view">
+        <div class="card">
+          <h2>Oyuncu Profili</h2>
+          <label class="field-label" for="nicknameInput">Oyuncu Adı (Liderlik tablosu için)</label>
+          <div class="inline-form">
+            <input id="nicknameInput" type="text" maxlength="32" placeholder="Adını yaz..." />
+            <button type="button" class="btn-primary btn-sm" onclick="saveNickname()">Kaydet</button>
+          </div>
+          <div class="stats-grid" id="profileStatsGrid">
+            <div class="stat-box"><small>OYUN</small><strong id="stGames">0</strong></div>
+            <div class="stat-box"><small>EN İYİ SKOR</small><strong id="stBest">0</strong></div>
+            <div class="stat-box"><small>DOĞRULUK</small><strong id="stAcc">%0</strong></div>
+            <div class="stat-box"><small>GÜNCEL SERİ</small><strong id="stCurStreak">0</strong></div>
+            <div class="stat-box"><small>EN İYİ SERİ</small><strong id="stBestStreak">0</strong></div>
+            <div class="stat-box"><small>BEKLEYEN SKOR</small><strong id="stPending">0</strong></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Uygulamayı Cihaza Kur</h2>
+          <p class="muted-p">Köken'i telefonunun veya bilgisayarının ana ekranına ekleyerek tam ekran uygulama gibi oynayabilirsin.</p>
+          <div class="stack-btns">
+            <button type="button" id="profileInstallBtn" class="btn-primary hidden" onclick="triggerInstallPrompt()">Uygulamayı Cihaza Kur</button>
+          </div>
+          <div id="iosInstallHint" class="ios-hint hidden">
+            <strong>iPhone / iPad (Safari) Kurulumu:</strong> Alt menüdeki <em>Paylaş</em> simgesine dokunun ve <strong>“Ana Ekrana Ekle”</strong> seçeneğini seçin.
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Tercihler</h2>
+          <div class="toggle-row">
+            <span>Arka Plan Müziği (1600'ler Musikisi)</span>
+            <input id="musicToggle" type="checkbox" onchange="savePrefs()" />
+          </div>
+          <div class="range-row">
+            <span>Müzik Seviyesi</span>
+            <input id="musicVol" type="range" min="5" max="50" value="22" oninput="onMusicVolumeChange()" />
+          </div>
+          <div class="toggle-row">
+            <span>Ses Efektleri (Doğru / Yanlış)</span>
+            <input id="soundToggle" type="checkbox" onchange="savePrefs()" />
+          </div>
+          <div class="toggle-row">
+            <span>Titreşim Geri Bildirimi</span>
+            <input id="vibrateToggle" type="checkbox" onchange="savePrefs()" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- BOTTOM TAB BAR -->
+    <nav class="bottom-nav" aria-label="Ana Menü">
+      <button type="button" class="nav-btn active" data-tab="home" onclick="switchTab('home')">
+        <span class="nav-ico">◈</span><span>Oyna</span>
+      </button>
+      <button type="button" class="nav-btn" data-tab="leader" onclick="switchTab('leader')">
+        <span class="nav-ico">★</span><span>Sıralama</span>
+      </button>
+      <button type="button" class="nav-btn" data-tab="profile" onclick="switchTab('profile')">
+        <span class="nav-ico">●</span><span>Profil</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- WELCOME / PLAYER NAME MODAL -->
+  <div id="nameModal" class="modal hidden" onclick="if(event.target===this) skipNameModal()">
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <h3>Köken'e Hoş Geldin</h3>
+        <button type="button" class="btn-ghost btn-sm" onclick="skipNameModal()">✕</button>
+      </div>
+      <p class="muted-p">Sıralamada yerini almak ve arkadaşlarınla yarışmak için kendine bir ad seç.</p>
+      <input id="modalNameInput" type="text" maxlength="32" placeholder="Adın veya takma adın..." style="width:100%; margin-bottom:10px;" />
+      <div class="chip-row name-suggestions" id="nameSuggestions">
+        <button type="button" class="chip" onclick="pickNameSuggestion('Kâşif')">Kâşif</button>
+        <button type="button" class="chip" onclick="pickNameSuggestion('Lügatçı')">Lügatçı</button>
+        <button type="button" class="chip" onclick="pickNameSuggestion('Seyyah')">Seyyah</button>
+        <button type="button" class="chip" onclick="pickNameSuggestion('Bilge')">Bilge</button>
+        <button type="button" class="chip" onclick="pickNameSuggestion('Müverrih')">Müverrih</button>
+      </div>
+      <div class="stack-btns" style="margin-top:14px;">
+        <button type="button" class="btn-primary" onclick="submitModalName()">Adımı Kaydet ve Başla</button>
+        <button type="button" class="btn-ghost" onclick="skipNameModal()">Şimdilik Misafir Devam Et</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="/static/js/offline.js?v=7"></script>
+  <script src="/static/js/audio.js?v=7"></script>
+  <script src="/static/js/app.js?v=7"></script>
+</body>
+</html>

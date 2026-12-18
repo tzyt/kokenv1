@@ -1,0 +1,37 @@
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-koken}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-koken_secret}
+      POSTGRES_DB: ${POSTGRES_DB:-koken}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-koken} -d ${POSTGRES_DB:-koken}"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+
+  koken-api:
+    build: .
+    image: koken-api:latest
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-koken}:${POSTGRES_PASSWORD:-koken_secret}@db:5432/${POSTGRES_DB:-koken}
+      SEED_FILE: /app/data/words.json
+      ADMIN_API_KEY: ${ADMIN_API_KEY:-}
+    volumes:
+      - ./app:/app/app:ro
+      - ./static:/app/static:ro
+      - ./data/words.json:/app/data/words.json:ro
+    command: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--reload", "--reload-dir", "/app/app"]
+    ports:
+      - "8000:8000"
+
+volumes:
+  postgres_data:

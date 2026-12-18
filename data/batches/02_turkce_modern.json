@@ -1,0 +1,1881 @@
+[
+  {
+    "kelime": "uçak",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "uç- + -ak",
+    "anlam": "Havada uçabilen kanatlı ve motorlu ulaşım aracı.",
+    "aciklama": "Dil Devrimi sırasında 'tayyare' yerine Türkçe 'uçmak' fiilinden '-ak' ekiyle türetilmiştir.",
+    "ornek_cumle": "Yolcu uçağı bulutların üzerine yükselince güneş ışığı kabini aydınlattı.",
+    "akraba_kelimeler": [
+      "uçmak",
+      "uçuş",
+      "uçurtma",
+      "uçucu"
+    ],
+    "zorluk": 1,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "bilgisayar",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1969,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "bilgi + say-ar",
+    "anlam": "Verileri işleyen, saklayan ve hesaplama yapan elektronik aygıt.",
+    "aciklama": "1969 yılında Aydın Köksal tarafından 'kompüter' yerine önerilen en başarılı Türkçe bilişim terimidir.",
+    "ornek_cumle": "Mühendisler karmaşık çizimleri güçlü bilgisayarlar yardımıyla kısa sürede tamamladı.",
+    "akraba_kelimeler": [
+      "bilgi",
+      "bilim",
+      "saymak",
+      "bilgisayarcı"
+    ],
+    "zorluk": 1,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yazılım",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1970,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "yaz-ıl-ım",
+    "anlam": "Bilgisayar donanımına belirli görevleri yaptıran programların bütünü.",
+    "aciklama": "Bilişim dilini Türkçeleştirme çalışmaları kapsamında 'software' karşılığı olarak 'yaz-' kökünden türetilmiştir.",
+    "ornek_cumle": "Ekip, kullanıcıların işini kolaylaştıran yeni bir muhasebe yazılımı geliştirdi.",
+    "akraba_kelimeler": [
+      "yazmak",
+      "yazılımcı",
+      "yazılı",
+      "yazıcı"
+    ],
+    "zorluk": 1,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "donanım",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1970,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "dona-n-ım",
+    "anlam": "Bir bilgisayar sistemini oluşturan fiziksel parçaların bütünü.",
+    "aciklama": "'Hardware' terimine karşılık olarak 'donanmak' fiilinden türetilerek teknoloji sözlüğüne yerleşmiştir.",
+    "ornek_cumle": "Yeni yazılımın sorunsuz çalışması için bilgisayarın donanımını güncellemek gerekiyor.",
+    "akraba_kelimeler": [
+      "donanmak",
+      "donatmak",
+      "donanımlı",
+      "donatı"
+    ],
+    "zorluk": 1,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "bilim",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "bil-im",
+    "anlam": "Evreni ve olayları deney ve gözlemle inceleyen düzenli bilgi bütünü.",
+    "aciklama": "Dil Devrimi'nde Arapça 'ilim' yerine öz Türkçe 'bil-' fiilinden '-im' ekiyle yaygınlaştırılmıştır.",
+    "ornek_cumle": "Genç araştırmacılar bilim dünyasına çığır açıcı çalışmalar kazandırıyor.",
+    "akraba_kelimeler": [
+      "bilimsel",
+      "bilimci",
+      "bilgi",
+      "bilmek"
+    ],
+    "zorluk": 1,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "bilgin",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "bil-gin",
+    "anlam": "Bir bilim dalında derin bilgi sahibi olan kimse, âlim.",
+    "aciklama": "Arapça 'âlim' yerine Türkçe 'bil-' kökünden '-gin' yapım ekiyle canlandırılmıştır.",
+    "ornek_cumle": "Ünlü gökbilgin ömrünü yıldızların hareketlerini incelemeye adamıştı.",
+    "akraba_kelimeler": [
+      "bilge",
+      "bilgelik",
+      "bilim",
+      "bilgi"
+    ],
+    "zorluk": 2,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "bilgi",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "bilig",
+    "anlam": "Öğrenme, araştırma veya gözlem yoluyla elde edilen gerçek, malumat.",
+    "aciklama": "Eski Türkçe 'bilig' sözcüğünün çağdaş Türkçedeki devamıdır; Dil Devrimi'yle terim değeri güçlenmiştir.",
+    "ornek_cumle": "Ansiklopediler tarih boyunca güvenilir bilgi kaynağı olarak görülmüştür.",
+    "akraba_kelimeler": [
+      "bilmek",
+      "bilgili",
+      "bilgisiz",
+      "bilimsel"
+    ],
+    "zorluk": 1,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "buluş",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "bul-uş",
+    "anlam": "Daha önce bilinmeyen bir şeyi veya yöntemi ilk kez ortaya koyma, icat.",
+    "aciklama": "Dil Devrimi yıllarında Arapça 'icat' ve 'keşif' karşılığında 'bul-' fiilinden türetilmiştir.",
+    "ornek_cumle": "Matbaanın icadı insanlık tarihinin en önemli buluşlarından biridir.",
+    "akraba_kelimeler": [
+      "bulmak",
+      "buluşçu",
+      "bulgu",
+      "bulmaca"
+    ],
+    "zorluk": 1,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "deney",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "dene-y",
+    "anlam": "Bilimsel bir gerçeği sınamak için yapılan kontrollü inceleme, tecrübe.",
+    "aciklama": "Arapça 'tecrübe' karşılığında 'dene-' fiilinden '-y' ekiyle Dil Devrimi döneminde türetilmiştir.",
+    "ornek_cumle": "Öğrenciler kimya laboratuvarında suyun kaynama noktasını ölçen bir deney yaptı.",
+    "akraba_kelimeler": [
+      "denemek",
+      "deneyim",
+      "deneysel",
+      "denek"
+    ],
+    "zorluk": 1,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "gözlem",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "gözle-m",
+    "anlam": "Bir olay veya nesneyi niteliklerini anlamak amacıyla dikkatle izleme, müşahede.",
+    "aciklama": "Arapça 'müşahede' ve 'rasat' yerine Türkçe 'göz' kökünden 'gözle-m' olarak türetilmiştir.",
+    "ornek_cumle": "Teleskopla yapılan uzun gözlem sonucunda yeni bir kuyruklu yıldız saptandı.",
+    "akraba_kelimeler": [
+      "göz",
+      "gözlemek",
+      "gözlemci",
+      "gözlemevi"
+    ],
+    "zorluk": 1,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "uzay",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "uza-y",
+    "anlam": "Bütün gök cisimlerini içinde barındıran sınırsız boşluk, feza.",
+    "aciklama": "Dil Devrimi'nde Arapça 'feza' yerine Türkçe 'uza-' (uzamak) fiilinden '-y' ekiyle türetilmiştir.",
+    "ornek_cumle": "Uzay araçları Güneş sisteminin en uzak gezegenlerinden fotoğraflar gönderiyor.",
+    "akraba_kelimeler": [
+      "uzamak",
+      "uzaklık",
+      "uzaysal",
+      "uzaylı"
+    ],
+    "zorluk": 1,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "evren",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "evir-en",
+    "anlam": "Gök cisimlerinin ve uzayın tümünü kapsayan bütün, kâinat.",
+    "aciklama": "Eski Türkçe 'evir-' (döndürmek) kökünden gelen 'evren' (gök kubbe/ejderha) Dil Devrimi'yle 'kâinat' karşılığı olmuştur.",
+    "ornek_cumle": "Gökbilimciler evrenin milyarlarca yıl önce nasıl oluştuğunu araştırıyor.",
+    "akraba_kelimeler": [
+      "evrilmek",
+      "evrim",
+      "evrensel",
+      "çevirmek"
+    ],
+    "zorluk": 1,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "gökbilim",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "gök + bilim",
+    "anlam": "Gök cisimlerini ve uzay olaylarını inceleyen bilim dalı, astronomi.",
+    "aciklama": "Yunanca kökenli 'astronomi' yerine öz Türkçe 'gök' ve 'bilim' sözcüklerinin birleştirilmesiyle oluşturulmuştur.",
+    "ornek_cumle": "Gökbilim dersinde gezegenlerin Güneş etrafındaki yörüngelerini inceledik.",
+    "akraba_kelimeler": [
+      "gök",
+      "bilim",
+      "gökbilimci",
+      "gökyüzü"
+    ],
+    "zorluk": 2,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yüzey",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "yüz + -ey",
+    "anlam": "Bir cismin dışarıda kalan üst yanı, satıh.",
+    "aciklama": "Atatürk'ün geometri terimlerini Türkçeleştirme çalışmalarında Arapça 'satıh' yerine türetilmiştir.",
+    "ornek_cumle": "Güneş ışığı durgun gölün yüzeyini altın sarısına boyamıştı.",
+    "akraba_kelimeler": [
+      "yüz",
+      "yüzeysel",
+      "yeryüzü"
+    ],
+    "zorluk": 2,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "boyut",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "boy + -ut",
+    "anlam": "Bir cismin uzunluk, genişlik ve derinlik ölçümlerinden her biri, buut.",
+    "aciklama": "Geometri kılavuzunda Arapça 'buut' yerine Türkçe 'boy' adından '-ut' ekiyle türetilmiştir.",
+    "ornek_cumle": "Üç boyutlu yazıcılar mimari maketlerin üretimini oldukça hızlandırdı.",
+    "akraba_kelimeler": [
+      "boy",
+      "boyutlu",
+      "boyutsuz",
+      "boylam"
+    ],
+    "zorluk": 2,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "alan",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "alaŋ / alan",
+    "anlam": "Sınırları belli düz yer; bir yüzeyin ölçüsü, saha.",
+    "aciklama": "Eski Türkçe 'alaŋ' (açık ve düz arazi) sözcüğünden gelir; Dil Devrimi'yle Arapça 'saha'nın yerini almıştır.",
+    "ornek_cumle": "Genç mühendis yapay zekâ alanında önemli projelere imza attı.",
+    "akraba_kelimeler": [
+      "alanlık",
+      "alanlı",
+      "alanölçer"
+    ],
+    "zorluk": 1,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "araç",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "ara + -ç",
+    "anlam": "Bir işi yapmakta kullanılan nesne, vasıta; taşıt.",
+    "aciklama": "Dil Devrimi döneminde Arapça 'vasıta' ve 'alet' yerine Türkçe 'ara' sözcüğünden türetilmiştir.",
+    "ornek_cumle": "Toplu taşıma araçlarını kullanmak şehir içi trafiği önemli ölçüde rahatlatır.",
+    "akraba_kelimeler": [
+      "ara",
+      "aracı",
+      "aracılık",
+      "gereç"
+    ],
+    "zorluk": 1,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yöntem",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "yön + -tem",
+    "anlam": "Bir amaca ulaşmak için izlenen düzenli yol, metot.",
+    "aciklama": "Arapça 'usul' ve Fransızca 'metot' karşılığında Türkçe 'yön' kökünden türetilmiştir.",
+    "ornek_cumle": "Öğretmenimiz karmaşık problemleri çözmek için pratik bir yöntem gösterdi.",
+    "akraba_kelimeler": [
+      "yön",
+      "yöntemli",
+      "yöntemsiz",
+      "yönetim"
+    ],
+    "zorluk": 2,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "bellek",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "belle-k",
+    "anlam": "Bilgileri zihinde veya elektronik ortamda saklama gücü, hafıza.",
+    "aciklama": "Dil Devrimi'nde Arapça 'hafıza' yerine Türkçe 'bellemek' (öğrenip tutmak) fiilinden türetilmiştir.",
+    "ornek_cumle": "Telefonun belleği dolduğu için eski fotoğrafları bilgisayara aktardım.",
+    "akraba_kelimeler": [
+      "bellemek",
+      "belge",
+      "belleten",
+      "belleksiz"
+    ],
+    "zorluk": 1,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "buzul",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1940,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "buz + -ul",
+    "anlam": "Kutup ve yüksek dağlarda karların sıkışmasıyla oluşan büyük buz kütlesi.",
+    "aciklama": "Coğrafya terimlerini Türkçeleştirme çalışmaları sırasında 'buz' kökünden '-ul' ekiyle türetilmiştir.",
+    "ornek_cumle": "Küresel ısınma nedeniyle kutuplardaki dev buzullar hızla eriyor.",
+    "akraba_kelimeler": [
+      "buz",
+      "buzlu",
+      "buzluk",
+      "buzullanma"
+    ],
+    "zorluk": 2,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "gökkuşağı",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1940,
+    "giris_donemi": "20. yüzyıl (Cumhuriyet Dönemi)",
+    "orijinal": "gök + kuşak + -ı",
+    "anlam": "Yağmur sonrası güneş ışığının kırılmasıyla gökte oluşan yedi renkli yay.",
+    "aciklama": "Farsça kökenli 'alaimisema' yerine öz Türkçe 'gök' ve 'kuşak' sözcüklerinden oluşturulmuştur.",
+    "ornek_cumle": "Yağmur diner dinmez vadinin üzerinde parlak bir gökkuşağı belirdi.",
+    "akraba_kelimeler": [
+      "gök",
+      "kuşak",
+      "gökyüzü"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yeryüzü",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "yer + yüz-ü",
+    "anlam": "Dünya'nın üzerinde yaşadığımız dış katmanı, arz.",
+    "aciklama": "Eski Türkçe 'yer' ve 'yüz' kelimelerinin birleşimiyle Arapça 'arz' yerine yaygınlaştırılmıştır.",
+    "ornek_cumle": "Uydudan çekilen görüntüler yeryüzündeki orman alanlarının değişimini gösteriyor.",
+    "akraba_kelimeler": [
+      "yer",
+      "yüzey",
+      "yeraltı",
+      "yerleşim"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "okul",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "oku-l",
+    "anlam": "Her düzeyde eğitim ve öğretim verilen kurum, mektep.",
+    "aciklama": "Dil Devrimi'nde Arapça 'mektep' yerine Türkçe 'oku-' fiilinden '-l' ekiyle türetilmiştir.",
+    "ornek_cumle": "Eylül ayı gelince bütün çocuklar büyük bir heyecanla okula başladı.",
+    "akraba_kelimeler": [
+      "okumak",
+      "okur",
+      "okullu",
+      "okutman"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "öğretmen",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "öğret-men",
+    "anlam": "Öğrencilere bilgi ve beceri kazandıran eğitimci, muallim.",
+    "aciklama": "Dil Devrimi'nde Arapça 'muallim' yerine Türkçe 'öğret-' fiilinden '-men' ekiyle türetilmiştir.",
+    "ornek_cumle": "İlkokul öğretmenim bana kitap okuma sevgisini küçük yaşta aşılamıştı.",
+    "akraba_kelimeler": [
+      "öğretmek",
+      "öğrenci",
+      "öğretim",
+      "öğreti"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "öğrenci",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "öğren-ci",
+    "anlam": "Bir okul veya öğretim kurumunda eğitim gören kimse, talebe.",
+    "aciklama": "Arapça 'talebe' sözcüğünün yerine Türkçe 'öğren-' fiilinden türetilerek kullanılmaya başlanmıştır.",
+    "ornek_cumle": "Üniversite öğrencileri kütüphanede sınav haftasına hazırlanıyor.",
+    "akraba_kelimeler": [
+      "öğrenmek",
+      "öğretmen",
+      "öğrenim",
+      "öğreti"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "eğitim",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "eğit-im",
+    "anlam": "Bireylere bilgi, beceri ve davranış kazandırma süreci, terbiye.",
+    "aciklama": "Dil Devrimi'nde Arapça 'terbiye' ve 'maarif' karşılığında 'eğit-' (yönlendirmek) kökünden türetilmiştir.",
+    "ornek_cumle": "Nitelikli eğitim bir toplumun geleceğe güvenle bakmasını sağlar.",
+    "akraba_kelimeler": [
+      "eğitmek",
+      "eğitimci",
+      "eğitici",
+      "eğitimsiz"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "öğretim",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "öğret-im",
+    "anlam": "Bilgi ve yöntemlerin planlı biçimde öğretilmesi işi, tedrisat.",
+    "aciklama": "Arapça 'tedrisat' yerine Türkçe 'öğret-' fiilinden '-im' yapım ekiyle oluşturulmuştur.",
+    "ornek_cumle": "Yeni öğretim yılında laboratuvar derslerine daha fazla saat ayrıldı.",
+    "akraba_kelimeler": [
+      "öğretmek",
+      "öğretmen",
+      "öğrenci",
+      "öğreti"
+    ],
+    "zorluk": 2,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "sözlük",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "söz + -lük",
+    "anlam": "Bir dilin sözcüklerini anlam ve kökenleriyle açıklayan başvuru kitabı, lügat.",
+    "aciklama": "Arapça 'lügat' ve 'kamus' yerine Türkçe 'söz' adından '-lük' ekiyle yaygınlaştırılmıştır.",
+    "ornek_cumle": "Anlamını bilmediğin kelimeler için güvenilir bir sözlüğe bakmalısın.",
+    "akraba_kelimeler": [
+      "söz",
+      "sözcük",
+      "sözlü",
+      "sözlükçü"
+    ],
+    "zorluk": 1,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "gelenek",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "gel-en-ek",
+    "anlam": "Bir toplumda kuşaktan kuşağa aktarılan kültürel alışkanlıklar, anane.",
+    "aciklama": "Dil Devrimi döneminde Arapça 'anane' ve 'örf' yerine 'gel-' fiilinden türetilmiştir.",
+    "ornek_cumle": "Bayramlarda büyüklerin elini öpmek köklü bir Anadolu geleneğidir.",
+    "akraba_kelimeler": [
+      "gelmek",
+      "geleneksel",
+      "görenek",
+      "gelecek"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "başarı",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "baş-ar-ı",
+    "anlam": "Bir işte istenilen olumlu sonucu elde etme durumu, muvaffakiyet.",
+    "aciklama": "Arapça 'muvaffakiyet' yerine Türkçe 'başarmak' fiilinden '-ı' ekiyle türetilmiştir.",
+    "ornek_cumle": "Düzenli çalışma ve sabır, her alandaki başarının en sağlam temelidir.",
+    "akraba_kelimeler": [
+      "başarmak",
+      "başarılı",
+      "başarısız",
+      "baş"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "özgürlük",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "özgür + -lük",
+    "anlam": "Bireyin dış baskı olmadan kendi iradesiyle karar verebilme durumu, hürriyet.",
+    "aciklama": "Dil Devrimi'nde Arapça 'hürriyet' yerine 'öz' kökünden gelen 'özgür' sıfatıyla oluşturulmuştur.",
+    "ornek_cumle": "Düşünce özgürlüğü demokratik toplumların en temel yapı taşıdır.",
+    "akraba_kelimeler": [
+      "özgür",
+      "öz",
+      "özgürce",
+      "özgürleşmek"
+    ],
+    "zorluk": 1,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "bağımsızlık",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "bağımsız + -lık",
+    "anlam": "Bir devletin veya bireyin başka bir güce bağlı olmadan hareket edebilmesi, istiklal.",
+    "aciklama": "Arapça 'istiklal' yerine Türkçe 'bağ' kökünden 'bağ-ım-sız-lık' olarak türetilmiştir.",
+    "ornek_cumle": "Kurtuluş Savaşı, milletin bağımsızlık kararlılığının tarihsel göstergesidir.",
+    "akraba_kelimeler": [
+      "bağ",
+      "bağımsız",
+      "bağlı",
+      "bağımlı"
+    ],
+    "zorluk": 1,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "eşitlik",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "eşit + -lik",
+    "anlam": "Hak ve yasalar önünde bireylerin aynı konumda olması, müsavat.",
+    "aciklama": "Arapça 'müsavat' yerine Türkçe 'eş' kökünden türeyen 'eşit' sözcüğünden yapılmıştır.",
+    "ornek_cumle": "Yasalar önünde tüm yurttaşların eşitliği anayasal güvence altındadır.",
+    "akraba_kelimeler": [
+      "eş",
+      "eşit",
+      "eşitlemek",
+      "eşitsizlik"
+    ],
+    "zorluk": 1,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "uygarlık",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "uygar + -lık",
+    "anlam": "İnsanlığın bilim, sanat ve toplumsal düzende ulaştığı gelişmişlik düzeyi, medeniyet.",
+    "aciklama": "Dil Devrimi'nde Arapça 'medeniyet' yerine yerleşik kültürüyle bilinen 'Uygur' adından 'uygar' ve 'uygarlık' türetilmiştir.",
+    "ornek_cumle": "Anadolu toprakları tarih boyunca pek çok büyük uygarlığa ev sahipliği yapmıştır.",
+    "akraba_kelimeler": [
+      "uygar",
+      "uygarlaşmak",
+      "uymak"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "toplum",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "top-lu-m",
+    "anlam": "Aynı toprak parçasında ortak kurallarla bir arada yaşayan insan topluluğu, cemiyet.",
+    "aciklama": "Arapça 'cemiyet' ve 'içtima' yerine Türkçe 'top' (bir bütün) kökünden türetilmiştir.",
+    "ornek_cumle": "Dayanışma kültürü güçlü olan toplumlar krizleri daha çabuk aşar.",
+    "akraba_kelimeler": [
+      "toplu",
+      "topluluk",
+      "toplumsal",
+      "toplantı"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "topluluk",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "toplu + -luk",
+    "anlam": "Ortak amaç veya özelliklerle bir araya gelmiş insan kümesi, cemaat.",
+    "aciklama": "Türkçe 'toplu' sıfatından '-luk' ekiyle yapılmış olup Dil Devrimi sonrası yaygınlaşmıştır.",
+    "ornek_cumle": "Üniversitenin tiyatro topluluğu yıl sonunda yeni bir oyun sahneleyecek.",
+    "akraba_kelimeler": [
+      "toplu",
+      "toplum",
+      "toplanmak",
+      "toplamak"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ulus",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "uluş / ulus",
+    "anlam": "Aynı topraklarda yaşayan, ortak tarih ve kültürü paylaşan insan topluluğu, millet.",
+    "aciklama": "Eski Türkçe 'uluş' (ülke, yurt, halk) sözcüğü Dil Devrimi'nde Arapça 'millet'in karşılığı olarak canlandırılmıştır.",
+    "ornek_cumle": "Her yıl 23 Nisan'da ulusal egemenliğin coşkusu tüm yurtta kutlanır.",
+    "akraba_kelimeler": [
+      "ulusal",
+      "uluslararası",
+      "uluslaşmak"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ülke",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Orta Türkçe)",
+    "orijinal": "ül-ke",
+    "anlam": "Bir devletin egemenliği altındaki sınırları belirli toprak bütünü, memleket.",
+    "aciklama": "Türkçe 'ül-' (bölüşmek, pay etmek) kökünden türeyen 'ülke' zamanla 'memleket'in yerini almıştır.",
+    "ornek_cumle": "Farklı ülkelerden gelen araştırmacılar İstanbul'daki kongrede buluştu.",
+    "akraba_kelimeler": [
+      "ülkeci",
+      "ülkesel",
+      "üleşmek"
+    ],
+    "zorluk": 1,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yurt",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "yurt",
+    "anlam": "Üzerinde yaşanılan vatan toprağı; barınılan yer, öğrenci evi.",
+    "aciklama": "Orhun Yazıtları'ndan beri 'oturulan yer, vatan' anlamıyla yaşayan en köklü Türkçe adlardandır.",
+    "ornek_cumle": "Şehir dışından gelen öğrenciler üniversitenin yeni yurduna yerleşti.",
+    "akraba_kelimeler": [
+      "yurttaş",
+      "yurtsever",
+      "yurtsuz",
+      "yurtluk"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yurttaş",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "yurt + -taş",
+    "anlam": "Aynı yurdu paylaşan ve aynı devlete bağlı olan kimse, vatandaş.",
+    "aciklama": "Dil Devrimi'nde Arapça 'vatandaş' yerine öz Türkçe 'yurt' ve '-taş' ekiyle türetilmiştir.",
+    "ornek_cumle": "Her yurttaşın seçimlerde oy kullanma ve düşüncesini ifade etme hakkı vardır.",
+    "akraba_kelimeler": [
+      "yurt",
+      "yurttaşlık",
+      "arkadaş",
+      "çağdaş"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "sağlık",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "sag + -lık",
+    "anlam": "Vücudun esenlik içinde olması, sıhhat.",
+    "aciklama": "Eski Türkçe 'sag' (esen, diri, sağlam) sıfatından '-lık' ekiyle türemiş öz Türkçe addır.",
+    "ornek_cumle": "Düzenli yürüyüş yapmak hem beden hem de ruh sağlığına iyi gelir.",
+    "akraba_kelimeler": [
+      "sağ",
+      "sağlıklı",
+      "sağlam",
+      "sağaltmak"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "bayrak",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "batrak / bayrak",
+    "anlam": "Bir ulusu, kurumu veya topluluğu simgeleyen renkli ve şekilli kumaş.",
+    "aciklama": "Eski Türkçe 'batrak' (ucuna kumaş bağlanan mızrak) biçiminden ses değişimiyle gelişmiştir.",
+    "ornek_cumle": "Bayram sabahı bütün sokaklar kırmızı beyaz bayraklarla donatıldı.",
+    "akraba_kelimeler": [
+      "bayrakçı",
+      "bayraktar",
+      "bayraklaşmak"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "sancak",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "sanç-ak",
+    "anlam": "Üzerinde simge bulunan askerî veya resmî bayrak; eski yönetim birimi.",
+    "aciklama": "Eski Türkçe 'sanç-' (saplamak, dikmek) fiilinden türemiş olup geminin sağ yanını da ifade eder.",
+    "ornek_cumle": "Tören kıtası şeref sancağını selamlayarak meydandan geçti.",
+    "akraba_kelimeler": [
+      "sancaktar",
+      "sancaklı",
+      "sançmak"
+    ],
+    "zorluk": 2,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ordu",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "ordu",
+    "anlam": "Bir devletin silahlı kuvvetlerinin bütünü; başkent, karargâh.",
+    "aciklama": "Orhun Yazıtları'nda kağanın otağı ve karargâhı anlamında geçen en eski Türkçe devlet terimidir.",
+    "ornek_cumle": "Tarih boyunca düzenli ordular sınırların güvenliğini sağlamıştır.",
+    "akraba_kelimeler": [
+      "ordugâh",
+      "orduevi",
+      "ordusuz"
+    ],
+    "zorluk": 1,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "subay",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "su + bay",
+    "anlam": "Silahlı kuvvetlerde astsubaylıktan general rütbesine kadar olan komuta görevlisi, zabit.",
+    "aciklama": "Dil Devrimi'nde Arapça 'zabit' yerine Eski Türkçe 'sü' (asker, ordu) ve 'bay' sözcüklerinden türetilmiştir.",
+    "ornek_cumle": "Genç subaylar mezuniyet töreninde kılıçlarıyla yemin etti.",
+    "akraba_kelimeler": [
+      "astsubay",
+      "yedeksubay",
+      "subaylık"
+    ],
+    "zorluk": 1,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "er",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "er",
+    "anlam": "Rütbesiz asker; yiğit, olgun kimse.",
+    "aciklama": "Orhun Yazıtları'ndan beri 'insan, yiğit, savaşçı' anlamıyla kullanılan en temel Türkçe kelimelerdendir.",
+    "ornek_cumle": "Nöbetçi erler sabaha kadar kışlanın girişinde görev yaptı.",
+    "akraba_kelimeler": [
+      "erkek",
+      "erdem",
+      "erlik",
+      "eren"
+    ],
+    "zorluk": 1,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "barış",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "bar-ış",
+    "anlam": "Savaşın veya anlaşmazlığın olmadığı uzlaşı durumu, sulh.",
+    "aciklama": "Türkçe 'barış-' (uzlaşmak) fiilinden türemiş olup Arapça 'sulh' sözcüğünün yerini almıştır.",
+    "ornek_cumle": "İki komşu ülke arasındaki barış görüşmeleri olumlu bir havada tamamlandı.",
+    "akraba_kelimeler": [
+      "barışmak",
+      "barışçıl",
+      "barışık",
+      "barıştırmak"
+    ],
+    "zorluk": 1,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "savaş",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "sav-aş",
+    "anlam": "Devletler veya topluluklar arasındaki silahlı mücadele, harp.",
+    "aciklama": "Eski Türkçe 'sav-' / 'savaş-' kökünden gelen sözcük Arapça 'harp'in yerine yaygınlaşmıştır.",
+    "ornek_cumle": "Tarih müzesi geçmiş savaşların yıkıcı etkilerini gözler önüne seriyor.",
+    "akraba_kelimeler": [
+      "savaşmak",
+      "savaşçı",
+      "savaşım",
+      "savaşsız"
+    ],
+    "zorluk": 1,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yönetim",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "yönet-im",
+    "anlam": "Bir kurumu, ülkeyi veya işi kurallara göre çekip çevirme, idare.",
+    "aciklama": "Dil Devrimi'nde Arapça 'idare' yerine Türkçe 'yön' kökünden 'yönet-im' biçiminde türetilmiştir.",
+    "ornek_cumle": "Şirket yönetimi çalışanların çalışma saatlerini daha esnek hale getirdi.",
+    "akraba_kelimeler": [
+      "yönetmek",
+      "yönetici",
+      "yönetmelik",
+      "yön"
+    ],
+    "zorluk": 1,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yönetici",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "yönet-ici",
+    "anlam": "Bir kurum veya topluluğu yönetme sorumluluğu taşıyan kimse, idareci.",
+    "aciklama": "Arapça 'müdür' ve 'idareci' yerine Türkçe 'yönet-' fiilinden '-ici' ekiyle yapılmıştır.",
+    "ornek_cumle": "Proje yöneticisi haftalık değerlendirme toplantısını saat onda başlattı.",
+    "akraba_kelimeler": [
+      "yönetmek",
+      "yönetim",
+      "yönetmen"
+    ],
+    "zorluk": 1,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "başkan",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "baş + -kan",
+    "anlam": "Bir kurulu, derneği veya devleti yöneten en üst görevli, reis.",
+    "aciklama": "Dil Devrimi'nde Arapça 'reis' yerine öz Türkçe 'baş' ve eski unvan eki '-kan' ile türetilmiştir.",
+    "ornek_cumle": "Dernek başkanı yıllık faaliyet raporunu üyelere sundu.",
+    "akraba_kelimeler": [
+      "başkanlık",
+      "baş",
+      "başbakan",
+      "cumhurbaşkanı"
+    ],
+    "zorluk": 1,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "bakan",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "bak-an",
+    "anlam": "Hükûmette belirli bir kamu hizmet alanından sorumlu en üst yetkili, vekil.",
+    "aciklama": "Arapça 'vekil' ve 'nazır' yerine Türkçe 'bak-' (gözetmek, ilgilenmek) fiilinden türetilmiştir.",
+    "ornek_cumle": "Sağlık bakanı yeni açılan şehir hastanesinde incelemelerde bulundu.",
+    "akraba_kelimeler": [
+      "bakmak",
+      "bakanlık",
+      "başbakan",
+      "bakıcı"
+    ],
+    "zorluk": 1,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "seçmen",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "seç-men",
+    "anlam": "Seçimlerde oy kullanma hakkına sahip yurttaş, müntehip.",
+    "aciklama": "Dil Devrimi'nde Arapça 'müntehip' yerine Türkçe 'seç-' fiilinden '-men' ekiyle türetilmiştir.",
+    "ornek_cumle": "Pazar günü milyonlarca seçmen yerel yöneticileri belirlemek için sandığa gitti.",
+    "akraba_kelimeler": [
+      "seçmek",
+      "seçim",
+      "seçenek",
+      "seçkin"
+    ],
+    "zorluk": 1,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "seçim",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "seç-im",
+    "anlam": "Yöneticileri veya bir seçeneği oylayarak belirleme işlemi, intihap.",
+    "aciklama": "Arapça 'intihap' yerine Türkçe 'seç-' fiilinden '-im' yapım ekiyle oluşturulmuştur.",
+    "ornek_cumle": "Genel seçimler demokratik katılımın en önemli aşamalarından biridir.",
+    "akraba_kelimeler": [
+      "seçmek",
+      "seçmen",
+      "seçenek",
+      "seçici"
+    ],
+    "zorluk": 1,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "oy",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "oy",
+    "anlam": "Bir seçimde veya oylamada seçmenin bildirdiği tercih, rey.",
+    "aciklama": "Eski Türkçedeki 'oy' (düşünce, görüş) sözcüğü Dil Devrimi'nde Arapça 'rey' yerine canlandırılmıştır.",
+    "ornek_cumle": "Toplantıda sunulan öneri üyelerin oy birliğiyle kabul edildi.",
+    "akraba_kelimeler": [
+      "oylamak",
+      "oylama",
+      "oydaş",
+      "oysuz"
+    ],
+    "zorluk": 1,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yargı",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "yar-gı",
+    "anlam": "Yasaları uygulayarak anlaşmazlıkları çözme yetkisi, kaza; hüküm.",
+    "aciklama": "Eski Türkçe 'yar-' (ayırmak, hüküm vermek) fiilinden türemiş olup hukuk dilinde yerleşmiştir.",
+    "ornek_cumle": "Bağımsız yargı organları adaletin tarafsız biçimde işlemesini sağlar.",
+    "akraba_kelimeler": [
+      "yargıç",
+      "yargılamak",
+      "yargıtay",
+      "yargısız"
+    ],
+    "zorluk": 1,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yargıç",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "yargı + -ç",
+    "anlam": "Mahkemelerde yargılama yapıp karar veren hukuk görevlisi, hâkim.",
+    "aciklama": "Eski Türkçe 'yarguçı' biçiminden esinlenilerek Dil Devrimi'nde Arapça 'hâkim' yerine önerilmiştir.",
+    "ornek_cumle": "Yargıç, tüm tanıkları dinledikten sonra gerekçeli kararını açıkladı.",
+    "akraba_kelimeler": [
+      "yargı",
+      "yargılamak",
+      "yargıçlık"
+    ],
+    "zorluk": 1,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "savcı",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "sav + -cı",
+    "anlam": "Kamu adına suçları soruşturup dava açan hukuk görevlisi, müddeiumumi.",
+    "aciklama": "Dil Devrimi'nde Arapça 'müddeiumumi' yerine Eski Türkçe 'sav' (söz, iddia) kökünden türetilmiştir.",
+    "ornek_cumle": "Cumhuriyet savcısı olay yerindeki delillerin titizlikle toplanmasını istedi.",
+    "akraba_kelimeler": [
+      "sav",
+      "savunmak",
+      "savunma",
+      "savcılık"
+    ],
+    "zorluk": 2,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "tanık",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1072,
+    "giris_donemi": "11. yüzyıl (Dîvânu Lugâti't-Türk)",
+    "orijinal": "tanuk",
+    "anlam": "Bir olayı bizzat gören veya duyan kimse, şahit.",
+    "aciklama": "Eski Türkçe 'tanuk' sözcüğünden gelir; Dil Devrimi ile Arapça 'şahit'in yanında yaygınlaşmıştır.",
+    "ornek_cumle": "Görgü tanıkları kazanın tam olarak nasıl gerçekleştiğini anlattı.",
+    "akraba_kelimeler": [
+      "tanımak",
+      "tanıklık",
+      "tanıtım",
+      "tanım"
+    ],
+    "zorluk": 1,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "tüze",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "tüz + -e",
+    "anlam": "Toplumsal düzeni sağlayan hukuk ve adalet ilkelerinin bütünü, hukuk.",
+    "aciklama": "Eski Türkçe 'tüz' (düz, doğru, adil) kökünden Dil Devrimi döneminde türetilmiştir.",
+    "ornek_cumle": "Tüze anlayışı haklının korunmasını ve düzenin sürmesini amaçlar.",
+    "akraba_kelimeler": [
+      "tüzel",
+      "tüzük",
+      "düzen",
+      "düzgün"
+    ],
+    "zorluk": 3,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "emek",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "emgek",
+    "anlam": "Bir işin yapılması için harcanan bedensel ve zihinsel çaba, say.",
+    "aciklama": "Eski Türkçe 'emgek' (zahmet, çalışma) sözcüğünden ses düşmesiyle 'emek' olmuştur.",
+    "ornek_cumle": "Aylarca büyük bir emek vererek hazırladığı sergi ziyaretçilerden tam not aldı.",
+    "akraba_kelimeler": [
+      "emekçi",
+      "emekli",
+      "emeklemek",
+      "emektar"
+    ],
+    "zorluk": 1,
+    "kategori": "Ticaret & Ekonomi",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "işçi",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "iş + -çi",
+    "anlam": "Başkasının işyerinde ücret karşılığı çalışan kimse, amele.",
+    "aciklama": "Öz Türkçe 'iş' adından '-çi' meslek ekiyle türetilmiş olup Arapça 'amele'nin yerini almıştır.",
+    "ornek_cumle": "Fabrikadaki işçiler öğle paydosunda bahçedeki masalarda dinlendi.",
+    "akraba_kelimeler": [
+      "iş",
+      "işçilik",
+      "işveren",
+      "işletme"
+    ],
+    "zorluk": 1,
+    "kategori": "Ticaret & Ekonomi",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "üretim",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "üret-im",
+    "anlam": "İhtiyaçları karşılamak üzere mal ve hizmet meydana getirme süreci, istihsal.",
+    "aciklama": "Dil Devrimi'nde Arapça 'istihsal' yerine Türkçe 'üre-' / 'üret-' fiilinden türetilmiştir.",
+    "ornek_cumle": "Bu yıl yenilenen makineler sayesinde fabrikanın günlük üretimi iki katına çıktı.",
+    "akraba_kelimeler": [
+      "üretmek",
+      "üretici",
+      "ürün",
+      "üreme"
+    ],
+    "zorluk": 1,
+    "kategori": "Ticaret & Ekonomi",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "tüketim",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "tüket-im",
+    "anlam": "Üretilen mal ve hizmetlerin ihtiyaçlar için harcanması, istihlak.",
+    "aciklama": "Arapça 'istihlak' yerine Türkçe 'tüken-' / 'tüket-' fiilinden '-im' ekiyle türetilmiştir.",
+    "ornek_cumle": "Bilinçli tüketim hem aile bütçesini hem de doğal kaynakları korur.",
+    "akraba_kelimeler": [
+      "tüketmek",
+      "tüketici",
+      "tükenmek",
+      "tükeniş"
+    ],
+    "zorluk": 1,
+    "kategori": "Ticaret & Ekonomi",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "gelir",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "gel-ir",
+    "anlam": "Bir kişi veya kuruma belirli dönemlerde giren para ve kazanç, varidat.",
+    "aciklama": "Dil Devrimi'nde Arapça 'varidat' yerine Türkçe 'gel-' fiilinin geniş zamanından adlaştırılmıştır.",
+    "ornek_cumle": "Turizm mevsiminin uzaması bölgedeki esnafın gelirini artırdı.",
+    "akraba_kelimeler": [
+      "gelmek",
+      "gider",
+      "gelirli",
+      "gelecek"
+    ],
+    "zorluk": 1,
+    "kategori": "Ticaret & Ekonomi",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "gider",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "gid-er",
+    "anlam": "Bir iş veya yaşam için yapılan harcama, masraf.",
+    "aciklama": "Arapça 'masraf' yerine Türkçe 'git-' fiilinden 'gelir' sözcüğüne koşut olarak türetilmiştir.",
+    "ornek_cumle": "Aylık gelir ve gider dengesini korumak için düzenli bütçe yapıyoruz.",
+    "akraba_kelimeler": [
+      "gitmek",
+      "gelir",
+      "gidermek",
+      "gidiş"
+    ],
+    "zorluk": 1,
+    "kategori": "Ticaret & Ekonomi",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "vergi",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "ver-gi",
+    "anlam": "Kamu hizmetlerini karşılamak üzere devletin yasa ile topladığı para.",
+    "aciklama": "Eski Türkçe 'ber-' / 'ver-' fiilinden '-gi' ekiyle türetilmiş öz Türkçe maliye terimidir.",
+    "ornek_cumle": "Toplanan vergiler yol, okul ve hastane yatırımlarında kullanılır.",
+    "akraba_kelimeler": [
+      "vermek",
+      "vergili",
+      "vergisiz",
+      "verim"
+    ],
+    "zorluk": 1,
+    "kategori": "Ticaret & Ekonomi",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yatırım",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1940,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "yatır-ım",
+    "anlam": "Gelecekte kazanç veya fayda sağlamak amacıyla bir alana kaynak ayırma, envestisman.",
+    "aciklama": "Türkçe 'yatır-' (para yatırmak) fiilinden '-ım' ekiyle türetilerek ekonomi diline kazandırılmıştır.",
+    "ornek_cumle": "Eğitime ve bilime yapılan yatırım her zaman en kalıcı sonucu verir.",
+    "akraba_kelimeler": [
+      "yatırmak",
+      "yatırımcı",
+      "yatmak",
+      "yatak"
+    ],
+    "zorluk": 1,
+    "kategori": "Ticaret & Ekonomi",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kural",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "kur-al",
+    "anlam": "Davranışlara veya işleyişe yön veren belirlenmiş ilke, kaide.",
+    "aciklama": "Dil Devrimi'nde Arapça 'kaide' yerine Türkçe 'kur-' fiilinden '-al' ekiyle türetilmiştir.",
+    "ornek_cumle": "Trafik kurallarına uymak herkesin can güvenliği için zorunludur.",
+    "akraba_kelimeler": [
+      "kurmak",
+      "kurallı",
+      "kuralsız",
+      "kuram"
+    ],
+    "zorluk": 1,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ilke",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "ilk + -e",
+    "anlam": "Temel düşünce, davranış ölçütü, prensip.",
+    "aciklama": "Arapça 'umde' ve Fransızca 'prensip' karşılığında Türkçe 'ilk' sözcüğünden türetilmiştir.",
+    "ornek_cumle": "Gazetecilikte doğruluk ve tarafsızlık en temel meslek ilkelerindendir.",
+    "akraba_kelimeler": [
+      "ilk",
+      "ilkel",
+      "ilkesel",
+      "ilkin"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "erek",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "er-ek",
+    "anlam": "Ulaşılmak istenen sonuç, gaye.",
+    "aciklama": "Dil Devrimi'nde Arapça 'gaye' ve 'hedef' yerine Eski Türkçe 'er-' (ulaşmak) fiilinden türetilmiştir.",
+    "ornek_cumle": "Bilimsel çalışmanın başlıca ereği gerçeğe akıl yoluyla ulaşmaktır.",
+    "akraba_kelimeler": [
+      "ermek",
+      "erekbilim",
+      "ereksel"
+    ],
+    "zorluk": 3,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "sonuç",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "son + uç",
+    "anlam": "Bir olayın veya çabanın vardığı bitim noktası, netice.",
+    "aciklama": "Dil Devrimi'nde Arapça 'netice' yerine Türkçe 'son' ve 'uç' kelimelerinin birleşimiyle yapılmıştır.",
+    "ornek_cumle": "Uzun süren araştırmaların sonucu bilim dergisinde yayımlandı.",
+    "akraba_kelimeler": [
+      "son",
+      "sonuçlanmak",
+      "sonuçsuz",
+      "sonsuz"
+    ],
+    "zorluk": 1,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "neden",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "ne + -den",
+    "anlam": "Bir olayı doğuran etken, sebep.",
+    "aciklama": "Türkçe 'ne' soru zamirinin ayrılma durumu ekinden ('neden?') isimleşerek Arapça 'sebep'in yerini almıştır.",
+    "ornek_cumle": "Toplantının ertelenme nedenini tüm katılımcılara e-posta ile bildirdik.",
+    "akraba_kelimeler": [
+      "nedensel",
+      "nedensellik",
+      "nedensiz"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "koşul",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "koş-ul",
+    "anlam": "Bir durumun gerçekleşmesi için gereken ön gereklilik, şart.",
+    "aciklama": "Dil Devrimi'nde Arapça 'şart' yerine Türkçe 'koş-' (yanına katmak, bağlamak) kökünden türetilmiştir.",
+    "ornek_cumle": "Sözleşmedeki tüm koşulları dikkatle okuduktan sonra imzaladı.",
+    "akraba_kelimeler": [
+      "koşmak",
+      "koşullu",
+      "koşulsuz",
+      "koşullanmak"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "ortam",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "orta + -m",
+    "anlam": "Bir canlıyı veya olayı çevreleyen koşullar bütünü, muhit.",
+    "aciklama": "Arapça 'muhit' yerine Eski Türkçe 'ortu / orta' sözcüğünden '-m' ekiyle türetilmiştir.",
+    "ornek_cumle": "Sessiz ve aydınlık bir çalışma ortamı odaklanmayı kolaylaştırır.",
+    "akraba_kelimeler": [
+      "orta",
+      "ortak",
+      "ortalamak",
+      "ortalık"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "çevre",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "çevir-e",
+    "anlam": "Bir varlığı saran doğal veya toplumsal ortam, etraf; bir şeklin dış sınırı.",
+    "aciklama": "Türkçe 'çevir-' fiilinden türeyen 'çevre' sözcüğü Dil Devrimi'yle Arapça 'etraf' ve 'muhit'in yerini aldı.",
+    "ornek_cumle": "Çevre kirliliğini azaltmak için geri dönüşüm kutularını düzenli kullanmalıyız.",
+    "akraba_kelimeler": [
+      "çevirmek",
+      "çevreci",
+      "çevresel",
+      "çevrili"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "doğa",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "doğ-a",
+    "anlam": "İnsan eliyle yapılmamış canlı ve cansız varlıkların tümü, tabiat.",
+    "aciklama": "Dil Devrimi'nde Arapça 'tabiat' yerine Türkçe 'doğ-' fiilinden '-a' ekiyle türetilmiştir.",
+    "ornek_cumle": "Hafta sonu şehrin gürültüsünden uzaklaşıp doğa yürüyüşüne çıktık.",
+    "akraba_kelimeler": [
+      "doğmak",
+      "doğal",
+      "doğaüstü",
+      "doğum"
+    ],
+    "zorluk": 1,
+    "kategori": "Doğa",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "duygu",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "duy-gu",
+    "anlam": "Dış uyaranların veya düşüncelerin ruhta uyandırdığı izlenim, his.",
+    "aciklama": "Eski Türkçe 'tuy-' (duymak, sezmek) kökünden türetilerek Arapça 'his' yerine yaygınlaşmıştır.",
+    "ornek_cumle": "Şair dizelerinde memleketine duyduğu derin özlem duygusunu dile getirmiş.",
+    "akraba_kelimeler": [
+      "duymak",
+      "duygulu",
+      "duygusal",
+      "duyu"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "düşünce",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "düşün-ce",
+    "anlam": "Zihnin akıl yürütme ve tasarlama yoluyla ulaştığı sonuç, fikir.",
+    "aciklama": "Türkçe 'düşün-' fiilinden '-ce' ekiyle türetilmiş olup Arapça 'fikir'in öz Türkçe karşılığıdır.",
+    "ornek_cumle": "Farklı düşünceleri saygıyla dinlemek sağlıklı iletişimin gereğidir.",
+    "akraba_kelimeler": [
+      "düşünmek",
+      "düşünür",
+      "düşünceli",
+      "düş"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "anlayış",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "anla-y-ış",
+    "anlam": "Bir durumu kavrama ve hoşgörüyle karşılama yetisi, idrak.",
+    "aciklama": "Türkçe 'anla-' (anlamak, akıl erdirmek) fiilinden '-ış' yapım ekiyle türemiştir.",
+    "ornek_cumle": "Zor günlerimizde gösterdiğiniz içten anlayış için çok teşekkür ederiz.",
+    "akraba_kelimeler": [
+      "anlamak",
+      "anlayışlı",
+      "anlam",
+      "anlatım"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "davranış",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "davran-ış",
+    "anlam": "Bir kimsenin dışa yansıyan tutum ve hareketlerinin bütünü, muamele.",
+    "aciklama": "Türkçe 'davran-' (harekete geçmek, tutum almak) fiilinden psikoloji ve eğitim terimi olarak türetilmiştir.",
+    "ornek_cumle": "Çocuklar büyüklerinin sözlerinden çok davranışlarını örnek alırlar.",
+    "akraba_kelimeler": [
+      "davranmak",
+      "davranışsal",
+      "davranışçı"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kişilik",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "kişi + -lik",
+    "anlam": "Bir kimseyi başkalarından ayıran manevi ve ruhsal özelliklerin bütünü, şahsiyet.",
+    "aciklama": "Arapça 'şahsiyet' yerine Eski Türkçe 'kişi' sözcüğünden '-lik' ekiyle yaygınlaştırılmıştır.",
+    "ornek_cumle": "Okuduğu kitaplar ve yaşadığı deneyimler onun kişiliğini olgunlaştırmıştı.",
+    "akraba_kelimeler": [
+      "kişi",
+      "kişisel",
+      "kişileştirme"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "kimlik",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "kim + -lik",
+    "anlam": "Bir kimsenin kim olduğunu belirleyen özellikler ve belge, hüviyet.",
+    "aciklama": "Dil Devrimi'nde Arapça 'hüviyet' yerine Türkçe 'kim' soru zamirinden '-lik' ekiyle türetilmiştir.",
+    "ornek_cumle": "Giriş kapısındaki görevliye kimlik kartını gösterip içeri geçti.",
+    "akraba_kelimeler": [
+      "kim",
+      "kimliksiz",
+      "kimsesiz"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "benlik",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "ben + -lik",
+    "anlam": "İnsanın kendi varlığının bilincinde olması, özü, ego.",
+    "aciklama": "Türkçe birinci tekil kişi zamiri 'ben'den '-lik' ekiyle türetilmiş felsefe ve ruhbilim terimidir.",
+    "ornek_cumle": "İnsan kendi benliğini tanıdıkça yaşamda daha kararlı adımlar atar.",
+    "akraba_kelimeler": [
+      "ben",
+      "bencil",
+      "bencillik",
+      "benimsemek"
+    ],
+    "zorluk": 2,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "bilinç",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "bil-in-ç",
+    "anlam": "İnsanın kendini ve çevresini tanıma, farkında olma yetisi, şuur.",
+    "aciklama": "Dil Devrimi'nde Arapça 'şuur' yerine Türkçe 'bil-' kökünden '-in-ç' ekleriyle türetilmiştir.",
+    "ornek_cumle": "Çevre bilinci yüksek olan öğrenciler okul bahçesinde fidan dikti.",
+    "akraba_kelimeler": [
+      "bilmek",
+      "bilinçli",
+      "bilinçsiz",
+      "bilinçaltı"
+    ],
+    "zorluk": 1,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "algı",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "al-gı",
+    "anlam": "Duyular aracılığıyla dış dünyadan gelen verileri zihinde anlamlandırma, idrak.",
+    "aciklama": "Türkçe 'al-' fiilinden '-gı' ekiyle Dil Devrimi döneminde psikoloji ve felsefe terimi olarak türetilmiştir.",
+    "ornek_cumle": "Renkler ve ışık insanın mekân algısını doğrudan etkiler.",
+    "akraba_kelimeler": [
+      "almak",
+      "algılamak",
+      "algılayıcı",
+      "algısız"
+    ],
+    "zorluk": 2,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "sezgi",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "sez-gi",
+    "anlam": "Akıl yürütmeye dayanmadan bir gerçeği doğrudan kavrama yetisi, hads.",
+    "aciklama": "Türkçe 'sez-' fiilinden '-gi' ekiyle felsefe terimlerini Türkçeleştirme sürecinde üretilmiştir.",
+    "ornek_cumle": "Deneyimli kaptan güçlü sezgileriyle yaklaşan fırtınayı önceden hissetti.",
+    "akraba_kelimeler": [
+      "sezmek",
+      "sezgisel",
+      "sezgiyle"
+    ],
+    "zorluk": 2,
+    "kategori": "Sağlık & İnsan",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "öngörü",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1940,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "ön + gör-ü",
+    "anlam": "Gelecekte olabilecek durumları önceden kestirebilme yeteneği, basiret.",
+    "aciklama": "Arapça 'basiret' ve 'feraset' yerine Türkçe 'ön' ve 'gör-' sözcüklerinin birleşimiyle türetilmiştir.",
+    "ornek_cumle": "Ekonomik gelişmeleri doğru okuyan uzmanların öngörüsü gerçeğe dönüştü.",
+    "akraba_kelimeler": [
+      "ön",
+      "görmek",
+      "öngörmek",
+      "görüş"
+    ],
+    "zorluk": 2,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "görüş",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "gör-üş",
+    "anlam": "Bir konu hakkındaki düşünce ve değerlendirme, kanaat; görme yetisi.",
+    "aciklama": "Türkçe 'gör-' fiilinden '-üş' ekiyle türetilmiş olup Arapça 'mütalaa' ve 'kanaat'in karşılığıdır.",
+    "ornek_cumle": "Toplantıda herkesin görüşü tek tek dinlendikten sonra oylamaya geçildi.",
+    "akraba_kelimeler": [
+      "görmek",
+      "görüşmek",
+      "görüşme",
+      "öngörü"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "öneri",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "öner-i",
+    "anlam": "İncelenmek veya uygulanmak üzere ortaya konulan düşünce, teklif.",
+    "aciklama": "Dil Devrimi'nde Arapça 'teklif' yerine Türkçe 'ön' kökünden gelen 'öner-' fiiliyle türetilmiştir.",
+    "ornek_cumle": "Çalışma grubunun sunduğu yenilikçi öneri kurul tarafından onaylandı.",
+    "akraba_kelimeler": [
+      "önermek",
+      "önerge",
+      "ön"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "eleştiri",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "eleştir-i",
+    "anlam": "Bir eseri veya durumu iyi ve eksik yönleriyle değerlendirme, tenkit.",
+    "aciklama": "Dil Devrimi'nde Arapça 'tenkit' yerine Türkçe 'ele-' (elemek, seçmek) kökünden 'eleştiri' olarak türetilmiştir.",
+    "ornek_cumle": "Yapıcı eleştiriler yazarın ikinci romanında dilini daha da güçlendirmesini sağladı.",
+    "akraba_kelimeler": [
+      "eleştirmek",
+      "eleştirmen",
+      "eleştirel",
+      "elemek"
+    ],
+    "zorluk": 1,
+    "kategori": "Sanat & Edebiyat",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "tartışma",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "tart-ış-ma",
+    "anlam": "Bir konu üzerinde farklı görüşlerin karşılıklı savunulması, münakaşa.",
+    "aciklama": "Türkçe 'tart-' (ölçmek, değerlendirmek) fiilinden türeyerek Arapça 'münakaşa'nın yerini almıştır.",
+    "ornek_cumle": "Paneldeki verimli tartışma izleyicilerin de sorularıyla zenginleşti.",
+    "akraba_kelimeler": [
+      "tartışmak",
+      "tartışmalı",
+      "tartmak"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "çözüm",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "çöz-üm",
+    "anlam": "Bir sorunun giderilmesi veya bir denklemin yanıtının bulunması, hal.",
+    "aciklama": "Dil Devrimi'nde Arapça 'hal' yerine Türkçe 'çöz-' (düğümü açmak) fiilinden '-üm' ekiyle türetilmiştir.",
+    "ornek_cumle": "Mühendisler köprüdeki trafik yoğunluğuna kalıcı bir çözüm üretti.",
+    "akraba_kelimeler": [
+      "çözmek",
+      "çözümlemek",
+      "çözümsüz",
+      "çözünmek"
+    ],
+    "zorluk": 1,
+    "kategori": "Bilim & Teknoloji",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "sorun",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "sor-un",
+    "anlam": "Araştırılıp çözülmesi gereken güç durum, mesele.",
+    "aciklama": "Dil Devrimi'nde Arapça 'mesele' yerine Türkçe 'sor-' fiilinden '-un' ekiyle türetilmiştir.",
+    "ornek_cumle": "Kentin içme suyu sorunu yeni barajın hizmete girmesiyle çözüldü.",
+    "akraba_kelimeler": [
+      "sormak",
+      "soru",
+      "sorumlu",
+      "sorunlu"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "görev",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "gör-ev",
+    "anlam": "Bir kimsenin yapmakla yükümlü olduğu iş, vazife.",
+    "aciklama": "Arapça 'vazife' yerine Türkçe 'gör-' (iş görmek) kökünden '-ev' ekiyle Dil Devrimi'nde türetilmiştir.",
+    "ornek_cumle": "Yeni görevine başlayan mühendis ilk gün bütün atölyeleri gezdi.",
+    "akraba_kelimeler": [
+      "görmek",
+      "görevli",
+      "görevlendirmek",
+      "görevsiz"
+    ],
+    "zorluk": 1,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "yetki",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1935,
+    "giris_donemi": "20. yüzyıl (Dil Devrimi)",
+    "orijinal": "yet-ki",
+    "anlam": "Bir işi yapabilme veya karar verebilme hakkı, salahiyet.",
+    "aciklama": "Dil Devrimi'nde Arapça 'salahiyet' yerine Türkçe 'yet-' (gücü erişmek) fiilinden '-ki' ekiyle yapılmıştır.",
+    "ornek_cumle": "Kurul başkanı sözleşmeleri imzalama yetkisini yardımcısına devretti.",
+    "akraba_kelimeler": [
+      "yetmek",
+      "yetkili",
+      "yetkisiz",
+      "yetenek"
+    ],
+    "zorluk": 1,
+    "kategori": "Hukuk & Yönetim",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "değer",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "değ-er",
+    "anlam": "Bir şeyin önemini belirleyen soyut ölçü veya maddi karşılık, kıymet.",
+    "aciklama": "Türkçe 'değ-' (ulaşmak, denk gelmek) fiilinin geniş zamanından adlaşarak Arapça 'kıymet'in eşdeğeri olmuştur.",
+    "ornek_cumle": "Zamanın değerini bilen insanlar her anı verimli değerlendirir.",
+    "akraba_kelimeler": [
+      "değmek",
+      "değerli",
+      "değersiz",
+      "değerlendirmek"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "erdem",
+    "koken_dil": "Türkçe",
+    "giris_yili": 735,
+    "giris_donemi": "8. yüzyıl (Orhun Yazıtları)",
+    "orijinal": "erdem",
+    "anlam": "Ahlakın övdüğü iyilik, doğruluk ve yiğitlik gibi niteliklerin bütünü, fazilet.",
+    "aciklama": "Orhun Yazıtları'nda 'bilgelik ve yiğitlik' anlamıyla geçen sözcük Dil Devrimi'yle Arapça 'fazilet'in yerini almıştır.",
+    "ornek_cumle": "Alçakgönüllülük ve dürüstlük insanın en yüce erdemlerindendir.",
+    "akraba_kelimeler": [
+      "erdemli",
+      "erdemsiz",
+      "er"
+    ],
+    "zorluk": 2,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "saygı",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "say-gı",
+    "anlam": "Bir kimseye veya değere gösterilen özenli tutum, hürmet.",
+    "aciklama": "Türkçe 'say-' (önem vermek, itibar etmek) fiilinden '-gı' ekiyle türemiş öz Türkçe addır.",
+    "ornek_cumle": "Farklı görüşlere saygı duymak birlikte yaşamanın en temel kuralıdır.",
+    "akraba_kelimeler": [
+      "saymak",
+      "saygılı",
+      "saygısız",
+      "saygın"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  },
+  {
+    "kelime": "sevgi",
+    "koken_dil": "Türkçe",
+    "giris_yili": 1400,
+    "giris_donemi": "14. yüzyıl (Eski Anadolu Türkçesi)",
+    "orijinal": "sev-gi",
+    "anlam": "İnsanı bir kimseye veya varlığa içtenlikle bağlayan güçlü duygu, muhabbet.",
+    "aciklama": "Eski Türkçe 'seb-' / 'sev-' fiilinden '-gi' yapım ekiyle türetilmiştir.",
+    "ornek_cumle": "Aile içindeki sevgi ve güven çocukların sağlıklı büyümesini destekler.",
+    "akraba_kelimeler": [
+      "sevmek",
+      "sevgili",
+      "sevgisiz",
+      "sevinç"
+    ],
+    "zorluk": 1,
+    "kategori": "Toplum & Kültür",
+    "kaynak": "TDK / Wiktionary"
+  }
+]
