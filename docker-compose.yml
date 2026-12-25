@@ -25,6 +25,9 @@ services:
       DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-koken}:${POSTGRES_PASSWORD:-koken_secret}@db:5432/${POSTGRES_DB:-koken}
       SEED_FILE: /app/data/words.json
       ADMIN_API_KEY: ${ADMIN_API_KEY:-}
+      VAPID_PUBLIC_KEY: ${VAPID_PUBLIC_KEY:-}
+      VAPID_PRIVATE_KEY: ${VAPID_PRIVATE_KEY:-}
+      VAPID_SUBJECT: ${VAPID_SUBJECT:-mailto:koken@localhost}
     volumes:
       - ./app:/app/app:ro
       - ./static:/app/static:ro

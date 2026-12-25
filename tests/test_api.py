@@ -14,6 +14,7 @@ from fastapi.testclient import TestClient
 
 from app.main import create_app
 from app.models import tr_lower
+from app.push import dispatch_due_notifications
 
 SEED_PATH = Path(__file__).resolve().parent.parent / "data" / "words.json"
 
@@ -67,6 +68,7 @@ class TestFastAPIEndpoints(unittest.TestCase):
             database_url=f"sqlite:///{db_path}",
             seed_file=SEED_PATH,
             admin_api_key="test-secret",
+            enable_push_scheduler=False,
         )
         self._ctx = TestClient(self.app)
         self.client = self._ctx.__enter__()
@@ -103,7 +105,10 @@ class TestFastAPIEndpoints(unittest.TestCase):
         self.assertIn("resumeCard", home.text)
         self.assertIn("nameModal", home.text)
         self.assertIn("summaryNamePrompt", home.text)
-        self.assertIn("app.js?v=8", home.text)
+        self.assertIn("catalogBadge", home.text)
+        self.assertIn("pushToggle", home.text)
+        self.assertIn("pushHourSelect", home.text)
+        self.assertIn("app.js?v=9", home.text)
 
         manifest = self.client.get("/manifest.webmanifest")
         self.assertEqual(manifest.status_code, 200)
@@ -113,7 +118,9 @@ class TestFastAPIEndpoints(unittest.TestCase):
 
         sw = self.client.get("/sw.js")
         self.assertEqual(sw.status_code, 200)
-        self.assertIn("koken-pwa-v8", sw.text)
+        self.assertIn("koken-pwa-v9", sw.text)
+        self.assertIn("addEventListener('push'", sw.text)
+        self.assertIn("addEventListener('notificationclick'", sw.text)
 
         css = self.client.get("/static/css/app.css")
         self.assertEqual(css.status_code, 200)
@@ -373,6 +380,107 @@ class TestFastAPIEndpoints(unittest.TestCase):
         lb_after = self.client.get("/api/v1/leaderboard", params={"mode": "daily", "period": "daily"}).json()
         self.assertEqual(lb_after["items"][1]["player_name"], "Ali Kâşif")
 
+    def test_web_push_subscribe_once_daily_limit_and_skip_solved(self) -> None:
+        key_res = self.client.get("/api/v1/push/vapid-public-key")
+        self.assertEqual(key_res.status_code, 200)
+        key_data = key_res.json()
+        self.assertTrue(key_data["enabled"])
+        self.assertTrue(key_data["public_key"] and len(key_data["public_key"]) >= 60)
+
+        # Admin protection on manual dispatch endpoint
+        self.assertEqual(self.client.post("/api/v1/push/dispatch-daily").status_code, 401)
+
+        # Subscribe two devices in Europe/Istanbul (UTC+3) for hour 10
+        sub_payload = {
+            "device_id": "dev-push-1",
+            "endpoint": "https://push.example.test/sub/1",
+            "keys": {"p256dh": "B" * 80, "auth": "A" * 22},
+            "timezone": "Europe/Istanbul",
+            "preferred_hour": 10,
+        }
+        r_sub = self.client.post("/api/v1/push/subscribe", json=sub_payload)
+        self.assertEqual(r_sub.status_code, 201)
+        self.assertTrue(r_sub.json()["subscribed"])
+        self.assertEqual(r_sub.json()["preferred_hour"], 10)
+
+        st = self.client.get("/api/v1/push/status/dev-push-1").json()
+        self.assertTrue(st["subscribed"])
+        self.assertTrue(st["enabled"])
+        self.assertIsNone(st["last_notified_date"])
+
+        # Subscribe a second device that will return 410 Gone
+        self.client.post(
+            "/api/v1/push/subscribe",
+            json={
+                "device_id": "dev-push-gone",
+                "endpoint": "https://push.example.test/sub/gone",
+                "keys": {"p256dh": "C" * 80, "auth": "D" * 22},
+                "timezone": "Europe/Istanbul",
+                "preferred_hour": 10,
+            },
+        )
+
+        sent_log: list[tuple[str, str]] = []
+
+        def fake_sender(sub, _vapid, **kwargs) -> str:
+            if sub.device_id == "dev-push-gone":
+                return "gone"
+            sent_log.append((sub.device_id, kwargs["tag"]))
+            return "sent"
+
+        sf = self.app.state.session_factory
+        vapid = self.app.state.vapid_holder["cfg"]
+
+        # 09:00 Istanbul (06:00 UTC) -> too early, 0 sent
+        t_early = datetime.datetime(2026, 12, 25, 6, 0, tzinfo=datetime.timezone.utc)
+        s1 = dispatch_due_notifications(sf, vapid, now_utc=t_early, sender=fake_sender)
+        self.assertEqual(s1["sent"], 0)
+        self.assertEqual(s1["skipped_early"], 2)
+
+        # 10:15 Istanbul (07:15 UTC) -> dev-push-1 gets 1, dev-push-gone gets removed
+        t_due = datetime.datetime(2026, 12, 25, 7, 15, tzinfo=datetime.timezone.utc)
+        s2 = dispatch_due_notifications(sf, vapid, now_utc=t_due, sender=fake_sender)
+        self.assertEqual(s2["sent"], 1)
+        self.assertEqual(s2["removed_gone"], 1)
+        self.assertEqual(sent_log, [("dev-push-1", "koken-daily-2026-12-25")])
+
+        # 15:00 Istanbul same day -> MUST NOT send a second notification!
+        t_same_day = datetime.datetime(2026, 12, 25, 12, 0, tzinfo=datetime.timezone.utc)
+        s3 = dispatch_due_notifications(sf, vapid, now_utc=t_same_day, sender=fake_sender)
+        self.assertEqual(s3["sent"], 0)
+        self.assertEqual(s3["skipped_notified"], 1)
+
+        # Next day (2026-12-26) user already solved daily quiz -> skip!
+        self.client.post(
+            "/api/v1/scores",
+            json={
+                "device_id": "dev-push-1",
+                "player_name": "Test",
+                "mode": "daily",
+                "score": 900,
+                "correct_count": 9,
+                "total_count": 10,
+                "duration_ms": 25000,
+                "quiz_date": "2026-12-26",
+            },
+        )
+        t_next_day = datetime.datetime(2026, 12, 26, 8, 0, tzinfo=datetime.timezone.utc)
+        s4 = dispatch_due_notifications(sf, vapid, now_utc=t_next_day, sender=fake_sender)
+        self.assertEqual(s4["sent"], 0)
+        self.assertEqual(s4["skipped_solved"], 1)
+
+        # Day after (2026-12-27) user has NOT solved -> sends 1!
+        t_day3 = datetime.datetime(2026, 12, 27, 8, 0, tzinfo=datetime.timezone.utc)
+        s5 = dispatch_due_notifications(sf, vapid, now_utc=t_day3, sender=fake_sender)
+        self.assertEqual(s5["sent"], 1)
+        self.assertEqual(len(sent_log), 2)
+
+        # Unsubscribe cleans up
+        unsub = self.client.post("/api/v1/push/unsubscribe", json={"device_id": "dev-push-1"})
+        self.assertEqual(unsub.status_code, 200)
+        self.assertFalse(unsub.json()["subscribed"])
+        self.assertFalse(self.client.get("/api/v1/push/status/dev-push-1").json()["subscribed"])
+
 
 class TestLegacyMigration(unittest.TestCase):
     def test_sqlite_legacy_notnull_table_migrates_and_seeds_10000(self) -> None:
@@ -410,7 +518,11 @@ class TestLegacyMigration(unittest.TestCase):
             con.commit()
             con.close()
 
-            app = create_app(database_url=f"sqlite:///{db_path}", seed_file=SEED_PATH)
+            app = create_app(
+                database_url=f"sqlite:///{db_path}",
+                seed_file=SEED_PATH,
+                enable_push_scheduler=False,
+            )
             with TestClient(app) as client:
                 res = client.get("/health")
                 self.assertEqual(res.status_code, 200)

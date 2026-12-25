@@ -209,3 +209,53 @@ class PlayerNameOut(BaseModel):
     device_id: str
     player_name: str
     updated_scores: int
+
+
+class VapidPublicKeyOut(BaseModel):
+    enabled: bool
+    public_key: str | None = None
+
+
+class PushKeysIn(BaseModel):
+    p256dh: str = Field(..., min_length=10, max_length=256)
+    auth: str = Field(..., min_length=8, max_length=128)
+
+
+class PushSubscribeIn(BaseModel):
+    device_id: str = Field(..., min_length=2, max_length=128)
+    endpoint: str = Field(..., min_length=10, max_length=2048)
+    keys: PushKeysIn
+    timezone: str = Field(default="Europe/Istanbul", min_length=2, max_length=64)
+    preferred_hour: int = Field(default=10, ge=0, le=23)
+
+
+class PushUnsubscribeIn(BaseModel):
+    device_id: str = Field(..., min_length=2, max_length=128)
+    endpoint: str | None = Field(default=None, max_length=2048)
+
+
+class PushStatusOut(BaseModel):
+    subscribed: bool
+    enabled: bool
+    preferred_hour: int
+    timezone: str
+    last_notified_date: str | None = None
+
+
+class PushTestIn(BaseModel):
+    device_id: str = Field(..., min_length=2, max_length=128)
+
+
+class PushTestOut(BaseModel):
+    sent: bool
+    detail: str
+
+
+class PushDispatchOut(BaseModel):
+    checked: int
+    sent: int
+    skipped_notified: int
+    skipped_early: int
+    skipped_solved: int
+    removed_gone: int
+    errors: int

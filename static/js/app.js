@@ -800,7 +800,239 @@
         }
       } catch (_) {}
     }
+    loadPushState();
   }
+
+  // Live catalog badge (word count & language count)
+  async function loadCatalogBadge() {
+    const el = document.getElementById('catalogBadge');
+    if (!el || !navigator.onLine) return;
+    try {
+      const [hRes, lRes] = await Promise.all([
+        fetch('/health'),
+        fetch('/api/v1/languages'),
+      ]);
+      if (!hRes.ok) return;
+      const health = await hRes.json();
+      const langs = lRes.ok ? await lRes.json() : [];
+      const wc = Number(health.word_count || 0).toLocaleString('tr-TR');
+      el.textContent = langs.length ? `${wc} kelime · ${langs.length} dil` : `${wc} kelime`;
+      el.classList.remove('hidden');
+    } catch (_) {}
+  }
+
+  // Web Push (strictly once-daily reminder)
+  function urlBase64ToUint8Array(base64String) {
+    const padding = '='.repeat((4 - (base64String.length % 4)) % 4);
+    const base64 = (base64String + padding).replace(/-/g, '+').replace(/_/g, '/');
+    const rawData = atob(base64);
+    const out = new Uint8Array(rawData.length);
+    for (let i = 0; i < rawData.length; i++) out[i] = rawData.charCodeAt(i);
+    return out;
+  }
+
+  function detectTimezone() {
+    try {
+      return Intl.DateTimeFormat().resolvedOptions().timeZone || 'Europe/Istanbul';
+    } catch (_) {
+      return 'Europe/Istanbul';
+    }
+  }
+
+  function formatHour(h) {
+    return `${String(Number(h) || 10).padStart(2, '0')}:00`;
+  }
+
+  async function loadPushState() {
+    const toggle = document.getElementById('pushToggle');
+    const hourSel = document.getElementById('pushHourSelect');
+    const note = document.getElementById('pushStatusNote');
+    const testBtn = document.getElementById('pushTestBtn');
+    if (!toggle || !hourSel || !note) return;
+
+    if (isIosSafari()) {
+      toggle.checked = false;
+      toggle.disabled = true;
+      hourSel.disabled = true;
+      if (testBtn) testBtn.classList.add('hidden');
+      note.textContent = 'iPhone / iPad\'de günlük bildirim için önce Safari\'de Paylaş → “Ana Ekrana Ekle” ile uygulamayı kurup ana ekrandan açmalısın.';
+      return;
+    }
+
+    if (!('serviceWorker' in navigator) || !('PushManager' in window) || !('Notification' in window)) {
+      toggle.checked = false;
+      toggle.disabled = true;
+      hourSel.disabled = true;
+      if (testBtn) testBtn.classList.add('hidden');
+      note.textContent = 'Bu tarayıcı Web Push bildirimlerini desteklemiyor (veya HTTPS bağlantısı gerekli).';
+      return;
+    }
+
+    if (Notification.permission === 'denied') {
+      toggle.checked = false;
+      toggle.disabled = true;
+      hourSel.disabled = true;
+      if (testBtn) testBtn.classList.add('hidden');
+      note.textContent = 'Tarayıcıda bildirim izni engellenmiş. Site ayarlarından bildirimlere izin verdikten sonra tekrar açabilirsin.';
+      return;
+    }
+
+    toggle.disabled = false;
+    hourSel.disabled = false;
+
+    if (!navigator.onLine) {
+      note.textContent = 'Bildirim ayarlarını değiştirmek için internet bağlantısı gerekir.';
+      return;
+    }
+
+    try {
+      const [keyRes, stRes] = await Promise.all([
+        fetch('/api/v1/push/vapid-public-key'),
+        fetch(`/api/v1/push/status/${encodeURIComponent(state.deviceId)}`),
+      ]);
+      const keyData = keyRes.ok ? await keyRes.json() : { enabled: false };
+      if (!keyData.enabled || !keyData.public_key) {
+        toggle.checked = false;
+        toggle.disabled = true;
+        if (testBtn) testBtn.classList.add('hidden');
+        note.textContent = 'Sunucuda Web Push servisi henüz etkinleştirilmemiş.';
+        return;
+      }
+
+      const st = stRes.ok ? await stRes.json() : { subscribed: false, enabled: false, preferred_hour: 10 };
+      const reg = await navigator.serviceWorker.ready;
+      const browserSub = await reg.pushManager.getSubscription();
+      const active = Boolean(st.subscribed && st.enabled && browserSub);
+
+      toggle.checked = active;
+      hourSel.value = String(st.preferred_hour != null ? st.preferred_hour : 10);
+      if (testBtn) testBtn.classList.toggle('hidden', !active);
+      note.textContent = active
+        ? `Aktif — her gün ${formatHour(st.preferred_hour)} sonrası en fazla 1 kez hatırlatma gönderilir.`
+        : 'Kapalı — açtığında günde yalnızca 1 kez günlük yarışma hatırlatması alırsın.';
+    } catch (_) {
+      note.textContent = 'Bildirim durumu şu an kontrol edilemedi.';
+    }
+  }
+
+  async function subscribeCurrentDevice(preferredHour) {
+    const keyRes = await fetch('/api/v1/push/vapid-public-key');
+    if (!keyRes.ok) throw new Error('VAPID anahtarı alınamadı');
+    const keyData = await keyRes.json();
+    if (!keyData.enabled || !keyData.public_key) {
+      throw new Error('Sunucuda Web Push aktif değil');
+    }
+
+    const perm = await Notification.requestPermission();
+    if (perm !== 'granted') {
+      throw new Error('Bildirim izni verilmedi');
+    }
+
+    const reg = await navigator.serviceWorker.ready;
+    let sub = await reg.pushManager.getSubscription();
+    if (!sub) {
+      sub = await reg.pushManager.subscribe({
+        userVisibleOnly: true,
+        applicationServerKey: urlBase64ToUint8Array(keyData.public_key),
+      });
+    }
+    const subJson = sub.toJSON();
+    const res = await fetch('/api/v1/push/subscribe', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        device_id: state.deviceId,
+        endpoint: subJson.endpoint,
+        keys: {
+          p256dh: subJson.keys.p256dh,
+          auth: subJson.keys.auth,
+        },
+        timezone: detectTimezone(),
+        preferred_hour: Number(preferredHour),
+      }),
+    });
+    if (!res.ok) throw new Error('Abonelik kaydedilemedi');
+    return res.json();
+  }
+
+  async function onPushToggleChange() {
+    const toggle = document.getElementById('pushToggle');
+    const hourSel = document.getElementById('pushHourSelect');
+    const testBtn = document.getElementById('pushTestBtn');
+    const note = document.getElementById('pushStatusNote');
+    if (!toggle || !hourSel) return;
+
+    toggle.disabled = true;
+    try {
+      if (toggle.checked) {
+        const saved = await subscribeCurrentDevice(hourSel.value);
+        if (testBtn) testBtn.classList.remove('hidden');
+        if (note) {
+          note.textContent = `Aktif — her gün ${formatHour(saved.preferred_hour)} sonrası en fazla 1 kez hatırlatma gönderilir.`;
+        }
+        showToast('Günlük bildirim açıldı (günde en fazla 1).');
+      } else {
+        const reg = await navigator.serviceWorker.ready;
+        const sub = await reg.pushManager.getSubscription();
+        const endpoint = sub ? sub.endpoint : null;
+        if (sub) {
+          try { await sub.unsubscribe(); } catch (_) {}
+        }
+        await fetch('/api/v1/push/unsubscribe', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ device_id: state.deviceId, endpoint }),
+        });
+        if (testBtn) testBtn.classList.add('hidden');
+        if (note) note.textContent = 'Kapalı — bildirim aboneliğin kaldırıldı.';
+        showToast('Günlük bildirim kapatıldı.');
+      }
+    } catch (err) {
+      toggle.checked = false;
+      if (testBtn) testBtn.classList.add('hidden');
+      showToast(err && err.message ? err.message : 'Bildirim ayarı güncellenemedi.');
+      await loadPushState();
+    } finally {
+      toggle.disabled = false;
+    }
+  }
+  window.onPushToggleChange = onPushToggleChange;
+
+  async function onPushHourChange() {
+    const toggle = document.getElementById('pushToggle');
+    const hourSel = document.getElementById('pushHourSelect');
+    if (!toggle || !toggle.checked || !hourSel) return;
+    try {
+      const saved = await subscribeCurrentDevice(hourSel.value);
+      const note = document.getElementById('pushStatusNote');
+      if (note) {
+        note.textContent = `Aktif — her gün ${formatHour(saved.preferred_hour)} sonrası en fazla 1 kez hatırlatma gönderilir.`;
+      }
+      showToast(`Hatırlatma saati ${formatHour(saved.preferred_hour)} olarak güncellendi.`);
+    } catch (_) {
+      showToast('Saat güncellenemedi.');
+    }
+  }
+  window.onPushHourChange = onPushHourChange;
+
+  async function sendTestPush() {
+    const btn = document.getElementById('pushTestBtn');
+    if (btn) btn.disabled = true;
+    try {
+      const res = await fetch('/api/v1/push/test', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ device_id: state.deviceId }),
+      });
+      const data = await res.json();
+      showToast(data.detail || (res.ok ? 'Test bildirimi gönderildi!' : 'Gönderilemedi.'));
+    } catch (_) {
+      showToast('Test bildirimi gönderilemedi.');
+    } finally {
+      if (btn) btn.disabled = false;
+    }
+  }
+  window.sendTestPush = sendTestPush;
 
   // Install prompt & iOS guidance
   function isIosSafari() {
@@ -950,6 +1182,7 @@
 
     if (navigator.onLine) {
       flushPendingScores();
+      loadCatalogBadge();
     }
   }
 

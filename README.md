@@ -10,6 +10,7 @@ Android, iOS (iPhone/iPad) ve masaüstü tarayıcılarda kurularak oynanabilen *
   - Eskimiş beyaz (`#f6f1e7`) kâğıt tasarım + Google Fonts (`Lora`, `Source Sans 3`, `IBM Plex Mono`)
   - **4 Sekmeli Mobil Arayüz**: **Oyna** (Günlük Yarışma + 5 serbest mod + 50:50 ipucu + Wordle tarzı emoji paylaşımı), **Sözlük** (1.000 kelimelik arama & filtre), **Sıralama** (Günlük / Haftalık / Tüm Zamanlar) ve **Profil** (Seri / Streak istatistikleri, çevrimdışı paket yönetimi, ses/titreşim tercihleri)
   - **Çevrimdışı Çalışma**: Service Worker (`/sw.js`) + IndexedDB önbelleği sayesinde 1.000 kelimenin tamamı internetsiz oynanabilir; çevrimdışı skorlar internet gelince otomatik senkronize olur.
+  - **Günlük Bildirim (Günde 1 — Web Push / VAPID)**: Profil sekmesinden saat seçilerek açılabilir; VAPID anahtarları ortam değişkeniyle verilmezse otomatik üretilip PostgreSQL'de saklanır. Her kullanıcıya yerel saatine göre günde en fazla 1 kez gönderilir ve bugünkü yarışmayı zaten çözenlere gönderilmez.
 - **5 Oyun Modu**:
   - `origin`: *"Hangi dilden geçmiştir?"*
   - `year`: *"İlk kez hangi dönemde görülmüştür?"*

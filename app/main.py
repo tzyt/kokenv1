@@ -2,8 +2,9 @@
 
 from __future__ import annotations
 
+import asyncio
 from collections.abc import AsyncIterator, Generator
-from contextlib import asynccontextmanager
+from contextlib import asynccontextmanager, suppress
 import datetime
 from pathlib import Path
 import threading
@@ -17,10 +18,25 @@ from sqlalchemy import Engine, func, or_, select, update
 from sqlalchemy.orm import Session, sessionmaker
 
 from . import __version__
-from .config import ADMIN_API_KEY, DATABASE_URL, SEED_FILE
+from .config import (
+    ADMIN_API_KEY,
+    DATABASE_URL,
+    PUSH_CHECK_INTERVAL_SECONDS,
+    SEED_FILE,
+    VAPID_PRIVATE_KEY,
+    VAPID_PUBLIC_KEY,
+    VAPID_SUBJECT,
+)
 from .database import build_engine, build_session_factory, get_db_dependency, init_db
-from .models import ScoreEntry, Word, tr_lower
+from .models import PushSubscription, ScoreEntry, Word, tr_lower
 from .playground import PLAYGROUND_HTML
+from .push import (
+    VapidConfig,
+    dispatch_due_notifications,
+    ensure_vapid_config,
+    normalize_timezone,
+    send_web_push,
+)
 from .quiz import check_answer, generate_daily_quiz, generate_quiz
 from .schemas import (
     CategoryCount,
@@ -34,9 +50,16 @@ from .schemas import (
     PlayerNameOut,
     PlayerNameUpdate,
     PlayerStatsOut,
+    PushDispatchOut,
+    PushStatusOut,
+    PushSubscribeIn,
+    PushTestIn,
+    PushTestOut,
+    PushUnsubscribeIn,
     RandomQuizOut,
     ScoreCreate,
     ScoreOut,
+    VapidPublicKeyOut,
     WordCreate,
     WordDeleteOut,
     WordListOut,
@@ -77,6 +100,7 @@ def create_app(
     database_url: str | None = None,
     seed_file: Path | None = None,
     admin_api_key: str | None = None,
+    enable_push_scheduler: bool = True,
 ) -> FastAPI:
     """Application factory enabling clean testing with isolated databases."""
     resolved_url = database_url or DATABASE_URL
@@ -89,6 +113,7 @@ def create_app(
 
     cache_lock = threading.Lock()
     cached_words: list[dict[str, Any]] | None = None
+    vapid_holder: dict[str, VapidConfig | None] = {"cfg": None}
 
     def get_cached_words(db: Session) -> list[dict[str, Any]]:
         nonlocal cached_words
@@ -115,12 +140,37 @@ def create_app(
                 detail="Gecersiz veya eksik X-API-Key.",
             )
 
+    async def _push_scheduler_loop() -> None:
+        while True:
+            try:
+                await asyncio.to_thread(
+                    dispatch_due_notifications,
+                    session_factory,
+                    vapid_holder["cfg"],
+                )
+            except Exception:  # noqa: BLE001
+                pass
+            await asyncio.sleep(PUSH_CHECK_INTERVAL_SECONDS)
+
     @asynccontextmanager
     async def lifespan(_app: FastAPI) -> AsyncIterator[None]:
         init_db(engine, session_factory, resolved_seed)
         with session_factory() as db:
             get_cached_words(db)
+        vapid_holder["cfg"] = ensure_vapid_config(
+            session_factory,
+            VAPID_PUBLIC_KEY,
+            VAPID_PRIVATE_KEY,
+            VAPID_SUBJECT,
+        )
+        scheduler_task: asyncio.Task[None] | None = None
+        if enable_push_scheduler and vapid_holder["cfg"] is not None:
+            scheduler_task = asyncio.create_task(_push_scheduler_loop())
         yield
+        if scheduler_task is not None:
+            scheduler_task.cancel()
+            with suppress(asyncio.CancelledError):
+                await scheduler_task
         invalidate_word_cache()
         engine.dispose()
 
@@ -679,6 +729,156 @@ def create_app(
             "updated_scores": int(res.rowcount or 0),
         }
 
+    @application.get("/api/v1/push/vapid-public-key", response_model=VapidPublicKeyOut)
+    def push_vapid_public_key() -> dict[str, Any]:
+        cfg = vapid_holder["cfg"]
+        return {
+            "enabled": cfg is not None,
+            "public_key": cfg.public_key if cfg is not None else None,
+        }
+
+    @application.get("/api/v1/push/status/{device_id}", response_model=PushStatusOut)
+    def push_status(device_id: str, db: Session = Depends(get_db)) -> dict[str, Any]:
+        sub = db.scalar(
+            select(PushSubscription)
+            .where(PushSubscription.device_id == device_id.strip())
+            .order_by(PushSubscription.updated_at.desc(), PushSubscription.id.desc())
+        )
+        if sub is None:
+            return {
+                "subscribed": False,
+                "enabled": False,
+                "preferred_hour": 10,
+                "timezone": "Europe/Istanbul",
+                "last_notified_date": None,
+            }
+        return {
+            "subscribed": True,
+            "enabled": bool(sub.enabled),
+            "preferred_hour": int(sub.preferred_hour),
+            "timezone": sub.timezone,
+            "last_notified_date": sub.last_notified_date,
+        }
+
+    @application.post(
+        "/api/v1/push/subscribe",
+        response_model=PushStatusOut,
+        status_code=status.HTTP_201_CREATED,
+    )
+    def push_subscribe(payload: PushSubscribeIn, db: Session = Depends(get_db)) -> dict[str, Any]:
+        clean_device = payload.device_id.strip()
+        clean_endpoint = payload.endpoint.strip()
+        clean_tz = normalize_timezone(payload.timezone)
+        now_utc = datetime.datetime.now(datetime.timezone.utc)
+
+        existing = db.scalar(
+            select(PushSubscription).where(PushSubscription.endpoint == clean_endpoint)
+        )
+        if existing is not None:
+            existing.device_id = clean_device
+            existing.p256dh = payload.keys.p256dh.strip()
+            existing.auth = payload.keys.auth.strip()
+            existing.timezone = clean_tz
+            existing.preferred_hour = int(payload.preferred_hour)
+            existing.enabled = True
+            existing.updated_at = now_utc
+            sub = existing
+        else:
+            # Remove stale endpoints for the same device so a device never gets duplicate notifications
+            stale = db.scalars(
+                select(PushSubscription).where(PushSubscription.device_id == clean_device)
+            ).all()
+            for old in stale:
+                db.delete(old)
+            sub = PushSubscription(
+                device_id=clean_device,
+                endpoint=clean_endpoint,
+                p256dh=payload.keys.p256dh.strip(),
+                auth=payload.keys.auth.strip(),
+                timezone=clean_tz,
+                preferred_hour=int(payload.preferred_hour),
+                enabled=True,
+                created_at=now_utc,
+                updated_at=now_utc,
+            )
+            db.add(sub)
+        db.commit()
+        db.refresh(sub)
+        return {
+            "subscribed": True,
+            "enabled": bool(sub.enabled),
+            "preferred_hour": int(sub.preferred_hour),
+            "timezone": sub.timezone,
+            "last_notified_date": sub.last_notified_date,
+        }
+
+    @application.post("/api/v1/push/unsubscribe", response_model=PushStatusOut)
+    def push_unsubscribe(
+        payload: PushUnsubscribeIn,
+        db: Session = Depends(get_db),
+    ) -> dict[str, Any]:
+        stmt = select(PushSubscription).where(
+            PushSubscription.device_id == payload.device_id.strip()
+        )
+        if payload.endpoint:
+            stmt = stmt.where(PushSubscription.endpoint == payload.endpoint.strip())
+        rows = db.scalars(stmt).all()
+        for row in rows:
+            db.delete(row)
+        db.commit()
+        return {
+            "subscribed": False,
+            "enabled": False,
+            "preferred_hour": 10,
+            "timezone": "Europe/Istanbul",
+            "last_notified_date": None,
+        }
+
+    @application.post("/api/v1/push/test", response_model=PushTestOut)
+    def push_test(payload: PushTestIn, db: Session = Depends(get_db)) -> dict[str, Any]:
+        cfg = vapid_holder["cfg"]
+        if cfg is None:
+            raise HTTPException(
+                status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+                detail="Web Push sunucuda aktif degil.",
+            )
+        sub = db.scalar(
+            select(PushSubscription)
+            .where(
+                PushSubscription.device_id == payload.device_id.strip(),
+                PushSubscription.enabled.is_(True),
+            )
+            .order_by(PushSubscription.updated_at.desc(), PushSubscription.id.desc())
+        )
+        if sub is None:
+            raise HTTPException(
+                status_code=status.HTTP_404_NOT_FOUND,
+                detail="Bu cihaz icin aktif bildirim aboneligi bulunamadi.",
+            )
+        res = send_web_push(
+            sub,
+            cfg,
+            title="Köken — Bildirimler Aktif!",
+            body="Her gün seçtiğin saatte en fazla 1 günlük yarışma hatırlatması alacaksın.",
+            url="/",
+            tag="koken-test",
+        )
+        if res == "gone":
+            db.delete(sub)
+            db.commit()
+            return {"sent": False, "detail": "Abonelik süresi dolmuş; lütfen tekrar açın."}
+        if res != "sent":
+            return {"sent": False, "detail": "Bildirim şu an iletilemedi."}
+        return {"sent": True, "detail": "Test bildirimi gönderildi!"}
+
+    @application.post(
+        "/api/v1/push/dispatch-daily",
+        response_model=PushDispatchOut,
+        dependencies=[Depends(require_admin)],
+    )
+    def push_dispatch_daily() -> dict[str, int]:
+        return dispatch_due_notifications(session_factory, vapid_holder["cfg"])
+
     @application.get(
         "/api/v1/export",
         response_model=ExportOut,
@@ -687,6 +887,9 @@ def create_app(
     def export_words(db: Session = Depends(get_db)) -> dict[str, Any]:
         words = get_cached_words(db)
         return {"version": __version__, "count": len(words), "words": words}
+
+    application.state.session_factory = session_factory
+    application.state.vapid_holder = vapid_holder
 
     return application
 

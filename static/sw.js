@@ -1,11 +1,11 @@
-const CACHE_NAME = 'koken-pwa-v8';
+const CACHE_NAME = 'koken-pwa-v9';
 const APP_SHELL = [
   '/',
   '/manifest.webmanifest',
-  '/static/css/app.css?v=8',
-  '/static/js/offline.js?v=8',
-  '/static/js/audio.js?v=8',
-  '/static/js/app.js?v=8',
+  '/static/css/app.css?v=9',
+  '/static/js/offline.js?v=9',
+  '/static/js/audio.js?v=9',
+  '/static/js/app.js?v=9',
   '/static/icons/icon-192.png',
   '/static/icons/icon-512.png',
   '/static/icons/icon.svg',
@@ -22,6 +22,46 @@ self.addEventListener('activate', (event) => {
     caches.keys()
       .then((keys) => Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
+  );
+});
+
+self.addEventListener('push', (event) => {
+  let data = {};
+  if (event.data) {
+    try {
+      data = event.data.json();
+    } catch (_) {
+      data = { body: event.data.text() };
+    }
+  }
+  const title = data.title || 'Köken — Günün 10 Kelimesi Hazır!';
+  const options = {
+    body: data.body || 'Günlük kelime kökeni yarışması seni bekliyor.',
+    icon: '/static/icons/icon-192.png',
+    badge: '/static/icons/icon-192.png',
+    tag: data.tag || 'koken-daily',
+    renotify: false,
+    data: { url: data.url || '/' },
+  };
+  event.waitUntil(self.registration.showNotification(title, options));
+});
+
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  const targetUrl = (event.notification.data && event.notification.data.url) || '/';
+  event.waitUntil(
+    self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((clientsList) => {
+      for (const client of clientsList) {
+        if ('focus' in client) {
+          client.navigate(targetUrl).catch(() => {});
+          return client.focus();
+        }
+      }
+      if (self.clients.openWindow) {
+        return self.clients.openWindow(targetUrl);
+      }
+      return undefined;
+    })
   );
 });
 

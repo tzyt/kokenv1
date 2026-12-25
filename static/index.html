@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Lora:ital,wght@0,600;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/static/css/app.css?v=8" />
+  <link rel="stylesheet" href="/static/css/app.css?v=9" />
 </head>
 <body>
   <div class="app-shell">
@@ -63,7 +63,10 @@
         <article class="hero-card">
           <div class="hero-eyebrow">
             <span>GÜNÜN YARIŞMASI</span>
-            <span id="dailyDateBadge" class="mono-tag">—</span>
+            <div class="hero-tags">
+              <span id="catalogBadge" class="mono-tag hidden">—</span>
+              <span id="dailyDateBadge" class="mono-tag">—</span>
+            </div>
           </div>
           <h1 class="hero-title">Her gün herkese aynı 10 kelime</h1>
           <p class="hero-desc" id="dailyStatusText">Köken dilleri, giriş dönemleri ve etimoloji hikâyeleriyle günlük serini başlat.</p>
@@ -223,6 +226,33 @@
         </div>
 
         <div class="card">
+          <h2>Günlük Bildirim (Günde 1)</h2>
+          <p class="muted-p">Günün yarışması için günde en fazla 1 hatırlatma al. Bugünkü yarışmayı zaten çözdüysen bildirim gönderilmez.</p>
+          <div class="toggle-row">
+            <span>Günlük Hatırlatma</span>
+            <input id="pushToggle" type="checkbox" onchange="onPushToggleChange()" />
+          </div>
+          <div class="toggle-row" id="pushHourRow">
+            <span>Hatırlatma Saati</span>
+            <select id="pushHourSelect" class="hour-select" onchange="onPushHourChange()">
+              <option value="8">08:00</option>
+              <option value="9">09:00</option>
+              <option value="10" selected>10:00</option>
+              <option value="11">11:00</option>
+              <option value="12">12:00</option>
+              <option value="13">13:00</option>
+              <option value="14">14:00</option>
+              <option value="16">16:00</option>
+              <option value="18">18:00</option>
+              <option value="20">20:00</option>
+              <option value="21">21:00</option>
+            </select>
+          </div>
+          <p id="pushStatusNote" class="push-note">Kontrol ediliyor...</p>
+          <button type="button" id="pushTestBtn" class="btn-secondary btn-sm hidden" onclick="sendTestPush()">Test Bildirimi Gönder</button>
+        </div>
+
+        <div class="card">
           <h2>Uygulamayı Cihaza Kur</h2>
           <p class="muted-p">Köken'i telefonunun veya bilgisayarının ana ekranına ekleyerek tam ekran uygulama gibi oynayabilirsin.</p>
           <div class="stack-btns">
@@ -294,8 +324,8 @@
 
   <div id="toast" class="toast hidden"></div>
 
-  <script src="/static/js/offline.js?v=8"></script>
-  <script src="/static/js/audio.js?v=8"></script>
-  <script src="/static/js/app.js?v=8"></script>
+  <script src="/static/js/offline.js?v=9"></script>
+  <script src="/static/js/audio.js?v=9"></script>
+  <script src="/static/js/app.js?v=9"></script>
 </body>
 </html>

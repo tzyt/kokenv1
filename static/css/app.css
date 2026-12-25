@@ -643,6 +643,23 @@ input:focus, select:focus { outline: 2px solid rgba(140, 59, 43, 0.25); border-c
   background: transparent;
   border: none;
 }
+.hero-tags { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.hour-select {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 13.5px;
+  padding: 6px 10px;
+  min-height: 36px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+}
+.push-note {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 10px 0 8px;
+  line-height: 1.45;
+}
 .dev-links { display: flex; gap: 14px; margin-top: 12px; flex-wrap: wrap; }
 .dev-links a { color: var(--accent); font-weight: 700; font-size: 14px; text-decoration: none; }
 
