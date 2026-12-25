@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Lora:ital,wght@0,600;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/static/css/app.css?v=9" />
+  <link rel="stylesheet" href="/static/css/app.css?v=10" />
 </head>
 <body>
   <div class="app-shell">
@@ -133,14 +133,9 @@
         </div>
 
         <article class="quiz-card">
-          <div class="question-hero">
-            <div class="quiz-meta-row">
-              <span id="qCatTag" class="arch-tag">Kategori</span>
-              <span id="qDiffTag" class="arch-tag">Seviye</span>
-            </div>
-            <p id="qPrompt" class="q-prompt"></p>
+          <div id="questionHero" class="question-hero">
             <h2 id="qWord" class="q-word"></h2>
-            <p id="qMeaning" class="q-meaning"></p>
+            <p id="qPrompt" class="q-prompt"></p>
           </div>
 
           <div id="qOptions" class="options-grid"></div>
@@ -324,8 +319,8 @@
 
   <div id="toast" class="toast hidden"></div>
 
-  <script src="/static/js/offline.js?v=9"></script>
-  <script src="/static/js/audio.js?v=9"></script>
-  <script src="/static/js/app.js?v=9"></script>
+  <script src="/static/js/offline.js?v=10"></script>
+  <script src="/static/js/audio.js?v=10"></script>
+  <script src="/static/js/app.js?v=10"></script>
 </body>
 </html>

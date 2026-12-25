@@ -469,15 +469,32 @@
     document.getElementById('quizScoreLabel').textContent = String(qz.score);
     document.getElementById('quizStreakLabel').textContent = qz.streak > 1 ? `Seri x${qz.streak}` : '';
 
-    document.getElementById('qCatTag').textContent = q.kategori;
-    document.getElementById('qDiffTag').textContent = q.zorluk === 1 ? 'Kolay' : q.zorluk === 2 ? 'Orta' : 'Zor';
-
-    document.getElementById('qPrompt').textContent = q.prompt;
+    const heroEl = document.getElementById('questionHero');
+    const wordEl = document.getElementById('qWord');
+    const promptEl = document.getElementById('qPrompt');
     const singleWord = q.mode === 'origin' || q.mode === 'year';
-    document.getElementById('qWord').textContent = singleWord ? q.kelime : '4 Kelimeyi İncele';
-    document.getElementById('qMeaning').textContent = singleWord
-      ? `Anlam: ${q.anlam}`
-      : (q.mode === 'odd_one_out' ? q.anlam : 'Türkçeye en erken dönemde giren kelimeyi seç.');
+
+    if (singleWord) {
+      wordEl.textContent = q.kelime;
+      wordEl.classList.remove('is-question');
+      promptEl.textContent = q.mode === 'year'
+        ? 'Türkçeye ne zaman girdi?'
+        : 'Hangi dilden geldi?';
+      promptEl.classList.remove('hidden');
+    } else {
+      wordEl.textContent = q.mode === 'odd_one_out'
+        ? 'Hangisinin kökeni farklı?'
+        : 'Hangisi daha eski?';
+      wordEl.classList.add('is-question');
+      promptEl.textContent = '';
+      promptEl.classList.add('hidden');
+    }
+
+    if (heroEl) {
+      heroEl.classList.remove('q-pop');
+      void heroEl.offsetWidth;
+      heroEl.classList.add('q-pop');
+    }
 
     document.getElementById('etymologyCard').classList.add('hidden');
     const optsEl = document.getElementById('qOptions');
@@ -487,7 +504,7 @@
       btn.type = 'button';
       btn.className = 'opt-btn';
       btn.dataset.value = opt;
-      btn.innerHTML = `<span class="opt-num">${i + 1}</span><span>${opt}</span>`;
+      btn.innerHTML = `<span class="opt-num">${i + 1}</span><span class="opt-label">${opt}</span>`;
       btn.onclick = () => submitOption(btn, opt);
       optsEl.appendChild(btn);
     });

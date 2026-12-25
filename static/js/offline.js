@@ -135,12 +135,12 @@
     if (qMode === 'year') {
       correct = yearBucket(word.giris_yili);
       pool = YEAR_BUCKETS.filter((b) => b !== correct);
-      prompt = `'${word.kelime}' kelimesi Türkçede ilk kez hangi dönemde görülmüştür?`;
+      prompt = `'${word.kelime}' Türkçeye ne zaman girdi?`;
     } else {
       qMode = 'origin';
       correct = word.koken_dil;
       pool = allLangs.filter((l) => l !== correct);
-      prompt = `'${word.kelime}' kelimesi Türkçeye hangi dilden geçmiştir?`;
+      prompt = `'${word.kelime}' hangi dilden geldi?`;
     }
     const options = shuffle([correct, ...sample(pool, 3, rng)], rng);
     return {
@@ -180,9 +180,9 @@
     return {
       word_id: oddWord.id,
       mode: 'odd_one_out',
-      prompt: 'Aşağıdaki 4 kelimeden hangisi köken dili bakımından diğerlerinden FARKLIDIR?',
+      prompt: 'Hangisinin kökeni farklı?',
       kelime: oddWord.kelime,
-      anlam: '3 kelime aynı köken dilinden, 1 kelime farklı bir dilden.',
+      anlam: '',
       options: group.map((w) => w.kelime),
       correct_option: oddWord.kelime,
       koken_dil: oddWord.koken_dil,
@@ -221,7 +221,7 @@
         return {
           word_id: oldest.id,
           mode: 'older',
-          prompt: 'Aşağıdaki 4 kelimeden hangisi Türkçeye EN ESKİ dönemde girmiştir?',
+          prompt: 'Hangisi daha eski?',
           kelime: oldest.kelime,
           anlam: oldest.anlam,
           options: mixed.map((w) => w.kelime),

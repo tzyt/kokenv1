@@ -60,7 +60,7 @@ def _build_origin_or_year(
         correct = year_bucket(int(word["giris_yili"]))
         pool = [b for b in YEAR_BUCKETS if b != correct]
         distractors = rng.sample(pool, 3)
-        prompt = f"'{word['kelime']}' kelimesi Türkçede ilk kez hangi dönemde görülmüştür?"
+        prompt = f"'{word['kelime']}' Türkçeye ne zaman girdi?"
     else:
         q_mode = "origin"
         correct = word["koken_dil"]
@@ -68,7 +68,7 @@ def _build_origin_or_year(
         if len(pool) < 3:
             pool = sorted({"Türkçe", "Arapça", "Farsça", "Fransızca", "İtalyanca", "Yunanca"} - {correct})
         distractors = rng.sample(pool, 3)
-        prompt = f"'{word['kelime']}' kelimesi Türkçeye hangi dilden geçmiştir?"
+        prompt = f"'{word['kelime']}' hangi dilden geldi?"
 
     options = [correct, *distractors]
     rng.shuffle(options)
@@ -115,9 +115,9 @@ def _build_odd_one_out(
     return {
         "word_id": odd_word["id"],
         "mode": "odd_one_out",
-        "prompt": "Aşağıdaki 4 kelimeden hangisi köken dili bakımından diğerlerinden FARKLIDIR?",
+        "prompt": "Hangisinin kökeni farklı?",
         "kelime": odd_word["kelime"],
-        "anlam": "3 kelime aynı köken dilinden, 1 kelime farklı bir dilden.",
+        "anlam": "",
         "options": options,
         "correct_option": None if hide_answers else odd_word["kelime"],
         "koken_dil": odd_word["koken_dil"],
@@ -167,7 +167,7 @@ def _build_older(
             return {
                 "word_id": oldest["id"],
                 "mode": "older",
-                "prompt": "Aşağıdaki 4 kelimeden hangisi Türkçeye EN ESKİ dönemde girmiştir?",
+                "prompt": "Hangisi daha eski?",
                 "kelime": oldest["kelime"],
                 "anlam": oldest["anlam"],
                 "options": [w["kelime"] for w in group],
