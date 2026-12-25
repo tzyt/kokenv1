@@ -1,11 +1,11 @@
-const CACHE_NAME = 'koken-pwa-v10';
+const CACHE_NAME = 'koken-pwa-v11';
 const APP_SHELL = [
   '/',
   '/manifest.webmanifest',
-  '/static/css/app.css?v=10',
-  '/static/js/offline.js?v=10',
-  '/static/js/audio.js?v=10',
-  '/static/js/app.js?v=10',
+  '/static/css/app.css?v=11',
+  '/static/js/offline.js?v=11',
+  '/static/js/audio.js?v=11',
+  '/static/js/app.js?v=11',
   '/static/icons/icon-192.png',
   '/static/icons/icon-512.png',
   '/static/icons/icon.svg',

@@ -17,6 +17,53 @@
     daily: 'GÜNÜN YARIŞMASI',
   };
 
+  const LANG_COLORS = {
+    'Türkçe': '#b8292f',
+    'Arapça': '#0f766e',
+    'Farsça': '#7c3aed',
+    'Fransızca': '#1d4ed8',
+    'İngilizce': '#0369a1',
+    'İtalyanca': '#15803d',
+    'Yunanca': '#0284c7',
+    'Latince': '#9333ea',
+    'Almanca': '#b45309',
+    'Rusça': '#be123c',
+    'Moğolca': '#a16207',
+    'Ermenice': '#9a3412',
+    'İspanyolca': '#c2410c',
+    'Macarca': '#047857',
+    'Bulgarca': '#4d7c0f',
+    'Japonca': '#be185d',
+    'Çince': '#b91c1c',
+    'Slavca': '#4338ca',
+    'Kürtçe': '#0e7490',
+    'Soğdca': '#6d28d9',
+  };
+
+  const LANG_HIGHLIGHT_RE = new RegExp(
+    '(' + Object.keys(LANG_COLORS).sort((a, b) => b.length - a.length).join('|') + ')',
+    'g'
+  );
+
+  function escapeHtml(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function langColor(lang) {
+    return LANG_COLORS[lang] || '#8c3b2b';
+  }
+
+  function highlightLanguagesHtml(text) {
+    return escapeHtml(text).replace(LANG_HIGHLIGHT_RE, (m) => {
+      const c = langColor(m);
+      return `<strong class="lang-inline" style="color:${c};">${m}</strong>`;
+    });
+  }
+
   function getOrCreateDeviceId() {
     let id = localStorage.getItem(LS_DEVICE);
     if (!id) {
@@ -504,7 +551,12 @@
       btn.type = 'button';
       btn.className = 'opt-btn';
       btn.dataset.value = opt;
-      btn.innerHTML = `<span class="opt-num">${i + 1}</span><span class="opt-label">${opt}</span>`;
+      const c = LANG_COLORS[opt];
+      if (c) {
+        btn.classList.add('has-lang');
+        btn.style.setProperty('--lang-c', c);
+      }
+      btn.innerHTML = `<span class="opt-num">${i + 1}</span><span class="opt-label">${escapeHtml(opt)}</span>`;
       btn.onclick = () => submitOption(btn, opt);
       optsEl.appendChild(btn);
     });
@@ -563,25 +615,31 @@
     document.getElementById('quizScoreLabel').textContent = String(qz.score);
     document.getElementById('quizStreakLabel').textContent = qz.streak > 1 ? `Seri x${qz.streak}` : '';
 
-    // Fill compact archival etymology card (no example sentence, fits without scroll)
+    // Fill compact archival etymology card with bold colored language highlights
     const verdict = document.getElementById('etymVerdict');
     verdict.textContent = isCorrect ? '✓ Doğru!' : '✕ Yanlış!';
     verdict.className = `verdict-pill ${isCorrect ? 'ok' : 'err'}`;
-    const origPart = q.orijinal && q.orijinal !== '—' ? ` (${q.orijinal})` : '';
-    const yearPart = q.giris_yili ? ` · ${q.giris_yili}` : '';
-    document.getElementById('etymSummary').textContent = `${q.koken_dil}${origPart}${yearPart}`;
-    document.getElementById('etymDesc').textContent = q.aciklama;
+    const lc = langColor(q.koken_dil);
+    const origPart = q.orijinal && q.orijinal !== '—' ? ` (${escapeHtml(q.orijinal)})` : '';
+    const yearPart = q.giris_yili ? ` · ${escapeHtml(q.giris_yili)}` : '';
+    document.getElementById('etymSummary').innerHTML =
+      `<span class="lang-pill" style="--lang-c:${lc};">${escapeHtml(q.koken_dil)}</span>${origPart}${yearPart}`;
+    document.getElementById('etymDesc').innerHTML = highlightLanguagesHtml(q.aciklama);
 
     const relWrap = document.getElementById('etymRelatives');
     const rels = q.akraba_kelimeler || [];
     relWrap.innerHTML = rels.length
-      ? '<span>Akrabalar:</span>' + rels.map((r) => `<span class="rel-chip">${r}</span>`).join('')
+      ? '<span>Akrabalar:</span>' + rels.map((r) => `<span class="rel-chip">${escapeHtml(r)}</span>`).join('')
       : '';
 
     const compWrap = document.getElementById('etymComparison');
     if (q.related_words && q.related_words.length > 0) {
       compWrap.innerHTML = q.related_words
-        .map((r) => `<span><strong>${r.kelime}</strong>: ${r.koken_dil}${r.giris_yili ? `, ${r.giris_yili}` : ''}</span>`)
+        .map((r) => {
+          const rc = langColor(r.koken_dil);
+          const yr = r.giris_yili ? `, ${escapeHtml(r.giris_yili)}` : '';
+          return `<span><strong>${escapeHtml(r.kelime)}</strong>: <strong class="lang-inline" style="color:${rc};">${escapeHtml(r.koken_dil)}</strong>${yr}</span>`;
+        })
         .join('');
       compWrap.classList.remove('hidden');
     } else {

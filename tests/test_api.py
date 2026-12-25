@@ -108,7 +108,7 @@ class TestFastAPIEndpoints(unittest.TestCase):
         self.assertIn("catalogBadge", home.text)
         self.assertIn("pushToggle", home.text)
         self.assertIn("pushHourSelect", home.text)
-        self.assertIn("app.js?v=10", home.text)
+        self.assertIn("app.js?v=11", home.text)
         self.assertNotIn("qCatTag", home.text)
         self.assertNotIn("qMeaning", home.text)
 
@@ -120,7 +120,7 @@ class TestFastAPIEndpoints(unittest.TestCase):
 
         sw = self.client.get("/sw.js")
         self.assertEqual(sw.status_code, 200)
-        self.assertIn("koken-pwa-v10", sw.text)
+        self.assertIn("koken-pwa-v11", sw.text)
         self.assertIn("addEventListener('push'", sw.text)
         self.assertIn("addEventListener('notificationclick'", sw.text)
 
