@@ -108,7 +108,10 @@ class TestFastAPIEndpoints(unittest.TestCase):
         self.assertIn("catalogBadge", home.text)
         self.assertIn("pushToggle", home.text)
         self.assertIn("pushHourSelect", home.text)
-        self.assertIn("app.js?v=11", home.text)
+        self.assertIn("app.js?v=15", home.text)
+        self.assertIn("startFreeQuiz('timed')", home.text)
+        self.assertIn("quizTimerBar", home.text)
+        self.assertIn('data-lbmode="timed"', home.text)
         self.assertNotIn("qCatTag", home.text)
         self.assertNotIn("qMeaning", home.text)
 
@@ -120,7 +123,7 @@ class TestFastAPIEndpoints(unittest.TestCase):
 
         sw = self.client.get("/sw.js")
         self.assertEqual(sw.status_code, 200)
-        self.assertIn("koken-pwa-v11", sw.text)
+        self.assertIn("koken-pwa-v15", sw.text)
         self.assertIn("addEventListener('push'", sw.text)
         self.assertIn("addEventListener('notificationclick'", sw.text)
 
@@ -381,6 +384,25 @@ class TestFastAPIEndpoints(unittest.TestCase):
         self.assertEqual(rename.json()["updated_scores"], 2)
         lb_after = self.client.get("/api/v1/leaderboard", params={"mode": "daily", "period": "daily"}).json()
         self.assertEqual(lb_after["items"][1]["player_name"], "Ali Kâşif")
+
+        # Timed mode score submission and leaderboard filtering
+        r_timed = self.client.post(
+            "/api/v1/scores",
+            json={
+                "device_id": "dev-hizli",
+                "player_name": "Hızlı Kâşif",
+                "mode": "timed",
+                "score": 1320,
+                "correct_count": 9,
+                "total_count": 10,
+                "duration_ms": 48000,
+                "quiz_date": today_str,
+            },
+        )
+        self.assertEqual(r_timed.status_code, 201)
+        lb_timed = self.client.get("/api/v1/leaderboard", params={"mode": "timed", "period": "all"}).json()
+        self.assertEqual(len(lb_timed["items"]), 1)
+        self.assertEqual(lb_timed["items"][0]["player_name"], "Hızlı Kâşif")
 
     def test_web_push_subscribe_once_daily_limit_and_skip_solved(self) -> None:
         key_res = self.client.get("/api/v1/push/vapid-public-key")

@@ -312,6 +312,11 @@ button:disabled { opacity: 0.65; cursor: default; }
 }
 .mode-card:hover { background: #fbf6ec; border-color: #c8b89b; }
 .mode-wide { grid-column: 1 / -1; min-height: 92px; }
+.mode-timed {
+  background: linear-gradient(135deg, #fffaf0 0%, #f8ebd7 100%);
+  border: 1.5px solid #c98f52;
+}
+.mode-timed:hover { background: #f6e4c7; border-color: var(--accent); }
 .mode-badge {
   font-size: 11px;
   font-weight: 700;
@@ -363,6 +368,43 @@ button:disabled { opacity: 0.65; cursor: default; }
 .quiz-card {
   padding: 14px;
   margin-bottom: 10px;
+}
+.timer-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.timer-track {
+  flex: 1;
+  height: 9px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.timer-fill {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg, #c9842c, #8c3b2b);
+  transition: width 0.1s linear;
+}
+.timer-label {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent);
+  min-width: 64px;
+  text-align: right;
+}
+@keyframes timerPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+}
+.timer-bar.urgent .timer-fill { background: var(--bad); }
+.timer-bar.urgent .timer-label {
+  color: var(--bad);
+  animation: timerPulse 0.6s ease-in-out infinite;
 }
 .question-hero {
   position: relative;
@@ -454,23 +496,10 @@ button:disabled { opacity: 0.65; cursor: default; }
   color: var(--accent);
   flex-shrink: 0;
 }
-.opt-label { flex: 1; font-weight: 800; letter-spacing: 0.01em; }
-.opt-btn.has-lang {
-  border-left: 4px solid var(--lang-c, var(--accent));
-}
-.opt-btn.has-lang .opt-label {
-  color: var(--lang-c, var(--accent));
-  font-size: 16.5px;
-  font-weight: 800;
-}
-.opt-btn.has-lang .opt-num {
-  color: var(--lang-c, var(--accent));
-  border-color: color-mix(in srgb, var(--lang-c, var(--accent)) 35%, transparent);
-}
+.opt-label { flex: 1; font-weight: 700; }
 .opt-btn.correct {
   background: var(--good-bg);
   border-color: var(--good);
-  border-left-color: var(--good);
   color: var(--good);
 }
 .opt-btn.correct .opt-label,
@@ -478,25 +507,42 @@ button:disabled { opacity: 0.65; cursor: default; }
 .opt-btn.wrong {
   background: var(--bad-bg);
   border-color: var(--bad);
-  border-left-color: var(--bad);
   color: var(--bad);
 }
 .opt-btn.wrong .opt-label,
 .opt-btn.wrong .opt-num { color: var(--bad); }
 
 .lang-pill {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   font-weight: 800;
   color: #fffdf8;
   background: var(--lang-c, var(--accent));
-  padding: 2px 10px;
+  padding: 2px 10px 2px 8px;
   border-radius: 999px;
   font-size: 13px;
   letter-spacing: 0.01em;
-  margin-right: 3px;
+  margin-right: 4px;
+  vertical-align: middle;
 }
 .lang-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
   font-weight: 800;
+  color: var(--lang-c, var(--accent));
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-bottom: 2px solid var(--lang-c, var(--accent));
+  border-radius: 6px;
+  padding: 0 6px;
+  line-height: 1.35;
+  vertical-align: baseline;
+}
+.lang-flag {
+  font-size: 0.95em;
+  line-height: 1;
 }
 
 .etymology-card {

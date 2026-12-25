@@ -14,34 +14,58 @@
     odd_one_out: 'FARKLI OLAN',
     older: 'HANGİSİ DAHA ESKİ',
     mixed: 'KARIŞIK MARATON',
+    timed: 'ZAMANA KARŞI · 10 SN',
     daily: 'GÜNÜN YARIŞMASI',
   };
+  const TIMED_LIMIT_MS = 10000;
 
-  const LANG_COLORS = {
-    'Türkçe': '#b8292f',
-    'Arapça': '#0f766e',
-    'Farsça': '#7c3aed',
-    'Fransızca': '#1d4ed8',
-    'İngilizce': '#0369a1',
-    'İtalyanca': '#15803d',
-    'Yunanca': '#0284c7',
-    'Latince': '#9333ea',
-    'Almanca': '#b45309',
-    'Rusça': '#be123c',
-    'Moğolca': '#a16207',
-    'Ermenice': '#9a3412',
-    'İspanyolca': '#c2410c',
-    'Macarca': '#047857',
-    'Bulgarca': '#4d7c0f',
-    'Japonca': '#be185d',
-    'Çince': '#b91c1c',
-    'Slavca': '#4338ca',
-    'Kürtçe': '#0e7490',
-    'Soğdca': '#6d28d9',
+  const LANG_META = {
+    'Osmanlı Türkçesi': { flag: '📜', color: '#7c4a12' },
+    'Eski Anadolu Türkçesi': { flag: '🇹🇷', color: '#b91c1c' },
+    'Eski Türkçe': { flag: '🇹🇷', color: '#b91c1c' },
+    'Ana Türkçe': { flag: '🇹🇷', color: '#b91c1c' },
+    'Orta Türkçe': { flag: '🇹🇷', color: '#b91c1c' },
+    'Türkçe': { flag: '🇹🇷', color: '#b91c1c' },
+    'Arapça': { flag: '🇸🇦', color: '#006d5b' },
+    'Klasik Farsça': { flag: '🇮🇷', color: '#6b21a8' },
+    'Orta Farsça': { flag: '🇮🇷', color: '#6b21a8' },
+    'Farsça': { flag: '🇮🇷', color: '#6b21a8' },
+    'Fransızca': { flag: '🇫🇷', color: '#0055a4' },
+    'İngilizce': { flag: '🇬🇧', color: '#1d3557' },
+    'Venedikçe': { flag: '🇮🇹', color: '#007a3d' },
+    'Cenevizce': { flag: '🇮🇹', color: '#007a3d' },
+    'İtalyanca': { flag: '🇮🇹', color: '#007a3d' },
+    'Eski Yunanca': { flag: '🏛️', color: '#0072b2' },
+    'Orta Yunanca': { flag: '🇬🇷', color: '#0072b2' },
+    'Yunanca': { flag: '🇬🇷', color: '#0072b2' },
+    'Latince': { flag: '🏛️', color: '#882255' },
+    'Almanca': { flag: '🇩🇪', color: '#8a5a00' },
+    'Rusça': { flag: '🇷🇺', color: '#9b1c31' },
+    'Orta Moğolca': { flag: '🇲🇳', color: '#00509e' },
+    'Moğolca': { flag: '🇲🇳', color: '#00509e' },
+    'Ermenice': { flag: '🇦🇲', color: '#b45309' },
+    'İspanyolca': { flag: '🇪🇸', color: '#aa151b' },
+    'Macarca': { flag: '🇭🇺', color: '#1b6e4b' },
+    'Bulgarca': { flag: '🇧🇬', color: '#00704a' },
+    'Japonca': { flag: '🇯🇵', color: '#bc002d' },
+    'Çince': { flag: '🇨🇳', color: '#a61c1c' },
+    'Slavca': { flag: '📜', color: '#332288' },
+    'Kürtçe': { flag: '☀️', color: '#9a5b00' },
+    'Soğdca': { flag: '🏛️', color: '#5b21b6' },
+    'Süryanice': { flag: '📜', color: '#0f5257' },
+    'Aramice': { flag: '📜', color: '#0f5257' },
+    'İbranice': { flag: '🇮🇱', color: '#0038b8' },
+    'Sanskritçe': { flag: '🇮🇳', color: '#b45309' },
+    'Portekizce': { flag: '🇵🇹', color: '#006600' },
+    'Felemenkçe': { flag: '🇳🇱', color: '#c2410c' },
+    'Rumence': { flag: '🇷🇴', color: '#002b7f' },
+    'Arnavutça': { flag: '🇦🇱', color: '#a50021' },
+    'Gürcüce': { flag: '🇬🇪', color: '#b91c1c' },
+    'Sırpça': { flag: '🇷🇸', color: '#1e3a8a' },
   };
 
   const LANG_HIGHLIGHT_RE = new RegExp(
-    '(' + Object.keys(LANG_COLORS).sort((a, b) => b.length - a.length).join('|') + ')',
+    '(' + Object.keys(LANG_META).sort((a, b) => b.length - a.length).join('|') + ')(ye|de|den|si|sine|miz|mize|dan|tan|ten)?',
     'g'
   );
 
@@ -53,14 +77,22 @@
       .replace(/"/g, '&quot;');
   }
 
-  function langColor(lang) {
-    return LANG_COLORS[lang] || '#8c3b2b';
+  function langMeta(lang) {
+    return LANG_META[lang] || { flag: '🌐', color: '#8c3b2b' };
+  }
+
+  function renderLangInline(base, label) {
+    const meta = langMeta(base);
+    return `<span class="lang-inline" style="--lang-c:${meta.color};"><span class="lang-flag" aria-hidden="true">${meta.flag}</span>${label}</span>`;
   }
 
   function highlightLanguagesHtml(text) {
-    return escapeHtml(text).replace(LANG_HIGHLIGHT_RE, (m) => {
-      const c = langColor(m);
-      return `<strong class="lang-inline" style="color:${c};">${m}</strong>`;
+    return escapeHtml(text).replace(LANG_HIGHLIGHT_RE, (full, base, suffix) => {
+      // Do not decorate "Türkçeye / Türkçede / Türkçesine" when merely stating a loanword entered Turkish
+      if (base === 'Türkçe' && suffix && (suffix === 'ye' || suffix === 'de' || suffix === 'sine' || suffix === 'mize')) {
+        return full;
+      }
+      return renderLangInline(base, full);
     });
   }
 
@@ -92,8 +124,55 @@
     lbPeriod: 'daily',
     deferredPrompt: null,
     quiz: null,
+    timerId: null,
+    timerDeadline: 0,
     lastSummary: null,
   };
+
+  function stopQuestionTimer() {
+    if (state.timerId != null) {
+      clearInterval(state.timerId);
+      state.timerId = null;
+    }
+    state.timerDeadline = 0;
+  }
+
+  function startQuestionTimer() {
+    stopQuestionTimer();
+    const bar = document.getElementById('quizTimerBar');
+    const fill = document.getElementById('timerFill');
+    const label = document.getElementById('timerLabel');
+    const qz = state.quiz;
+    if (!bar || !fill || !label) return;
+    if (!qz || qz.mode !== 'timed') {
+      bar.classList.add('hidden');
+      bar.classList.remove('urgent');
+      return;
+    }
+
+    bar.classList.remove('hidden', 'urgent');
+    state.timerDeadline = Date.now() + TIMED_LIMIT_MS;
+
+    const tick = () => {
+      if (!state.quiz || state.quiz.answered || state.quiz.mode !== 'timed') {
+        stopQuestionTimer();
+        return;
+      }
+      const remMs = Math.max(0, state.timerDeadline - Date.now());
+      const pct = (remMs / TIMED_LIMIT_MS) * 100;
+      const secs = Math.ceil(remMs / 1000);
+      fill.style.width = `${pct}%`;
+      label.textContent = `⏱ ${secs} sn`;
+      bar.classList.toggle('urgent', remMs <= 3500);
+      if (remMs <= 0) {
+        stopQuestionTimer();
+        handleTimeOut();
+      }
+    };
+
+    tick();
+    state.timerId = setInterval(tick, 100);
+  }
 
   function updateMusicButton() {
     const btn = document.getElementById('musicBtn');
@@ -153,6 +232,7 @@
   }
 
   function switchTab(tab) {
+    stopQuestionTimer();
     document.body.classList.remove('in-quiz');
     const viewMap = {
       home: 'viewHome',
@@ -455,8 +535,9 @@
     }
     let questions = [];
     const seen = getSeenIds().slice(-250);
+    const apiMode = mode === 'timed' ? 'mixed' : mode;
     try {
-      const params = new URLSearchParams({ count: '10', mode });
+      const params = new URLSearchParams({ count: '10', mode: apiMode });
       if (state.difficulty) params.set('difficulty', state.difficulty);
       if (seen.length) params.set('exclude_ids', seen.join(','));
       const res = await fetch(`/api/v1/quiz/random?${params.toString()}`);
@@ -496,6 +577,7 @@
   }
 
   function abortQuiz() {
+    stopQuestionTimer();
     saveQuizProgress();
     document.body.classList.remove('in-quiz');
     state.quiz = null;
@@ -551,21 +633,84 @@
       btn.type = 'button';
       btn.className = 'opt-btn';
       btn.dataset.value = opt;
-      const c = LANG_COLORS[opt];
-      if (c) {
-        btn.classList.add('has-lang');
-        btn.style.setProperty('--lang-c', c);
-      }
       btn.innerHTML = `<span class="opt-num">${i + 1}</span><span class="opt-label">${escapeHtml(opt)}</span>`;
       btn.onclick = () => submitOption(btn, opt);
       optsEl.appendChild(btn);
     });
+    startQuestionTimer();
+  }
+
+  function revealAnswerCard(q, isCorrect, correctAns, verdictText) {
+    const qz = state.quiz;
+    document.getElementById('quizScoreLabel').textContent = String(qz.score);
+    document.getElementById('quizStreakLabel').textContent = qz.streak > 1 ? `Seri x${qz.streak}` : '';
+
+    const verdict = document.getElementById('etymVerdict');
+    verdict.textContent = verdictText;
+    verdict.className = `verdict-pill ${isCorrect ? 'ok' : 'err'}`;
+    const meta = langMeta(q.koken_dil);
+    const origPart = q.orijinal && q.orijinal !== '—' ? ` (${escapeHtml(q.orijinal)})` : '';
+    const yearPart = q.giris_yili ? ` · ${escapeHtml(q.giris_yili)}` : '';
+    document.getElementById('etymSummary').innerHTML =
+      `<span class="lang-pill" style="--lang-c:${meta.color};"><span class="lang-flag" aria-hidden="true">${meta.flag}</span>${escapeHtml(q.koken_dil)}</span>${origPart}${yearPart}`;
+    document.getElementById('etymDesc').innerHTML = highlightLanguagesHtml(q.aciklama);
+
+    const relWrap = document.getElementById('etymRelatives');
+    const rels = q.akraba_kelimeler || [];
+    relWrap.innerHTML = rels.length
+      ? '<span>Akrabalar:</span>' + rels.map((r) => `<span class="rel-chip">${escapeHtml(r)}</span>`).join('')
+      : '';
+
+    const compWrap = document.getElementById('etymComparison');
+    if (q.related_words && q.related_words.length > 0) {
+      compWrap.innerHTML = q.related_words
+        .map((r) => {
+          const yr = r.giris_yili ? `, ${escapeHtml(r.giris_yili)}` : '';
+          return `<span><strong>${escapeHtml(r.kelime)}</strong>: ${renderLangInline(r.koken_dil, escapeHtml(r.koken_dil))}${yr}</span>`;
+        })
+        .join('');
+      compWrap.classList.remove('hidden');
+    } else {
+      compWrap.classList.add('hidden');
+    }
+
+    const nextBtn = document.getElementById('nextQuestionBtn');
+    nextBtn.textContent = qz.index + 1 >= qz.questions.length ? 'Sonucu Gör →' : 'Sonraki Soru →';
+    document.getElementById('etymologyCard').classList.remove('hidden');
+    saveQuizProgress();
+  }
+
+  function handleTimeOut() {
+    const qz = state.quiz;
+    if (!qz || qz.answered) return;
+    qz.answered = true;
+
+    const q = qz.questions[qz.index];
+    addSeenId(q.word_id);
+    qz.streak = 0;
+    qz.results.push(false);
+    if (window.KokenAudio) window.KokenAudio.playWrong();
+    haptic([45, 30, 45]);
+
+    const correctAns = q.correct_option || '';
+    document.querySelectorAll('#qOptions .opt-btn').forEach((b) => {
+      b.disabled = true;
+      if (window.KokenOffline.trLower(b.dataset.value) === window.KokenOffline.trLower(correctAns)) {
+        b.classList.add('correct');
+      }
+    });
+
+    revealAnswerCard(q, false, correctAns, '⏱ Süre Doldu!');
   }
 
   async function submitOption(clickedBtn, answer) {
     const qz = state.quiz;
     if (!qz || qz.answered) return;
     qz.answered = true;
+    const remainingSec = qz.mode === 'timed' && state.timerDeadline
+      ? Math.max(0, Math.ceil((state.timerDeadline - Date.now()) / 1000))
+      : 0;
+    stopQuestionTimer();
 
     const q = qz.questions[qz.index];
     addSeenId(q.word_id);
@@ -588,12 +733,14 @@
       } catch (_) {}
     }
 
+    let speedBonus = 0;
     if (isCorrect) {
       qz.correctCount += 1;
       qz.streak += 1;
       qz.maxStreak = Math.max(qz.maxStreak, qz.streak);
       const bonus = Math.min(50, (qz.streak - 1) * 10);
-      qz.score += 100 + bonus;
+      speedBonus = qz.mode === 'timed' ? remainingSec * 10 : 0;
+      qz.score += 100 + bonus + speedBonus;
       if (window.KokenAudio) window.KokenAudio.playCorrect(qz.streak);
       haptic(25);
     } else {
@@ -612,49 +759,16 @@
       }
     });
 
-    document.getElementById('quizScoreLabel').textContent = String(qz.score);
-    document.getElementById('quizStreakLabel').textContent = qz.streak > 1 ? `Seri x${qz.streak}` : '';
-
-    // Fill compact archival etymology card with bold colored language highlights
-    const verdict = document.getElementById('etymVerdict');
-    verdict.textContent = isCorrect ? '✓ Doğru!' : '✕ Yanlış!';
-    verdict.className = `verdict-pill ${isCorrect ? 'ok' : 'err'}`;
-    const lc = langColor(q.koken_dil);
-    const origPart = q.orijinal && q.orijinal !== '—' ? ` (${escapeHtml(q.orijinal)})` : '';
-    const yearPart = q.giris_yili ? ` · ${escapeHtml(q.giris_yili)}` : '';
-    document.getElementById('etymSummary').innerHTML =
-      `<span class="lang-pill" style="--lang-c:${lc};">${escapeHtml(q.koken_dil)}</span>${origPart}${yearPart}`;
-    document.getElementById('etymDesc').innerHTML = highlightLanguagesHtml(q.aciklama);
-
-    const relWrap = document.getElementById('etymRelatives');
-    const rels = q.akraba_kelimeler || [];
-    relWrap.innerHTML = rels.length
-      ? '<span>Akrabalar:</span>' + rels.map((r) => `<span class="rel-chip">${escapeHtml(r)}</span>`).join('')
-      : '';
-
-    const compWrap = document.getElementById('etymComparison');
-    if (q.related_words && q.related_words.length > 0) {
-      compWrap.innerHTML = q.related_words
-        .map((r) => {
-          const rc = langColor(r.koken_dil);
-          const yr = r.giris_yili ? `, ${escapeHtml(r.giris_yili)}` : '';
-          return `<span><strong>${escapeHtml(r.kelime)}</strong>: <strong class="lang-inline" style="color:${rc};">${escapeHtml(r.koken_dil)}</strong>${yr}</span>`;
-        })
-        .join('');
-      compWrap.classList.remove('hidden');
-    } else {
-      compWrap.classList.add('hidden');
-    }
-
-    const nextBtn = document.getElementById('nextQuestionBtn');
-    nextBtn.textContent = qz.index + 1 >= qz.questions.length ? 'Sonucu Gör →' : 'Sonraki Soru →';
-    document.getElementById('etymologyCard').classList.remove('hidden');
-    saveQuizProgress();
+    const verdictText = isCorrect
+      ? (speedBonus > 0 ? `✓ Doğru! (+${speedBonus} hız)` : '✓ Doğru!')
+      : '✕ Yanlış!';
+    revealAnswerCard(q, isCorrect, correctAns, verdictText);
   }
 
   function nextQuestion() {
     const qz = state.quiz;
     if (!qz) return;
+    stopQuestionTimer();
     if (qz.index + 1 < qz.questions.length) {
       qz.index += 1;
       qz.answered = false;
@@ -667,6 +781,7 @@
   window.nextQuestion = nextQuestion;
 
   async function finishQuiz() {
+    stopQuestionTimer();
     const qz = state.quiz;
     const now = Date.now();
     const durationMs = Math.max(

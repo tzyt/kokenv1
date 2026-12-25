@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Lora:ital,wght@0,600;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/static/css/app.css?v=11" />
+  <link rel="stylesheet" href="/static/css/app.css?v=15" />
 </head>
 <body>
   <div class="app-shell">
@@ -107,6 +107,11 @@
             <strong>Hangisi Daha Eski?</strong>
             <span>4 kelime arasından Türkçeye en erken dönemde gireni seç.</span>
           </button>
+          <button type="button" class="mode-card mode-wide mode-timed" onclick="startFreeQuiz('timed')">
+            <span class="mode-badge">⏱ ZAMANA KARŞI · 10 SN</span>
+            <strong>Zamana Karşı Yarış</strong>
+            <span>Karışık sorular, her soru için 10 saniye — hızlı bil, ekstra hız puanı kazan!</span>
+          </button>
           <button type="button" class="mode-card mode-wide" onclick="startFreeQuiz('mixed')">
             <span class="mode-badge">KARIŞIK MARATON</span>
             <strong>4 Mod Bir Arada (10 Soru)</strong>
@@ -133,6 +138,11 @@
         </div>
 
         <article class="quiz-card">
+          <div id="quizTimerBar" class="timer-bar hidden" aria-live="polite">
+            <div class="timer-track"><div id="timerFill" class="timer-fill"></div></div>
+            <span id="timerLabel" class="timer-label">⏱ 10 sn</span>
+          </div>
+
           <div id="questionHero" class="question-hero">
             <h2 id="qWord" class="q-word"></h2>
             <p id="qPrompt" class="q-prompt"></p>
@@ -189,6 +199,7 @@
           </div>
           <div class="chip-row" id="lbModeChips">
             <button type="button" class="chip active" data-lbmode="daily">Günlük</button>
+            <button type="button" class="chip" data-lbmode="timed">Zamana Karşı</button>
             <button type="button" class="chip" data-lbmode="mixed">Karışık</button>
             <button type="button" class="chip" data-lbmode="all">Tümü</button>
           </div>
@@ -319,8 +330,8 @@
 
   <div id="toast" class="toast hidden"></div>
 
-  <script src="/static/js/offline.js?v=11"></script>
-  <script src="/static/js/audio.js?v=11"></script>
-  <script src="/static/js/app.js?v=11"></script>
+  <script src="/static/js/offline.js?v=15"></script>
+  <script src="/static/js/audio.js?v=15"></script>
+  <script src="/static/js/app.js?v=15"></script>
 </body>
 </html>

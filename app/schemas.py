@@ -141,7 +141,7 @@ class CheckAnswerOut(BaseModel):
 class ScoreCreate(BaseModel):
     device_id: str = Field(..., min_length=2, max_length=128)
     player_name: str = Field(..., min_length=1, max_length=64)
-    mode: Literal["daily", "classic", "origin", "year", "odd_one_out", "older", "mixed"] = "daily"
+    mode: Literal["daily", "classic", "origin", "year", "odd_one_out", "older", "mixed", "timed"] = "daily"
     score: int = Field(..., ge=0, le=1000000)
     correct_count: int = Field(..., ge=0, le=1000)
     total_count: int = Field(..., ge=1, le=1000)
