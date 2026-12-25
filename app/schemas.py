@@ -11,13 +11,13 @@ from pydantic import BaseModel, Field, field_validator
 class WordBase(BaseModel):
     kelime: str = Field(..., min_length=1, max_length=120)
     koken_dil: str = Field(..., min_length=1, max_length=64)
-    giris_yili: int = Field(..., ge=500, le=2030)
-    giris_donemi: str = Field(..., min_length=1, max_length=160)
+    giris_yili: int | None = Field(default=None, ge=500, le=2030)
+    giris_donemi: str | None = Field(default=None, max_length=160)
     orijinal: str = Field(..., min_length=1, max_length=200)
     anlam: str = Field(..., min_length=1)
     aciklama: str = Field(..., min_length=1)
-    ornek_cumle: str = Field(..., min_length=1)
-    akraba_kelimeler: list[str] = Field(..., min_length=1, max_length=8)
+    ornek_cumle: str = Field(default="")
+    akraba_kelimeler: list[str] = Field(default_factory=list, max_length=8)
     zorluk: int = Field(..., ge=1, le=3)
     kategori: str = Field(..., min_length=1, max_length=100)
     kaynak: str = Field(default="TDK / Wiktionary", min_length=1, max_length=120)
@@ -25,10 +25,7 @@ class WordBase(BaseModel):
     @field_validator("akraba_kelimeler")
     @classmethod
     def _clean_akraba(cls, items: list[str]) -> list[str]:
-        cleaned = [x.strip() for x in items if isinstance(x, str) and x.strip()]
-        if not cleaned:
-            raise ValueError("En az bir akraba kelime belirtilmelidir.")
-        return cleaned
+        return [x.strip() for x in items if isinstance(x, str) and x.strip()]
 
 
 class WordCreate(WordBase):
@@ -39,12 +36,12 @@ class WordUpdate(BaseModel):
     kelime: str | None = Field(default=None, min_length=1, max_length=120)
     koken_dil: str | None = Field(default=None, min_length=1, max_length=64)
     giris_yili: int | None = Field(default=None, ge=500, le=2030)
-    giris_donemi: str | None = Field(default=None, min_length=1, max_length=160)
+    giris_donemi: str | None = Field(default=None, max_length=160)
     orijinal: str | None = Field(default=None, min_length=1, max_length=200)
     anlam: str | None = Field(default=None, min_length=1)
     aciklama: str | None = Field(default=None, min_length=1)
-    ornek_cumle: str | None = Field(default=None, min_length=1)
-    akraba_kelimeler: list[str] | None = Field(default=None, min_length=1, max_length=8)
+    ornek_cumle: str | None = Field(default=None)
+    akraba_kelimeler: list[str] | None = Field(default=None, max_length=8)
     zorluk: int | None = Field(default=None, ge=1, le=3)
     kategori: str | None = Field(default=None, min_length=1, max_length=100)
     kaynak: str | None = Field(default=None, min_length=1, max_length=120)
@@ -54,10 +51,7 @@ class WordUpdate(BaseModel):
     def _clean_akraba_opt(cls, items: list[str] | None) -> list[str] | None:
         if items is None:
             return None
-        cleaned = [x.strip() for x in items if isinstance(x, str) and x.strip()]
-        if not cleaned:
-            raise ValueError("En az bir akraba kelime belirtilmelidir.")
-        return cleaned
+        return [x.strip() for x in items if isinstance(x, str) and x.strip()]
 
 
 class WordDeleteOut(BaseModel):
@@ -93,8 +87,8 @@ class RelatedWordSummary(BaseModel):
     id: int
     kelime: str
     koken_dil: str
-    giris_yili: int
-    giris_donemi: str
+    giris_yili: int | None = None
+    giris_donemi: str | None = None
     anlam: str
 
 
@@ -107,11 +101,11 @@ class QuizQuestionOut(BaseModel):
     options: list[str]
     correct_option: str | None = None
     koken_dil: str
-    giris_yili: int
-    giris_donemi: str
+    giris_yili: int | None = None
+    giris_donemi: str | None = None
     orijinal: str
     aciklama: str
-    ornek_cumle: str
+    ornek_cumle: str = ""
     akraba_kelimeler: list[str]
     zorluk: int
     kategori: str

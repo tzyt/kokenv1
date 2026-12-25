@@ -1,4 +1,4 @@
-"""Validate batch JSON files and build the 1,000-word master data/words.json."""
+"""Validate batch JSON files and build the 10,000-word master data/words.json."""
 
 from __future__ import annotations
 
@@ -9,15 +9,14 @@ import sys
 ROOT = Path(__file__).resolve().parent.parent
 BATCHES_DIR = ROOT / "data" / "batches"
 OUTPUT_PATH = ROOT / "data" / "words.json"
+EXPECTED_TOTAL = 10000
 
 REQUIRED_STR_FIELDS = (
     "kelime",
     "koken_dil",
-    "giris_donemi",
     "orijinal",
     "anlam",
     "aciklama",
-    "ornek_cumle",
     "kategori",
     "kaynak",
 )
@@ -36,6 +35,7 @@ def main() -> int:
     all_words: list[dict] = []
     seen: dict[str, str] = {}
     duplicates: list[tuple[str, str, str]] = []
+    dated_count = 0
 
     for path in batch_files:
         entries = json.loads(path.read_text(encoding="utf-8"))
@@ -52,9 +52,19 @@ def main() -> int:
                 duplicates.append((kelime_norm, seen[kelime_norm], path.name))
                 continue
 
-            year = int(raw["giris_yili"])
-            if not (600 <= year <= 2026):
-                raise ValueError(f"{path.name}[{idx}] ({kelime_norm}): giris_yili={year} aralik disi.")
+            raw_year = raw.get("giris_yili")
+            raw_donem = raw.get("giris_donemi")
+            if raw_year is not None:
+                year: int | None = int(raw_year)
+                if not (600 <= year <= 2026):
+                    raise ValueError(f"{path.name}[{idx}] ({kelime_norm}): giris_yili={year} aralik disi.")
+                if not isinstance(raw_donem, str) or not raw_donem.strip():
+                    raise ValueError(f"{path.name}[{idx}] ({kelime_norm}): giris_donemi bos.")
+                donem: str | None = raw_donem.strip()
+                dated_count += 1
+            else:
+                year = None
+                donem = raw_donem.strip() if isinstance(raw_donem, str) and raw_donem.strip() else None
 
             zorluk = int(raw["zorluk"])
             if zorluk not in (1, 2, 3):
@@ -63,10 +73,13 @@ def main() -> int:
             akraba = raw.get("akraba_kelimeler")
             if (
                 not isinstance(akraba, list)
-                or len(akraba) < 1
                 or not all(isinstance(x, str) and x.strip() for x in akraba)
             ):
                 raise ValueError(f"{path.name}[{idx}] ({kelime_norm}): akraba_kelimeler gecersiz.")
+
+            ornek_raw = raw.get("ornek_cumle", "")
+            if not isinstance(ornek_raw, str):
+                raise ValueError(f"{path.name}[{idx}] ({kelime_norm}): ornek_cumle gecersiz.")
 
             seen[kelime_norm] = path.name
             all_words.append(
@@ -75,11 +88,11 @@ def main() -> int:
                     "kelime": kelime_norm,
                     "koken_dil": raw["koken_dil"].strip(),
                     "giris_yili": year,
-                    "giris_donemi": raw["giris_donemi"].strip(),
+                    "giris_donemi": donem,
                     "orijinal": raw["orijinal"].strip(),
                     "anlam": raw["anlam"].strip(),
                     "aciklama": raw["aciklama"].strip(),
-                    "ornek_cumle": raw["ornek_cumle"].strip(),
+                    "ornek_cumle": ornek_raw.strip(),
                     "akraba_kelimeler": [x.strip() for x in akraba[:4]],
                     "zorluk": zorluk,
                     "kategori": raw["kategori"].strip(),
@@ -90,19 +103,21 @@ def main() -> int:
     if duplicates:
         print(f"UYARI: {len(duplicates)} tekrar eden kelime atlandi: {duplicates[:15]}")
 
-    print(f"Toplam benzersiz kelime: {len(all_words)}")
-    if len(all_words) != 1000:
+    print(f"Toplam benzersiz kelime: {len(all_words)} (kesin tarihli: {dated_count})")
+    if len(all_words) != EXPECTED_TOTAL:
         print(
-            f"HATA: Tam 1000 benzersiz kelime gerekli, su an {len(all_words)} adet var.",
+            f"HATA: Tam {EXPECTED_TOTAL} benzersiz kelime gerekli, su an {len(all_words)} adet var.",
             file=sys.stderr,
         )
         return 1
 
+    # Compact JSON keeps 10,000-word seed file fast to read (~4.5 MB vs ~7 MB)
     OUTPUT_PATH.write_text(
-        json.dumps(all_words, ensure_ascii=False, indent=2) + "\n",
+        json.dumps(all_words, ensure_ascii=False, separators=(",", ":")) + "\n",
         encoding="utf-8",
     )
-    print(f"Basariyla olusturuldu: {OUTPUT_PATH} (1000 kelime)")
+    size_mb = OUTPUT_PATH.stat().st_size / (1024 * 1024)
+    print(f"Basariyla olusturuldu: {OUTPUT_PATH} ({len(all_words)} kelime, {size_mb:.2f} MB)")
     return 0
 
 

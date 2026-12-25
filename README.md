@@ -1,6 +1,8 @@
 # Köken — Türkçe Kelime Kökeni Bilgi Yarışması (PWA + FastAPI + PostgreSQL)
 
-Android, iOS (iPhone/iPad) ve masaüstü tarayıcılarda kurularak çevrimdışı da oynanabilen **Progressive Web App (PWA)** bilgi yarışması ve arkasındaki **1.000 kelimelik** Türkçe etimoloji REST API'si (**FastAPI + PostgreSQL 16 + SQLAlchemy 2.0**).
+Android, iOS (iPhone/iPad) ve masaüstü tarayıcılarda kurularak oynanabilen **Progressive Web App (PWA)** bilgi yarışması ve arkasındaki **10.000 kelimelik** Türkçe etimoloji REST API'si (**FastAPI + PostgreSQL 16 + SQLAlchemy 2.0**).
+
+> **Veri Modeli:** 1.000 özenli temel kelime kesin ilk belgelenme yılıyla tüm 5 modda yer alır; açık kaynak Wiktionary (CC-BY-SA 4.0 / Kaikki.org) verisinden eklenen 9.000 kelime ise uydurma tarih olmadan **Köken Dili** ve **Farklı Olan** modlarında (ve Karışık/Günlük modların ilgili sorularında) oynanır.
 
 ## Özellikler
 

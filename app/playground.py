@@ -202,7 +202,7 @@ PLAYGROUND_HTML = """<!DOCTYPE html>
     <header>
       <div>
         <h1>KökenAPI</h1>
-        <div class="sub">1.000 Kelimelik Türkçe Etimoloji, Giriş Yılı ve Bilgi Yarışması API'si (FastAPI + PostgreSQL)</div>
+        <div class="sub">10.000 Kelimelik Türkçe Etimoloji, Giriş Yılı ve Bilgi Yarışması API'si (FastAPI + PostgreSQL)</div>
       </div>
       <div class="pills">
         <a class="pill" href="/">Oyunu Aç (PWA)</a>
@@ -348,13 +348,17 @@ PLAYGROUND_HTML = """<!DOCTYPE html>
       data.items.forEach(w => {
         const tr = document.createElement('tr');
         const relatives = (w.akraba_kelimeler || []).join(', ');
+        const yearCell = w.giris_yili != null
+          ? `<strong>${w.giris_yili}</strong><div class="mini-meta">${w.giris_donemi || ''}</div>`
+          : `<span class="mini-meta">—</span>`;
+        const exCell = w.ornek_cumle ? `<div class="mini-meta">“${w.ornek_cumle}”</div>` : '';
         tr.innerHTML = `
           <td>${w.id}</td>
           <td><strong>${w.kelime}</strong><div class="mini-meta">${w.orijinal}</div></td>
           <td><span class="tag">${w.koken_dil}</span></td>
-          <td><strong>${w.giris_yili}</strong><div class="mini-meta">${w.giris_donemi}</div></td>
-          <td>${w.anlam}<div class="mini-meta">“${w.ornek_cumle}”</div></td>
-          <td>${relatives}</td>
+          <td>${yearCell}</td>
+          <td>${w.anlam}${exCell}</td>
+          <td>${relatives || '—'}</td>
         `;
         tbody.appendChild(tr);
       });
@@ -436,16 +440,18 @@ PLAYGROUND_HTML = """<!DOCTYPE html>
       let extra = '';
       if (currentQuestion.related_words && currentQuestion.related_words.length > 0) {
         extra = '<div style="margin-top:8px;"><strong>Seçenekler:</strong> ' +
-          currentQuestion.related_words.map(r => `${r.kelime} (${r.koken_dil}, ${r.giris_yili})`).join(' · ') +
+          currentQuestion.related_words.map(r => `${r.kelime} (${r.koken_dil}${r.giris_yili != null ? `, ${r.giris_yili}` : ''})`).join(' · ') +
           '</div>';
       }
+      const yearPart = w.giris_yili != null ? ` • Giriş: <strong>${w.giris_yili}</strong> (${w.giris_donemi || ''})` : '';
+      const exPart = w.ornek_cumle ? `<span class="note-desc"><strong>Örnek:</strong> “${w.ornek_cumle}”</span>` : '';
+      const relPart = relatives ? `<span class="note-desc"><strong>Akraba Kelimeler:</strong> ${relatives}</span>` : '';
       note.innerHTML = `
         <strong>${result.correct ? 'Doğru!' : 'Yanlış!'}</strong>
-        <strong>${w.kelime}</strong> ← ${w.koken_dil} (${w.orijinal}) •
-        Giriş: <strong>${w.giris_yili}</strong> (${w.giris_donemi})
+        <strong>${w.kelime}</strong> ← ${w.koken_dil} (${w.orijinal})${yearPart}
         <span class="note-desc">${currentQuestion.aciklama}</span>
-        <span class="note-desc"><strong>Örnek:</strong> “${w.ornek_cumle}”</span>
-        <span class="note-desc"><strong>Akraba Kelimeler:</strong> ${relatives}</span>
+        ${exPart}
+        ${relPart}
         ${extra}
       `;
       note.style.display = 'block';

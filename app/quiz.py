@@ -41,8 +41,8 @@ def _word_summary(word: dict[str, Any]) -> dict[str, Any]:
         "id": word["id"],
         "kelime": word["kelime"],
         "koken_dil": word["koken_dil"],
-        "giris_yili": word["giris_yili"],
-        "giris_donemi": word["giris_donemi"],
+        "giris_yili": word.get("giris_yili"),
+        "giris_donemi": word.get("giris_donemi"),
         "anlam": word["anlam"],
     }
 
@@ -55,6 +55,8 @@ def _build_origin_or_year(
     hide_answers: bool,
 ) -> dict[str, Any]:
     if q_mode == "year":
+        if word.get("giris_yili") is None:
+            raise ValueError("year modu icin giris_yili gereklidir.")
         correct = year_bucket(int(word["giris_yili"]))
         pool = [b for b in YEAR_BUCKETS if b != correct]
         distractors = rng.sample(pool, 3)
@@ -80,11 +82,11 @@ def _build_origin_or_year(
         "options": options,
         "correct_option": None if hide_answers else correct,
         "koken_dil": word["koken_dil"],
-        "giris_yili": word["giris_yili"],
-        "giris_donemi": word["giris_donemi"],
+        "giris_yili": word.get("giris_yili"),
+        "giris_donemi": word.get("giris_donemi"),
         "orijinal": word["orijinal"],
         "aciklama": word["aciklama"],
-        "ornek_cumle": word["ornek_cumle"],
+        "ornek_cumle": word.get("ornek_cumle", ""),
         "akraba_kelimeler": list(word.get("akraba_kelimeler", [])),
         "zorluk": word["zorluk"],
         "kategori": word["kategori"],
@@ -95,20 +97,16 @@ def _build_origin_or_year(
 
 def _build_odd_one_out(
     odd_word: dict[str, Any],
-    all_words: list[dict[str, Any]],
+    by_lang: dict[str, list[dict[str, Any]]],
+    eligible_langs: list[str],
     rng: random.Random,
     hide_answers: bool,
 ) -> dict[str, Any] | None:
-    by_lang: dict[str, list[dict[str, Any]]] = {}
-    for w in all_words:
-        if w["koken_dil"] != odd_word["koken_dil"]:
-            by_lang.setdefault(w["koken_dil"], []).append(w)
-
-    eligible_langs = [lang for lang, group in by_lang.items() if len(group) >= 3]
-    if not eligible_langs:
+    other_langs = [lang for lang in eligible_langs if lang != odd_word["koken_dil"]]
+    if not other_langs:
         return None
 
-    major_lang = rng.choice(eligible_langs)
+    major_lang = rng.choice(other_langs)
     peers = rng.sample(by_lang[major_lang], 3)
     group = [*peers, odd_word]
     rng.shuffle(group)
@@ -123,14 +121,14 @@ def _build_odd_one_out(
         "options": options,
         "correct_option": None if hide_answers else odd_word["kelime"],
         "koken_dil": odd_word["koken_dil"],
-        "giris_yili": odd_word["giris_yili"],
-        "giris_donemi": odd_word["giris_donemi"],
+        "giris_yili": odd_word.get("giris_yili"),
+        "giris_donemi": odd_word.get("giris_donemi"),
         "orijinal": odd_word["orijinal"],
         "aciklama": (
             f"Diğer 3 kelime ({', '.join(p['kelime'] for p in peers)}) {major_lang} kökenlidir; "
             f"'{odd_word['kelime']}' ise {odd_word['koken_dil']} kökenlidir. {odd_word['aciklama']}"
         ),
-        "ornek_cumle": odd_word["ornek_cumle"],
+        "ornek_cumle": odd_word.get("ornek_cumle", ""),
         "akraba_kelimeler": list(odd_word.get("akraba_kelimeler", [])),
         "zorluk": odd_word["zorluk"],
         "kategori": odd_word["kategori"],
@@ -141,24 +139,30 @@ def _build_odd_one_out(
 
 def _build_older(
     anchor_word: dict[str, Any],
-    all_words: list[dict[str, Any]],
+    dated_words: list[dict[str, Any]],
     rng: random.Random,
     hide_answers: bool,
 ) -> dict[str, Any] | None:
-    # Try choosing 3 other words with strictly distinct years and at least 50y gap from oldest
-    candidates = [w for w in all_words if w["id"] != anchor_word["id"]]
-    if len(candidates) < 3:
+    if anchor_word.get("giris_yili") is None or len(dated_words) < 4:
         return None
 
+    anchor_id = anchor_word["id"]
+    n_dated = len(dated_words)
     for _ in range(40):
-        sample = [anchor_word, *rng.sample(candidates, 3)]
-        years = [int(w["giris_yili"]) for w in sample]
+        picks: list[dict[str, Any]] = [anchor_word]
+        seen_ids = {anchor_id}
+        while len(picks) < 4:
+            cand = dated_words[rng.randrange(n_dated)]
+            if cand["id"] not in seen_ids:
+                seen_ids.add(cand["id"])
+                picks.append(cand)
+        years = [int(w["giris_yili"]) for w in picks]
         if len(set(years)) < 4:
             continue
-        ordered = sorted(sample, key=lambda w: int(w["giris_yili"]))
+        ordered = sorted(picks, key=lambda w: int(w["giris_yili"]))
         if int(ordered[1]["giris_yili"]) - int(ordered[0]["giris_yili"]) >= 50:
             oldest = ordered[0]
-            group = list(sample)
+            group = list(picks)
             rng.shuffle(group)
             return {
                 "word_id": oldest["id"],
@@ -176,7 +180,7 @@ def _build_older(
                     f"En eski kelime '{oldest['kelime']}' ({oldest['giris_yili']} — {oldest['giris_donemi']}). "
                     f"{oldest['aciklama']}"
                 ),
-                "ornek_cumle": oldest["ornek_cumle"],
+                "ornek_cumle": oldest.get("ornek_cumle", ""),
                 "akraba_kelimeler": list(oldest.get("akraba_kelimeler", [])),
                 "zorluk": oldest["zorluk"],
                 "kategori": oldest["kategori"],
@@ -195,7 +199,11 @@ def generate_quiz(
     hide_answers: bool = False,
     seed: int | None = None,
 ) -> list[dict[str, Any]]:
-    """Generate unique multiple-choice etymology questions across 5 modes."""
+    """Generate unique multiple-choice etymology questions across 5 modes.
+
+    Words without a verified giris_yili participate in 'origin' and 'odd_one_out'
+    modes, while 'year' and 'older' modes strictly draw from dated words.
+    """
     if mode not in (*ALL_QUIZ_MODES, "mixed"):
         raise ValueError("mode 'origin', 'year', 'odd_one_out', 'older' veya 'mixed' olmalidir.")
 
@@ -210,31 +218,66 @@ def generate_quiz(
         return []
 
     rng = random.Random(seed)
-    all_languages = sorted({w["koken_dil"] for w in words})
+    by_lang: dict[str, list[dict[str, Any]]] = {}
+    dated_words: list[dict[str, Any]] = []
+    for w in words:
+        by_lang.setdefault(w["koken_dil"], []).append(w)
+        if w.get("giris_yili") is not None:
+            dated_words.append(w)
+
+    all_languages = sorted(by_lang.keys())
+    eligible_langs = [lang for lang, group in by_lang.items() if len(group) >= 3]
+
     pool = list(filtered)
     rng.shuffle(pool)
+    dated_pool = [w for w in pool if w.get("giris_yili") is not None]
 
     questions: list[dict[str, Any]] = []
     used_target_ids: set[int] = set()
+    pool_idx = 0
+    dated_idx = 0
 
-    for idx, word in enumerate(pool):
+    def next_unused(source: list[dict[str, Any]], start: int) -> tuple[dict[str, Any] | None, int]:
+        i = start
+        while i < len(source):
+            cand = source[i]
+            i += 1
+            if int(cand["id"]) not in used_target_ids:
+                return cand, i
+        return None, i
+
+    max_attempts = count * 4 + 20
+    for step in range(max_attempts):
         if len(questions) >= count:
             break
-        q_mode = ALL_QUIZ_MODES[idx % len(ALL_QUIZ_MODES)] if mode == "mixed" else mode
+        q_mode = ALL_QUIZ_MODES[len(questions) % len(ALL_QUIZ_MODES)] if mode == "mixed" else mode
 
         q: dict[str, Any] | None = None
-        if q_mode in ("origin", "year"):
-            if int(word["id"]) in used_target_ids:
-                continue
-            q = _build_origin_or_year(word, q_mode, all_languages, rng, hide_answers)
-        elif q_mode == "odd_one_out":
-            q = _build_odd_one_out(word, words, rng, hide_answers)
-        elif q_mode == "older":
-            q = _build_older(word, words, rng, hide_answers)
+        if q_mode in ("year", "older"):
+            word, dated_idx = next_unused(dated_pool, dated_idx)
+            if word is None:
+                if mode != "mixed":
+                    break
+                # Fallback to origin when dated pool is exhausted in mixed mode
+                word, pool_idx = next_unused(pool, pool_idx)
+                if word is None:
+                    break
+                q = _build_origin_or_year(word, "origin", all_languages, rng, hide_answers)
+            elif q_mode == "year":
+                q = _build_origin_or_year(word, "year", all_languages, rng, hide_answers)
+            else:
+                q = _build_older(word, dated_words, rng, hide_answers)
+        else:
+            word, pool_idx = next_unused(pool, pool_idx)
+            if word is None:
+                break
+            if q_mode == "origin":
+                q = _build_origin_or_year(word, "origin", all_languages, rng, hide_answers)
+            elif q_mode == "odd_one_out":
+                q = _build_odd_one_out(word, by_lang, eligible_langs, rng, hide_answers)
 
         if q is None:
-            q = _build_origin_or_year(word, "origin", all_languages, rng, hide_answers)
-
+            continue
         if int(q["word_id"]) in used_target_ids:
             continue
         used_target_ids.add(int(q["word_id"]))
@@ -281,6 +324,8 @@ def check_answer(word: dict[str, Any], mode: str, answer: str) -> dict[str, Any]
     if mode == "origin":
         expected = word["koken_dil"]
     elif mode == "year":
+        if word.get("giris_yili") is None:
+            raise ValueError("Bu kelimenin giris yili bilgisi bulunmuyor.")
         expected = year_bucket(int(word["giris_yili"]))
     else:
         expected = word["kelime"]

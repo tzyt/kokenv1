@@ -27,12 +27,12 @@ class Word(Base):
     kelime: Mapped[str] = mapped_column(String(120), nullable=False)
     kelime_lower: Mapped[str] = mapped_column(String(120), unique=True, index=True, nullable=False)
     koken_dil: Mapped[str] = mapped_column(String(64), index=True, nullable=False)
-    giris_yili: Mapped[int] = mapped_column(Integer, index=True, nullable=False)
-    giris_donemi: Mapped[str] = mapped_column(String(160), nullable=False)
+    giris_yili: Mapped[int | None] = mapped_column(Integer, index=True, nullable=True)
+    giris_donemi: Mapped[str | None] = mapped_column(String(160), nullable=True)
     orijinal: Mapped[str] = mapped_column(String(200), nullable=False)
     anlam: Mapped[str] = mapped_column(Text, nullable=False)
     aciklama: Mapped[str] = mapped_column(Text, nullable=False)
-    ornek_cumle: Mapped[str] = mapped_column(Text, nullable=False)
+    ornek_cumle: Mapped[str] = mapped_column(Text, nullable=False, default="")
     akraba_kelimeler: Mapped[list[str]] = mapped_column(JSON, nullable=False, default=list)
     zorluk: Mapped[int] = mapped_column(Integer, index=True, nullable=False)
     kategori: Mapped[str] = mapped_column(String(100), index=True, nullable=False)
@@ -43,7 +43,7 @@ class Word(Base):
             "id": int(self.id),
             "kelime": self.kelime,
             "koken_dil": self.koken_dil,
-            "giris_yili": int(self.giris_yili),
+            "giris_yili": int(self.giris_yili) if self.giris_yili is not None else None,
             "giris_donemi": self.giris_donemi,
             "orijinal": self.orijinal,
             "anlam": self.anlam,

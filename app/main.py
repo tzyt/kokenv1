@@ -6,6 +6,7 @@ from collections.abc import AsyncIterator, Generator
 from contextlib import asynccontextmanager
 import datetime
 from pathlib import Path
+import threading
 from typing import Any
 
 from fastapi import Depends, FastAPI, Header, HTTPException, Query, status
@@ -86,6 +87,24 @@ def create_app(
     session_factory: sessionmaker[Session] = build_session_factory(engine)
     db_kind = "postgresql" if resolved_url.startswith("postgresql") else "sqlite"
 
+    cache_lock = threading.Lock()
+    cached_words: list[dict[str, Any]] | None = None
+
+    def get_cached_words(db: Session) -> list[dict[str, Any]]:
+        nonlocal cached_words
+        with cache_lock:
+            if cached_words is not None:
+                return cached_words
+        rows = [w.to_dict() for w in db.scalars(select(Word).order_by(Word.id.asc())).all()]
+        with cache_lock:
+            cached_words = rows
+            return cached_words
+
+    def invalidate_word_cache() -> None:
+        nonlocal cached_words
+        with cache_lock:
+            cached_words = None
+
     def get_db() -> Generator[Session, None, None]:
         yield from get_db_dependency(session_factory)
 
@@ -99,14 +118,17 @@ def create_app(
     @asynccontextmanager
     async def lifespan(_app: FastAPI) -> AsyncIterator[None]:
         init_db(engine, session_factory, resolved_seed)
+        with session_factory() as db:
+            get_cached_words(db)
         yield
+        invalidate_word_cache()
         engine.dispose()
 
     application = FastAPI(
         title="KökenAPI",
         version=__version__,
         description=(
-            "1.000 kelimelik Türkçe etimoloji, Türkçeye giriş yılı, örnek cümle, akraba kelimeler "
+            "10.000 kelimelik Türkçe etimoloji, Türkçeye giriş yılı, örnek cümle, akraba kelimeler "
             "ve çok modlu bilgi yarışması API'si."
         ),
         docs_url="/docs",
@@ -267,7 +289,7 @@ def create_app(
             kelime_lower=kelime_norm,
             koken_dil=payload.koken_dil.strip(),
             giris_yili=payload.giris_yili,
-            giris_donemi=payload.giris_donemi.strip(),
+            giris_donemi=payload.giris_donemi.strip() if payload.giris_donemi else None,
             orijinal=payload.orijinal.strip(),
             anlam=payload.anlam.strip(),
             aciklama=payload.aciklama.strip(),
@@ -280,6 +302,7 @@ def create_app(
         db.add(row)
         db.commit()
         db.refresh(row)
+        invalidate_word_cache()
         return row.to_dict()
 
     @application.patch(
@@ -321,6 +344,7 @@ def create_app(
 
         db.commit()
         db.refresh(row)
+        invalidate_word_cache()
         return row.to_dict()
 
     @application.put(
@@ -351,7 +375,7 @@ def create_app(
         row.kelime_lower = kelime_norm
         row.koken_dil = payload.koken_dil.strip()
         row.giris_yili = payload.giris_yili
-        row.giris_donemi = payload.giris_donemi.strip()
+        row.giris_donemi = payload.giris_donemi.strip() if payload.giris_donemi else None
         row.orijinal = payload.orijinal.strip()
         row.anlam = payload.anlam.strip()
         row.aciklama = payload.aciklama.strip()
@@ -363,6 +387,7 @@ def create_app(
 
         db.commit()
         db.refresh(row)
+        invalidate_word_cache()
         return row.to_dict()
 
     @application.delete(
@@ -377,6 +402,7 @@ def create_app(
         deleted_info = {"deleted": True, "id": row.id, "kelime": row.kelime}
         db.delete(row)
         db.commit()
+        invalidate_word_cache()
         return deleted_info
 
     @application.get("/api/v1/languages", response_model=list[LanguageCount])
@@ -419,7 +445,7 @@ def create_app(
                         )
                     excluded.add(int(p))
 
-        words = [w.to_dict() for w in db.scalars(select(Word).order_by(Word.id.asc())).all()]
+        words = get_cached_words(db)
         try:
             questions = generate_quiz(
                 words,
@@ -443,7 +469,7 @@ def create_app(
         hide_answers: bool = Query(default=False),
         db: Session = Depends(get_db),
     ) -> dict[str, Any]:
-        words = [w.to_dict() for w in db.scalars(select(Word).order_by(Word.id.asc())).all()]
+        words = get_cached_words(db)
         try:
             return generate_daily_quiz(
                 words,
@@ -463,7 +489,10 @@ def create_app(
         word = db.scalar(select(Word).where(Word.id == payload.word_id))
         if word is None:
             raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Kelime bulunamadi.")
-        return check_answer(word.to_dict(), payload.mode, payload.answer)
+        try:
+            return check_answer(word.to_dict(), payload.mode, payload.answer)
+        except ValueError as exc:
+            raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=str(exc)) from exc
 
     @application.post("/api/v1/scores", response_model=ScoreOut, status_code=status.HTTP_201_CREATED)
     def submit_score(payload: ScoreCreate, db: Session = Depends(get_db)) -> dict[str, Any]:
@@ -656,7 +685,7 @@ def create_app(
         dependencies=[Depends(require_admin)],
     )
     def export_words(db: Session = Depends(get_db)) -> dict[str, Any]:
-        words = [w.to_dict() for w in db.scalars(select(Word).order_by(Word.id.asc())).all()]
+        words = get_cached_words(db)
         return {"version": __version__, "count": len(words), "words": words}
 
     return application

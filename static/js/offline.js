@@ -206,8 +206,9 @@
     };
   }
 
-  function buildOlder(anchor, allWords, rng) {
-    const others = allWords.filter((w) => w.id !== anchor.id);
+  function buildOlder(anchor, datedWords, rng) {
+    if (anchor.giris_yili == null) return null;
+    const others = datedWords.filter((w) => w.id !== anchor.id);
     if (others.length < 3) return null;
     for (let attempt = 0; attempt < 35; attempt++) {
       const grp = [anchor, ...sample(others, 3, rng)];
@@ -259,18 +260,46 @@
       (w) => (!diff || Number(w.zorluk) === diff) && !exclude.has(Number(w.id))
     );
     const pool = shuffle(filtered, rng);
+    const datedWords = words.filter((w) => w.giris_yili != null);
+    const datedPool = pool.filter((w) => w.giris_yili != null);
     const allLangs = Array.from(new Set(words.map((w) => w.koken_dil))).sort();
     const questions = [];
     const usedIds = new Set();
+    let pIdx = 0;
+    let dIdx = 0;
 
-    for (let i = 0; i < pool.length && questions.length < count; i++) {
-      const w = pool[i];
-      const qMode = mode === 'mixed' ? ALL_MODES[i % ALL_MODES.length] : mode;
+    function nextUnused(src, idx) {
+      while (idx < src.length) {
+        const cand = src[idx++];
+        if (!usedIds.has(cand.id)) return [cand, idx];
+      }
+      return [null, idx];
+    }
+
+    for (let step = 0; step < count * 4 + 20 && questions.length < count; step++) {
+      const qMode = mode === 'mixed' ? ALL_MODES[questions.length % ALL_MODES.length] : mode;
       let q = null;
-      if (qMode === 'odd_one_out') q = buildOddOneOut(w, words, rng);
-      else if (qMode === 'older') q = buildOlder(w, words, rng);
-      if (!q) q = buildOriginOrYear(w, qMode === 'year' ? 'year' : 'origin', allLangs, rng);
-      if (usedIds.has(q.word_id)) continue;
+      if (qMode === 'year' || qMode === 'older') {
+        let w;
+        [w, dIdx] = nextUnused(datedPool, dIdx);
+        if (!w) {
+          if (mode !== 'mixed') break;
+          [w, pIdx] = nextUnused(pool, pIdx);
+          if (!w) break;
+          q = buildOriginOrYear(w, 'origin', allLangs, rng);
+        } else if (qMode === 'year') {
+          q = buildOriginOrYear(w, 'year', allLangs, rng);
+        } else {
+          q = buildOlder(w, datedWords, rng);
+        }
+      } else {
+        let w;
+        [w, pIdx] = nextUnused(pool, pIdx);
+        if (!w) break;
+        if (qMode === 'odd_one_out') q = buildOddOneOut(w, words, rng);
+        else q = buildOriginOrYear(w, 'origin', allLangs, rng);
+      }
+      if (!q || usedIds.has(q.word_id)) continue;
       usedIds.add(q.word_id);
       questions.push(q);
     }

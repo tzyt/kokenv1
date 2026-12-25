@@ -342,7 +342,7 @@
     const seen = getSeenIds();
     if (!seen.includes(id)) {
       seen.push(id);
-      if (seen.length > 700) seen.splice(0, seen.length - 700);
+      if (seen.length > 2000) seen.splice(0, seen.length - 2000);
       localStorage.setItem(LS_SEEN, JSON.stringify(seen));
     }
   }
@@ -407,7 +407,7 @@
       return;
     }
     let questions = [];
-    const seen = getSeenIds().slice(-150);
+    const seen = getSeenIds().slice(-250);
     try {
       const params = new URLSearchParams({ count: '10', mode });
       if (state.difficulty) params.set('difficulty', state.difficulty);
@@ -550,7 +550,9 @@
     const verdict = document.getElementById('etymVerdict');
     verdict.textContent = isCorrect ? '✓ Doğru!' : '✕ Yanlış!';
     verdict.className = `verdict-pill ${isCorrect ? 'ok' : 'err'}`;
-    document.getElementById('etymSummary').textContent = `${q.koken_dil} (${q.orijinal}) · ${q.giris_yili}`;
+    const origPart = q.orijinal && q.orijinal !== '—' ? ` (${q.orijinal})` : '';
+    const yearPart = q.giris_yili ? ` · ${q.giris_yili}` : '';
+    document.getElementById('etymSummary').textContent = `${q.koken_dil}${origPart}${yearPart}`;
     document.getElementById('etymDesc').textContent = q.aciklama;
 
     const relWrap = document.getElementById('etymRelatives');
@@ -562,7 +564,7 @@
     const compWrap = document.getElementById('etymComparison');
     if (q.related_words && q.related_words.length > 0) {
       compWrap.innerHTML = q.related_words
-        .map((r) => `<span><strong>${r.kelime}</strong>: ${r.koken_dil}, ${r.giris_yili}</span>`)
+        .map((r) => `<span><strong>${r.kelime}</strong>: ${r.koken_dil}${r.giris_yili ? `, ${r.giris_yili}` : ''}</span>`)
         .join('');
       compWrap.classList.remove('hidden');
     } else {
